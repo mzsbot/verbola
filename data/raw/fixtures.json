@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T11:08:30.973711+00:00",
+  "fetched_at": "2026-11-28T19:20:00.314539+00:00",
   "date": "2026-11-28",
   "fixtures": [
     {
@@ -23,16 +23,6 @@
       "postponed": false
     },
     {
-      "id": "fd-558515",
-      "source": "football-data",
-      "kickoff": "2026-11-27T19:45:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "Bologna",
-      "postponed": false
-    },
-    {
       "id": "fd-559616",
       "source": "football-data",
       "kickoff": "2026-11-27T19:45:00+00:00",
@@ -40,6 +30,16 @@
       "league": "Ligue 1",
       "home": "Brest",
       "away": "Paris FC",
+      "postponed": false
+    },
+    {
+      "id": "fd-558515",
+      "source": "football-data",
+      "kickoff": "2026-11-27T19:45:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Venezia FC",
+      "away": "Bologna",
       "postponed": false
     },
     {
@@ -373,16 +373,6 @@
       "postponed": false
     },
     {
-      "id": "fd-565871",
-      "source": "football-data",
-      "kickoff": "2026-11-29T16:30:00+00:00",
-      "league_id": 78,
-      "league": "Bundesliga",
-      "home": "Hoffenheim",
-      "away": "Augsburg",
-      "postponed": false
-    },
-    {
       "id": "fd-560654",
       "source": "football-data",
       "kickoff": "2026-11-29T16:30:00+00:00",
@@ -390,6 +380,16 @@
       "league": "Premier League",
       "home": "Arsenal",
       "away": "Man City",
+      "postponed": false
+    },
+    {
+      "id": "fd-565871",
+      "source": "football-data",
+      "kickoff": "2026-11-29T16:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "Hoffenheim",
+      "away": "Augsburg",
       "postponed": false
     },
     {
