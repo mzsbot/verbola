@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T08:16:08.586303+00:00",
+  "fetched_at": "2026-11-29T17:19:05.385173+00:00",
   "date": "2026-11-29",
   "fixtures": [
     {
@@ -53,16 +53,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560652",
-      "source": "football-data",
-      "kickoff": "2026-11-28T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Leeds United",
-      "away": "Coventry City",
-      "postponed": false
-    },
-    {
       "id": "fd-560655",
       "source": "football-data",
       "kickoff": "2026-11-28T15:00:00+00:00",
@@ -70,6 +60,16 @@
       "league": "Premier League",
       "home": "Man United",
       "away": "Brentford",
+      "postponed": false
+    },
+    {
+      "id": "fd-560652",
+      "source": "football-data",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Leeds United",
+      "away": "Coventry City",
       "postponed": false
     },
     {
@@ -113,13 +113,13 @@
       "postponed": false
     },
     {
-      "id": "fd-565870",
+      "id": "fd-560653",
       "source": "football-data",
       "kickoff": "2026-11-28T17:30:00+00:00",
-      "league_id": 78,
-      "league": "Bundesliga",
-      "home": "Stuttgart",
-      "away": "Frankfurt",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Ipswich Town",
+      "away": "Aston Villa",
       "postponed": false
     },
     {
@@ -133,13 +133,13 @@
       "postponed": false
     },
     {
-      "id": "fd-560653",
+      "id": "fd-565870",
       "source": "football-data",
       "kickoff": "2026-11-28T17:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "Stuttgart",
+      "away": "Frankfurt",
       "postponed": false
     },
     {
@@ -163,13 +163,13 @@
       "postponed": false
     },
     {
-      "id": "fd-558518",
+      "id": "fd-559613",
       "source": "football-data",
       "kickoff": "2026-11-28T19:45:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Inter",
-      "away": "Genoa",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "home": "Le Havre",
+      "away": "Strasbourg",
       "postponed": false
     },
     {
@@ -183,13 +183,13 @@
       "postponed": false
     },
     {
-      "id": "fd-559613",
+      "id": "fd-558518",
       "source": "football-data",
       "kickoff": "2026-11-28T19:45:00+00:00",
-      "league_id": 61,
-      "league": "Ligue 1",
-      "home": "Le Havre",
-      "away": "Strasbourg",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Inter",
+      "away": "Genoa",
       "postponed": false
     },
     {
@@ -263,16 +263,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560659",
-      "source": "football-data",
-      "kickoff": "2026-11-29T14:05:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Brighton Hove",
-      "away": "Newcastle",
-      "postponed": false
-    },
-    {
       "id": "fd-560660",
       "source": "football-data",
       "kickoff": "2026-11-29T14:05:00+00:00",
@@ -280,6 +270,16 @@
       "league": "Premier League",
       "home": "Sunderland",
       "away": "Tottenham",
+      "postponed": false
+    },
+    {
+      "id": "fd-560659",
+      "source": "football-data",
+      "kickoff": "2026-11-29T14:05:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Brighton Hove",
+      "away": "Newcastle",
       "postponed": false
     },
     {
@@ -303,16 +303,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560654",
-      "source": "football-data",
-      "kickoff": "2026-11-29T16:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Man City",
-      "postponed": false
-    },
-    {
       "id": "fd-565871",
       "source": "football-data",
       "kickoff": "2026-11-29T16:30:00+00:00",
@@ -320,6 +310,16 @@
       "league": "Bundesliga",
       "home": "Hoffenheim",
       "away": "Augsburg",
+      "postponed": false
+    },
+    {
+      "id": "fd-560654",
+      "source": "football-data",
+      "kickoff": "2026-11-29T16:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Man City",
       "postponed": false
     },
     {
@@ -363,16 +363,6 @@
       "postponed": false
     },
     {
-      "id": "fd-558511",
-      "source": "football-data",
-      "kickoff": "2026-11-29T19:45:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Como 1907",
-      "away": "Juventus",
-      "postponed": false
-    },
-    {
       "id": "fd-559615",
       "source": "football-data",
       "kickoff": "2026-11-29T19:45:00+00:00",
@@ -380,6 +370,16 @@
       "league": "Ligue 1",
       "home": "Olympique Lyon",
       "away": "Monaco",
+      "postponed": false
+    },
+    {
+      "id": "fd-558511",
+      "source": "football-data",
+      "kickoff": "2026-11-29T19:45:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Como 1907",
+      "away": "Juventus",
       "postponed": false
     },
     {
@@ -473,16 +473,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560667",
-      "source": "football-data",
-      "kickoff": "2026-12-02T20:15:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "postponed": false
-    },
-    {
       "id": "fd-560670",
       "source": "football-data",
       "kickoff": "2026-12-02T20:15:00+00:00",
@@ -490,6 +480,16 @@
       "league": "Premier League",
       "home": "Newcastle",
       "away": "Man United",
+      "postponed": false
+    },
+    {
+      "id": "fd-560667",
+      "source": "football-data",
+      "kickoff": "2026-12-02T20:15:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Brentford",
+      "away": "Arsenal",
       "postponed": false
     },
     {
