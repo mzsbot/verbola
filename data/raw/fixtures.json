@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T17:19:05.385173+00:00",
+  "fetched_at": "2026-11-29T23:31:07.637819+00:00",
   "date": "2026-11-29",
   "fixtures": [
     {
@@ -243,16 +243,6 @@
       "postponed": false
     },
     {
-      "id": "fd-559619",
-      "source": "football-data",
-      "kickoff": "2026-11-29T14:00:00+00:00",
-      "league_id": 61,
-      "league": "Ligue 1",
-      "home": "Auxerre",
-      "away": "Marseille",
-      "postponed": false
-    },
-    {
       "id": "fd-558509",
       "source": "football-data",
       "kickoff": "2026-11-29T14:00:00+00:00",
@@ -260,6 +250,16 @@
       "league": "Serie A",
       "home": "Sassuolo",
       "away": "Napoli",
+      "postponed": false
+    },
+    {
+      "id": "fd-559619",
+      "source": "football-data",
+      "kickoff": "2026-11-29T14:00:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "home": "Auxerre",
+      "away": "Marseille",
       "postponed": false
     },
     {
