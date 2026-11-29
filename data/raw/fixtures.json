@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T00:57:14.418672+00:00",
+  "fetched_at": "2026-11-29T08:16:08.586303+00:00",
   "date": "2026-11-29",
   "fixtures": [
     {
@@ -243,16 +243,6 @@
       "postponed": false
     },
     {
-      "id": "fd-558509",
-      "source": "football-data",
-      "kickoff": "2026-11-29T14:00:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Sassuolo",
-      "away": "Napoli",
-      "postponed": false
-    },
-    {
       "id": "fd-559619",
       "source": "football-data",
       "kickoff": "2026-11-29T14:00:00+00:00",
@@ -260,6 +250,16 @@
       "league": "Ligue 1",
       "home": "Auxerre",
       "away": "Marseille",
+      "postponed": false
+    },
+    {
+      "id": "fd-558509",
+      "source": "football-data",
+      "kickoff": "2026-11-29T14:00:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Sassuolo",
+      "away": "Napoli",
       "postponed": false
     },
     {
@@ -510,6 +510,26 @@
       "league": "Premier League",
       "home": "Tottenham",
       "away": "Fulham",
+      "postponed": false
+    },
+    {
+      "id": "fd-565882",
+      "source": "football-data",
+      "kickoff": "2026-12-04T19:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "Bayern",
+      "away": "SC Paderborn",
+      "postponed": false
+    },
+    {
+      "id": "fd-564770",
+      "source": "football-data",
+      "kickoff": "2026-12-04T20:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Alavés",
+      "away": "Espanyol",
       "postponed": false
     }
   ],
