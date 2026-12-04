@@ -32,6 +32,36 @@
   {
     "id": 2,
     "sport": "futebol",
+    "kickoff": "2026-12-04T15:15:00+00:00",
+    "date": "Sex 4 Dez",
+    "time": "15:15",
+    "is_today": true,
+    "match": "Al-Ahli Jeddah - Al-Faisaly FC",
+    "competition": "Liga Arábia Saudita",
+    "competition_key": "liga-arabia-saudita",
+    "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
+    "channels": [
+      "SPORT TV 2"
+    ]
+  },
+  {
+    "id": 3,
+    "sport": "futebol",
+    "kickoff": "2026-12-04T17:30:00+00:00",
+    "date": "Sex 4 Dez",
+    "time": "17:30",
+    "is_today": true,
+    "match": "Al-Nassr - Al-Qadisiyah FC",
+    "competition": "Liga Arábia Saudita",
+    "competition_key": "liga-arabia-saudita",
+    "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
+    "channels": [
+      "SPORT TV 2"
+    ]
+  },
+  {
+    "id": 4,
+    "sport": "futebol",
     "kickoff": "2026-12-04T19:30:00+00:00",
     "date": "Sex 4 Dez",
     "time": "19:30",
@@ -45,7 +75,37 @@
     ]
   },
   {
-    "id": 3,
+    "id": 5,
+    "sport": "futebol",
+    "kickoff": "2026-12-04T19:45:00+00:00",
+    "date": "Sex 4 Dez",
+    "time": "19:45",
+    "is_today": true,
+    "match": "Bologna - Roma",
+    "competition": "Serie A",
+    "competition_key": "liga-italiana",
+    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
+    "channels": [
+      "SPORT TV 2"
+    ]
+  },
+  {
+    "id": 6,
+    "sport": "futebol",
+    "kickoff": "2026-12-04T19:45:00+00:00",
+    "date": "Sex 4 Dez",
+    "time": "19:45",
+    "is_today": true,
+    "match": "Toulouse - PSG",
+    "competition": "Ligue 1",
+    "competition_key": "liga-francesa",
+    "competition_icon": "assets/icons/competicoes/liga-francesa.png",
+    "channels": [
+      "SPORT TV 3"
+    ]
+  },
+  {
+    "id": 7,
     "sport": "futebol",
     "kickoff": "2026-12-04T20:00:00+00:00",
     "date": "Sex 4 Dez",
@@ -60,7 +120,22 @@
     ]
   },
   {
-    "id": 4,
+    "id": 8,
+    "sport": "futebol",
+    "kickoff": "2026-12-04T20:15:00+00:00",
+    "date": "Sex 4 Dez",
+    "time": "20:15",
+    "is_today": true,
+    "match": "Sporting CP - Marítimo",
+    "competition": "Liga Portugal",
+    "competition_key": "liga-portugal",
+    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
+    "channels": [
+      "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 9,
     "sport": "futebol",
     "kickoff": "2026-12-05T12:30:00+00:00",
     "date": "Sáb 5 Dez",
@@ -75,7 +150,7 @@
     ]
   },
   {
-    "id": 5,
+    "id": 10,
     "sport": "futebol",
     "kickoff": "2026-12-05T13:00:00+00:00",
     "date": "Sáb 5 Dez",
@@ -90,7 +165,7 @@
     ]
   },
   {
-    "id": 6,
+    "id": 11,
     "sport": "futebol",
     "kickoff": "2026-12-05T14:00:00+00:00",
     "date": "Sáb 5 Dez",
@@ -105,7 +180,7 @@
     ]
   },
   {
-    "id": 7,
+    "id": 12,
     "sport": "futebol",
     "kickoff": "2026-12-05T14:30:00+00:00",
     "date": "Sáb 5 Dez",
@@ -120,7 +195,7 @@
     ]
   },
   {
-    "id": 8,
+    "id": 13,
     "sport": "futebol",
     "kickoff": "2026-12-05T15:00:00+00:00",
     "date": "Sáb 5 Dez",
@@ -135,7 +210,7 @@
     ]
   },
   {
-    "id": 9,
+    "id": 14,
     "sport": "futebol",
     "kickoff": "2026-12-05T15:15:00+00:00",
     "date": "Sáb 5 Dez",
@@ -150,7 +225,52 @@
     ]
   },
   {
-    "id": 10,
+    "id": 15,
+    "sport": "futebol",
+    "kickoff": "2026-12-05T15:30:00+00:00",
+    "date": "Sáb 5 Dez",
+    "time": "15:30",
+    "is_today": false,
+    "match": "CD Nacional - SL Benfica",
+    "competition": "Liga Portugal",
+    "competition_key": "liga-portugal",
+    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
+    "channels": [
+      "SPORT TV 2"
+    ]
+  },
+  {
+    "id": 16,
+    "sport": "futebol",
+    "kickoff": "2026-12-05T16:15:00+00:00",
+    "date": "Sáb 5 Dez",
+    "time": "16:15",
+    "is_today": false,
+    "match": "Lille - Auxerre",
+    "competition": "Ligue 1",
+    "competition_key": "liga-francesa",
+    "competition_icon": "assets/icons/competicoes/liga-francesa.png",
+    "channels": [
+      "SPORT TV 5"
+    ]
+  },
+  {
+    "id": 17,
+    "sport": "futebol",
+    "kickoff": "2026-12-05T17:00:00+00:00",
+    "date": "Sáb 5 Dez",
+    "time": "17:00",
+    "is_today": false,
+    "match": "Frosinone - Inter",
+    "competition": "Serie A",
+    "competition_key": "liga-italiana",
+    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
+    "channels": [
+      "SPORT TV 3"
+    ]
+  },
+  {
+    "id": 18,
     "sport": "futebol",
     "kickoff": "2026-12-05T17:30:00+00:00",
     "date": "Sáb 5 Dez",
@@ -165,7 +285,7 @@
     ]
   },
   {
-    "id": 11,
+    "id": 19,
     "sport": "futebol",
     "kickoff": "2026-12-05T17:30:00+00:00",
     "date": "Sáb 5 Dez",
@@ -180,7 +300,7 @@
     ]
   },
   {
-    "id": 12,
+    "id": 20,
     "sport": "futebol",
     "kickoff": "2026-12-05T17:30:00+00:00",
     "date": "Sáb 5 Dez",
@@ -195,7 +315,52 @@
     ]
   },
   {
-    "id": 13,
+    "id": 21,
+    "sport": "futebol",
+    "kickoff": "2026-12-05T19:45:00+00:00",
+    "date": "Sáb 5 Dez",
+    "time": "19:45",
+    "is_today": false,
+    "match": "Napoli - Lecce",
+    "competition": "Serie A",
+    "competition_key": "liga-italiana",
+    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
+    "channels": [
+      "SPORT TV 3"
+    ]
+  },
+  {
+    "id": 22,
+    "sport": "futebol",
+    "kickoff": "2026-12-05T19:45:00+00:00",
+    "date": "Sáb 5 Dez",
+    "time": "19:45",
+    "is_today": false,
+    "match": "RC Lens - Le Havre",
+    "competition": "Ligue 1",
+    "competition_key": "liga-francesa",
+    "competition_icon": "assets/icons/competicoes/liga-francesa.png",
+    "channels": [
+      "SPORT TV 5"
+    ]
+  },
+  {
+    "id": 23,
+    "sport": "futebol",
+    "kickoff": "2026-12-05T19:45:00+00:00",
+    "date": "Sáb 5 Dez",
+    "time": "19:45",
+    "is_today": false,
+    "match": "Strasbourg - Lorient",
+    "competition": "Ligue 1",
+    "competition_key": "liga-francesa",
+    "competition_icon": "assets/icons/competicoes/liga-francesa.png",
+    "channels": [
+      "SPORT TV 4"
+    ]
+  },
+  {
+    "id": 24,
     "sport": "futebol",
     "kickoff": "2026-12-05T20:00:00+00:00",
     "date": "Sáb 5 Dez",
@@ -210,7 +375,7 @@
     ]
   },
   {
-    "id": 14,
+    "id": 25,
     "sport": "futebol",
     "kickoff": "2026-12-05T20:00:00+00:00",
     "date": "Sáb 5 Dez",
@@ -222,6 +387,21 @@
     "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
     "channels": [
       "DAZN 1"
+    ]
+  },
+  {
+    "id": 26,
+    "sport": "futebol",
+    "kickoff": "2026-12-05T20:30:00+00:00",
+    "date": "Sáb 5 Dez",
+    "time": "20:30",
+    "is_today": false,
+    "match": "Braga - Arouca",
+    "competition": "Liga Portugal",
+    "competition_key": "liga-portugal",
+    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
+    "channels": [
+      "SPORT TV 2"
     ]
   }
 ]
