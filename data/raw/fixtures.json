@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T01:37:47.812541+00:00",
+  "fetched_at": "2026-12-07T10:45:44.368147+00:00",
   "date": "2026-12-07",
   "fixtures": [
     {
@@ -33,16 +33,6 @@
       "postponed": false
     },
     {
-      "id": "fd-558504",
-      "source": "football-data",
-      "kickoff": "2026-12-06T14:00:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Lazio",
-      "away": "Atalanta",
-      "postponed": false
-    },
-    {
       "id": "fd-559603",
       "source": "football-data",
       "kickoff": "2026-12-06T14:00:00+00:00",
@@ -50,6 +40,16 @@
       "league": "Ligue 1",
       "home": "Troyes",
       "away": "Olympique Lyon",
+      "postponed": false
+    },
+    {
+      "id": "fd-558504",
+      "source": "football-data",
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Lazio",
+      "away": "Atalanta",
       "postponed": false
     },
     {
@@ -103,16 +103,6 @@
       "postponed": false
     },
     {
-      "id": "fd-565880",
-      "source": "football-data",
-      "kickoff": "2026-12-06T16:30:00+00:00",
-      "league_id": 78,
-      "league": "Bundesliga",
-      "home": "Elversberg",
-      "away": "Stuttgart",
-      "postponed": false
-    },
-    {
       "id": "fd-560672",
       "source": "football-data",
       "kickoff": "2026-12-06T16:30:00+00:00",
@@ -120,6 +110,16 @@
       "league": "Premier League",
       "home": "Tottenham",
       "away": "Arsenal",
+      "postponed": false
+    },
+    {
+      "id": "fd-565880",
+      "source": "football-data",
+      "kickoff": "2026-12-06T16:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "Elversberg",
+      "away": "Stuttgart",
       "postponed": false
     },
     {
@@ -153,16 +153,6 @@
       "postponed": false
     },
     {
-      "id": "fd-559607",
-      "source": "football-data",
-      "kickoff": "2026-12-06T19:45:00+00:00",
-      "league_id": 61,
-      "league": "Ligue 1",
-      "home": "Marseille",
-      "away": "Nice",
-      "postponed": false
-    },
-    {
       "id": "fd-558505",
       "source": "football-data",
       "kickoff": "2026-12-06T19:45:00+00:00",
@@ -170,6 +160,16 @@
       "league": "Serie A",
       "home": "Milan",
       "away": "Parma",
+      "postponed": false
+    },
+    {
+      "id": "fd-559607",
+      "source": "football-data",
+      "kickoff": "2026-12-06T19:45:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "home": "Marseille",
+      "away": "Nice",
       "postponed": false
     },
     {
@@ -273,16 +273,6 @@
       "postponed": false
     },
     {
-      "id": "fd-575415",
-      "source": "football-data",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "league_id": 2,
-      "league": "UEFA Champions League",
-      "home": "Barça",
-      "away": "Man City",
-      "postponed": false
-    },
-    {
       "id": "fd-575417",
       "source": "football-data",
       "kickoff": "2026-12-08T20:00:00+00:00",
@@ -300,6 +290,16 @@
       "league": "UEFA Champions League",
       "home": "Roma",
       "away": "Sporting CP",
+      "postponed": false
+    },
+    {
+      "id": "fd-575415",
+      "source": "football-data",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "league_id": 2,
+      "league": "UEFA Champions League",
+      "home": "Barça",
+      "away": "Man City",
       "postponed": false
     },
     {
@@ -323,16 +323,6 @@
       "postponed": false
     },
     {
-      "id": "fd-575280",
-      "source": "football-data",
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "league_id": 2,
-      "league": "UEFA Champions League",
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "postponed": false
-    },
-    {
       "id": "fd-575322",
       "source": "football-data",
       "kickoff": "2026-12-09T20:00:00+00:00",
@@ -350,6 +340,16 @@
       "league": "UEFA Champions League",
       "home": "PSV",
       "away": "Atleti",
+      "postponed": false
+    },
+    {
+      "id": "fd-575280",
+      "source": "football-data",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "league_id": 2,
+      "league": "UEFA Champions League",
+      "home": "Arsenal",
+      "away": "Real Madrid",
       "postponed": false
     },
     {
@@ -373,16 +373,6 @@
       "postponed": false
     },
     {
-      "id": "fd-558491",
-      "source": "football-data",
-      "kickoff": "2026-12-11T19:45:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "postponed": false
-    },
-    {
       "id": "fd-559602",
       "source": "football-data",
       "kickoff": "2026-12-11T19:45:00+00:00",
@@ -390,6 +380,16 @@
       "league": "Ligue 1",
       "home": "Auxerre",
       "away": "Toulouse",
+      "postponed": false
+    },
+    {
+      "id": "fd-558491",
+      "source": "football-data",
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Udinese",
+      "away": "Frosinone",
       "postponed": false
     },
     {
@@ -410,6 +410,166 @@
       "league": "Primeira Liga",
       "home": "Acad. Viseu",
       "away": "Arouca",
+      "postponed": false
+    },
+    {
+      "id": "fd-564782",
+      "source": "football-data",
+      "kickoff": "2026-12-12T13:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Levante",
+      "away": "Alavés",
+      "postponed": false
+    },
+    {
+      "id": "fd-558494",
+      "source": "football-data",
+      "kickoff": "2026-12-12T14:00:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Cagliari",
+      "away": "Venezia FC",
+      "postponed": false
+    },
+    {
+      "id": "fd-565887",
+      "source": "football-data",
+      "kickoff": "2026-12-12T14:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "Dortmund",
+      "away": "Augsburg",
+      "postponed": false
+    },
+    {
+      "id": "fd-560690",
+      "source": "football-data",
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "postponed": false
+    },
+    {
+      "id": "fd-564784",
+      "source": "football-data",
+      "kickoff": "2026-12-12T15:15:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "postponed": false
+    },
+    {
+      "id": "fd-567380",
+      "source": "football-data",
+      "kickoff": "2026-12-12T15:30:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Estoril Praia",
+      "away": "Santa Clara",
+      "postponed": false
+    },
+    {
+      "id": "fd-559596",
+      "source": "football-data",
+      "kickoff": "2026-12-12T16:15:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "home": "PSG",
+      "away": "Paris FC",
+      "postponed": false
+    },
+    {
+      "id": "fd-565892",
+      "source": "football-data",
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "M'gladbach",
+      "away": "Frankfurt",
+      "postponed": false
+    },
+    {
+      "id": "fd-560689",
+      "source": "football-data",
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Man City",
+      "away": "Chelsea",
+      "postponed": false
+    },
+    {
+      "id": "fd-564779",
+      "source": "football-data",
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Málaga",
+      "away": "Barça",
+      "postponed": false
+    },
+    {
+      "id": "fd-567374",
+      "source": "football-data",
+      "kickoff": "2026-12-12T18:00:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Marítimo",
+      "away": "Rio Ave",
+      "postponed": false
+    },
+    {
+      "id": "fd-559597",
+      "source": "football-data",
+      "kickoff": "2026-12-12T19:45:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "home": "Angers SCO",
+      "away": "Strasbourg",
+      "postponed": false
+    },
+    {
+      "id": "fd-558490",
+      "source": "football-data",
+      "kickoff": "2026-12-12T19:45:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Como 1907",
+      "away": "Bologna",
+      "postponed": false
+    },
+    {
+      "id": "fd-559595",
+      "source": "football-data",
+      "kickoff": "2026-12-12T19:45:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "home": "Nice",
+      "away": "RC Lens",
+      "postponed": false
+    },
+    {
+      "id": "fd-564785",
+      "source": "football-data",
+      "kickoff": "2026-12-12T20:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Real Betis",
+      "away": "Santander",
+      "postponed": false
+    },
+    {
+      "id": "fd-567376",
+      "source": "football-data",
+      "kickoff": "2026-12-12T20:30:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Gil Vicente",
+      "away": "Sporting CP",
       "postponed": false
     }
   ],
