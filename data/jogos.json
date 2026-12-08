@@ -2,11 +2,11 @@
   {
     "id": 0,
     "sport": "futebol",
-    "kickoff": "2026-12-06T11:30:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "11:30",
+    "kickoff": "2026-12-07T17:30:00+00:00",
+    "date": "Seg 7 Dez",
+    "time": "17:30",
     "is_today": false,
-    "match": "Genoa - Torino",
+    "match": "Venezia FC - Sassuolo",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
     "competition_icon": "assets/icons/competicoes/liga-italiana.png",
@@ -17,295 +17,10 @@
   {
     "id": 1,
     "sport": "futebol",
-    "kickoff": "2026-12-06T13:00:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "13:00",
-    "is_today": false,
-    "match": "Osasuna - Elche",
-    "competition": "LA Liga",
-    "competition_key": "liga-espanhola",
-    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
-    "channels": [
-      "DAZN 2"
-    ]
-  },
-  {
-    "id": 2,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T14:00:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "14:00",
-    "is_today": false,
-    "match": "Lazio - Atalanta",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 4"
-    ]
-  },
-  {
-    "id": 3,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T14:00:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "14:00",
-    "is_today": false,
-    "match": "Newcastle - Sunderland",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 4,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T14:00:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "14:00",
-    "is_today": false,
-    "match": "Troyes - Olympique Lyon",
-    "competition": "Ligue 1",
-    "competition_key": "liga-francesa",
-    "competition_icon": "assets/icons/competicoes/liga-francesa.png",
-    "channels": [
-      "SPORT TV 6"
-    ]
-  },
-  {
-    "id": 5,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T14:30:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "14:30",
-    "is_today": false,
-    "match": "Schalke - Dortmund",
-    "competition": "Bundesliga",
-    "competition_key": "liga-alema",
-    "competition_icon": "assets/icons/competicoes/liga-alema.png",
-    "channels": [
-      "DAZN 3"
-    ]
-  },
-  {
-    "id": 6,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T15:15:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "15:15",
-    "is_today": false,
-    "match": "Athletic - Real Madrid",
-    "competition": "LA Liga",
-    "competition_key": "liga-espanhola",
-    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
-    "channels": [
-      "DAZN 2"
-    ]
-  },
-  {
-    "id": 7,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T15:30:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "15:30",
-    "is_today": false,
-    "match": "Amadora - Gil Vicente",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "SPORT TV 1"
-    ]
-  },
-  {
-    "id": 8,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T15:30:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "15:30",
-    "is_today": false,
-    "match": "Rio Ave - Casa Pia",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 9,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T16:15:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "16:15",
-    "is_today": false,
-    "match": "Stade Rennais - Brest",
-    "competition": "Ligue 1",
-    "competition_key": "liga-francesa",
-    "competition_icon": "assets/icons/competicoes/liga-francesa.png",
-    "channels": [
-      "SPORT TV 6"
-    ]
-  },
-  {
-    "id": 10,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T16:30:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "16:30",
-    "is_today": false,
-    "match": "Elversberg - Stuttgart",
-    "competition": "Bundesliga",
-    "competition_key": "liga-alema",
-    "competition_icon": "assets/icons/competicoes/liga-alema.png",
-    "channels": [
-      "DAZN 3"
-    ]
-  },
-  {
-    "id": 11,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T16:30:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "16:30",
-    "is_today": false,
-    "match": "Tottenham - Arsenal",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 12,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T17:00:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "17:00",
-    "is_today": false,
-    "match": "Juventus - Udinese",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 3"
-    ]
-  },
-  {
-    "id": 13,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T17:30:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "17:30",
-    "is_today": false,
-    "match": "Getafe - Valencia",
-    "competition": "LA Liga",
-    "competition_key": "liga-espanhola",
-    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
-    "channels": [
-      "DAZN 2"
-    ]
-  },
-  {
-    "id": 14,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T18:00:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "18:00",
-    "is_today": false,
-    "match": "Estoril Praia - Vitória SC",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 15,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T19:45:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "19:45",
-    "is_today": false,
-    "match": "Marseille - Nice",
-    "competition": "Ligue 1",
-    "competition_key": "liga-francesa",
-    "competition_icon": "assets/icons/competicoes/liga-francesa.png",
-    "channels": [
-      "SPORT TV 6"
-    ]
-  },
-  {
-    "id": 16,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T19:45:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "19:45",
-    "is_today": false,
-    "match": "Milan - Parma",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 3"
-    ]
-  },
-  {
-    "id": 17,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T20:00:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "20:00",
-    "is_today": false,
-    "match": "Atleti - Real Betis",
-    "competition": "LA Liga",
-    "competition_key": "liga-espanhola",
-    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 18,
-    "sport": "futebol",
-    "kickoff": "2026-12-06T20:30:00+00:00",
-    "date": "Dom 6 Dez",
-    "time": "20:30",
-    "is_today": false,
-    "match": "Famalicão - Acad. Viseu",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "SPORT TV 1"
-    ]
-  },
-  {
-    "id": 19,
-    "sport": "futebol",
-    "kickoff": "2026-12-07T17:30:00+00:00",
-    "date": "Seg 7 Dez",
-    "time": "17:30",
-    "is_today": true,
-    "match": "Venezia FC - Sassuolo",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 20,
-    "sport": "futebol",
     "kickoff": "2026-12-07T19:45:00+00:00",
     "date": "Seg 7 Dez",
     "time": "19:45",
-    "is_today": true,
+    "is_today": false,
     "match": "Fiorentina - Cagliari",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
@@ -315,12 +30,12 @@
     ]
   },
   {
-    "id": 21,
+    "id": 2,
     "sport": "futebol",
     "kickoff": "2026-12-07T20:00:00+00:00",
     "date": "Seg 7 Dez",
     "time": "20:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Sevilla FC - Málaga",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -330,12 +45,12 @@
     ]
   },
   {
-    "id": 22,
+    "id": 3,
     "sport": "futebol",
     "kickoff": "2026-12-07T20:15:00+00:00",
     "date": "Seg 7 Dez",
     "time": "20:15",
-    "is_today": true,
+    "is_today": false,
     "match": "Alverca - Moreirense",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
@@ -345,12 +60,12 @@
     ]
   },
   {
-    "id": 23,
+    "id": 4,
     "sport": "futebol",
     "kickoff": "2026-12-08T17:45:00+00:00",
     "date": "Ter 8 Dez",
     "time": "17:45",
-    "is_today": false,
+    "is_today": true,
     "match": "Viking - Feyenoord",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -360,12 +75,12 @@
     ]
   },
   {
-    "id": 24,
+    "id": 5,
     "sport": "futebol",
     "kickoff": "2026-12-08T17:45:00+00:00",
     "date": "Ter 8 Dez",
     "time": "17:45",
-    "is_today": false,
+    "is_today": true,
     "match": "Villarreal - Sabah FK",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -375,12 +90,12 @@
     ]
   },
   {
-    "id": 25,
+    "id": 6,
     "sport": "futebol",
     "kickoff": "2026-12-08T20:00:00+00:00",
     "date": "Ter 8 Dez",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Aston Villa - PSG",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -390,12 +105,12 @@
     ]
   },
   {
-    "id": 26,
+    "id": 7,
     "sport": "futebol",
     "kickoff": "2026-12-08T20:00:00+00:00",
     "date": "Ter 8 Dez",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Barça - Man City",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -405,12 +120,12 @@
     ]
   },
   {
-    "id": 27,
+    "id": 8,
     "sport": "futebol",
     "kickoff": "2026-12-08T20:00:00+00:00",
     "date": "Ter 8 Dez",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Bayern - Slavia Praha",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -420,12 +135,12 @@
     ]
   },
   {
-    "id": 28,
+    "id": 9,
     "sport": "futebol",
     "kickoff": "2026-12-08T20:00:00+00:00",
     "date": "Ter 8 Dez",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Man United - RB Leipzig",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -435,18 +150,123 @@
     ]
   },
   {
-    "id": 29,
+    "id": 10,
     "sport": "futebol",
     "kickoff": "2026-12-08T20:00:00+00:00",
     "date": "Ter 8 Dez",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Roma - Sporting CP",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
     "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
     "channels": [
       "SPORT TV 5"
+    ]
+  },
+  {
+    "id": 11,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T17:45:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "17:45",
+    "is_today": false,
+    "match": "Real Betis - Como 1907",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 12,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T17:45:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "17:45",
+    "is_today": false,
+    "match": "Sl. Bratislava - Shaktar",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 13,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Arsenal - Real Madrid",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 14,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Dortmund - Inter",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 3"
+    ]
+  },
+  {
+    "id": 15,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Liverpool - Porto",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "SPORT TV 5"
+    ]
+  },
+  {
+    "id": 16,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "PSV - Atleti",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 17,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Stuttgart - Lille",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 4"
     ]
   }
 ]
