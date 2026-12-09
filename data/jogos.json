@@ -2,70 +2,10 @@
   {
     "id": 0,
     "sport": "futebol",
-    "kickoff": "2026-12-07T17:30:00+00:00",
-    "date": "Seg 7 Dez",
-    "time": "17:30",
-    "is_today": false,
-    "match": "Venezia FC - Sassuolo",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 1,
-    "sport": "futebol",
-    "kickoff": "2026-12-07T19:45:00+00:00",
-    "date": "Seg 7 Dez",
-    "time": "19:45",
-    "is_today": false,
-    "match": "Fiorentina - Cagliari",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 2,
-    "sport": "futebol",
-    "kickoff": "2026-12-07T20:00:00+00:00",
-    "date": "Seg 7 Dez",
-    "time": "20:00",
-    "is_today": false,
-    "match": "Sevilla FC - Málaga",
-    "competition": "LA Liga",
-    "competition_key": "liga-espanhola",
-    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 3,
-    "sport": "futebol",
-    "kickoff": "2026-12-07T20:15:00+00:00",
-    "date": "Seg 7 Dez",
-    "time": "20:15",
-    "is_today": false,
-    "match": "Alverca - Moreirense",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "SPORT TV 1"
-    ]
-  },
-  {
-    "id": 4,
-    "sport": "futebol",
     "kickoff": "2026-12-08T17:45:00+00:00",
     "date": "Ter 8 Dez",
     "time": "17:45",
-    "is_today": true,
+    "is_today": false,
     "match": "Viking - Feyenoord",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -75,12 +15,12 @@
     ]
   },
   {
-    "id": 5,
+    "id": 1,
     "sport": "futebol",
     "kickoff": "2026-12-08T17:45:00+00:00",
     "date": "Ter 8 Dez",
     "time": "17:45",
-    "is_today": true,
+    "is_today": false,
     "match": "Villarreal - Sabah FK",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -90,12 +30,12 @@
     ]
   },
   {
-    "id": 6,
+    "id": 2,
     "sport": "futebol",
     "kickoff": "2026-12-08T20:00:00+00:00",
     "date": "Ter 8 Dez",
     "time": "20:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Aston Villa - PSG",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
@@ -105,13 +45,73 @@
     ]
   },
   {
-    "id": 7,
+    "id": 3,
     "sport": "futebol",
     "kickoff": "2026-12-08T20:00:00+00:00",
     "date": "Ter 8 Dez",
     "time": "20:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Barça - Man City",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 4,
+    "sport": "futebol",
+    "kickoff": "2026-12-08T20:00:00+00:00",
+    "date": "Ter 8 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Bayern - Slavia Praha",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 4"
+    ]
+  },
+  {
+    "id": 5,
+    "sport": "futebol",
+    "kickoff": "2026-12-08T20:00:00+00:00",
+    "date": "Ter 8 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Man United - RB Leipzig",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 6,
+    "sport": "futebol",
+    "kickoff": "2026-12-08T20:00:00+00:00",
+    "date": "Ter 8 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Roma - Sporting CP",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "SPORT TV 5"
+    ]
+  },
+  {
+    "id": 7,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T17:45:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "17:45",
+    "is_today": true,
+    "match": "Real Betis - Como 1907",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
     "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
@@ -122,26 +122,11 @@
   {
     "id": 8,
     "sport": "futebol",
-    "kickoff": "2026-12-08T20:00:00+00:00",
-    "date": "Ter 8 Dez",
-    "time": "20:00",
+    "kickoff": "2026-12-09T17:45:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "17:45",
     "is_today": true,
-    "match": "Bayern - Slavia Praha",
-    "competition": "Liga dos Campeões",
-    "competition_key": "liga-campeoes",
-    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
-    "channels": [
-      "DAZN 4"
-    ]
-  },
-  {
-    "id": 9,
-    "sport": "futebol",
-    "kickoff": "2026-12-08T20:00:00+00:00",
-    "date": "Ter 8 Dez",
-    "time": "20:00",
-    "is_today": true,
-    "match": "Man United - RB Leipzig",
+    "match": "Sl. Bratislava - Shaktar",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
     "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
@@ -150,28 +135,13 @@
     ]
   },
   {
-    "id": 10,
+    "id": 9,
     "sport": "futebol",
-    "kickoff": "2026-12-08T20:00:00+00:00",
-    "date": "Ter 8 Dez",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "date": "Qua 9 Dez",
     "time": "20:00",
     "is_today": true,
-    "match": "Roma - Sporting CP",
-    "competition": "Liga dos Campeões",
-    "competition_key": "liga-campeoes",
-    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
-    "channels": [
-      "SPORT TV 5"
-    ]
-  },
-  {
-    "id": 11,
-    "sport": "futebol",
-    "kickoff": "2026-12-09T17:45:00+00:00",
-    "date": "Qua 9 Dez",
-    "time": "17:45",
-    "is_today": false,
-    "match": "Real Betis - Como 1907",
+    "match": "Arsenal - Real Madrid",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
     "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
@@ -180,13 +150,43 @@
     ]
   },
   {
+    "id": 10,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "20:00",
+    "is_today": true,
+    "match": "Dortmund - Inter",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "DAZN 3"
+    ]
+  },
+  {
+    "id": 11,
+    "sport": "futebol",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "date": "Qua 9 Dez",
+    "time": "20:00",
+    "is_today": true,
+    "match": "Liverpool - Porto",
+    "competition": "Liga dos Campeões",
+    "competition_key": "liga-campeoes",
+    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
+    "channels": [
+      "SPORT TV 5"
+    ]
+  },
+  {
     "id": 12,
     "sport": "futebol",
-    "kickoff": "2026-12-09T17:45:00+00:00",
+    "kickoff": "2026-12-09T20:00:00+00:00",
     "date": "Qua 9 Dez",
-    "time": "17:45",
-    "is_today": false,
-    "match": "Sl. Bratislava - Shaktar",
+    "time": "20:00",
+    "is_today": true,
+    "match": "PSV - Atleti",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
     "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
@@ -200,73 +200,163 @@
     "kickoff": "2026-12-09T20:00:00+00:00",
     "date": "Qua 9 Dez",
     "time": "20:00",
-    "is_today": false,
-    "match": "Arsenal - Real Madrid",
-    "competition": "Liga dos Campeões",
-    "competition_key": "liga-campeoes",
-    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 14,
-    "sport": "futebol",
-    "kickoff": "2026-12-09T20:00:00+00:00",
-    "date": "Qua 9 Dez",
-    "time": "20:00",
-    "is_today": false,
-    "match": "Dortmund - Inter",
-    "competition": "Liga dos Campeões",
-    "competition_key": "liga-campeoes",
-    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
-    "channels": [
-      "DAZN 3"
-    ]
-  },
-  {
-    "id": 15,
-    "sport": "futebol",
-    "kickoff": "2026-12-09T20:00:00+00:00",
-    "date": "Qua 9 Dez",
-    "time": "20:00",
-    "is_today": false,
-    "match": "Liverpool - Porto",
-    "competition": "Liga dos Campeões",
-    "competition_key": "liga-campeoes",
-    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
-    "channels": [
-      "SPORT TV 5"
-    ]
-  },
-  {
-    "id": 16,
-    "sport": "futebol",
-    "kickoff": "2026-12-09T20:00:00+00:00",
-    "date": "Qua 9 Dez",
-    "time": "20:00",
-    "is_today": false,
-    "match": "PSV - Atleti",
-    "competition": "Liga dos Campeões",
-    "competition_key": "liga-campeoes",
-    "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
-    "channels": [
-      "DAZN 2"
-    ]
-  },
-  {
-    "id": 17,
-    "sport": "futebol",
-    "kickoff": "2026-12-09T20:00:00+00:00",
-    "date": "Qua 9 Dez",
-    "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Stuttgart - Lille",
     "competition": "Liga dos Campeões",
     "competition_key": "liga-campeoes",
     "competition_icon": "assets/icons/competicoes/liga-campeoes.png",
     "channels": [
       "DAZN 4"
+    ]
+  },
+  {
+    "id": 14,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T15:30:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "15:30",
+    "is_today": false,
+    "match": "Kairat Almaty - Universitatea Craiova",
+    "competition": "Liga Conferência",
+    "competition_key": "liga-conferencia",
+    "competition_icon": "assets/icons/competicoes/liga-conferencia.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 15,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T17:45:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "17:45",
+    "is_today": false,
+    "match": "Anderlecht - 1899 Hoffenheim",
+    "competition": "Liga Europa",
+    "competition_key": "liga-europa",
+    "competition_icon": "assets/icons/competicoes/liga-europa.png",
+    "channels": [
+      "DAZN 4"
+    ]
+  },
+  {
+    "id": 16,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T17:45:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "17:45",
+    "is_today": false,
+    "match": "Brann - SC Braga",
+    "competition": "Liga Conferência",
+    "competition_key": "liga-conferencia",
+    "competition_icon": "assets/icons/competicoes/liga-conferencia.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 17,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T17:45:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "17:45",
+    "is_today": false,
+    "match": "Hapoel Beer Sheva - Juventus",
+    "competition": "Liga Europa",
+    "competition_key": "liga-europa",
+    "competition_icon": "assets/icons/competicoes/liga-europa.png",
+    "channels": [
+      "DAZN 3"
+    ]
+  },
+  {
+    "id": 18,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T17:45:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "17:45",
+    "is_today": false,
+    "match": "Marseille - Celta Vigo",
+    "competition": "Liga Europa",
+    "competition_key": "liga-europa",
+    "competition_icon": "assets/icons/competicoes/liga-europa.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 19,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T20:00:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "AC Milan - Sunderland",
+    "competition": "Liga Europa",
+    "competition_key": "liga-europa",
+    "competition_icon": "assets/icons/competicoes/liga-europa.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 20,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T20:00:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Bayer Leverkusen - Beşiktaş",
+    "competition": "Liga Europa",
+    "competition_key": "liga-europa",
+    "competition_icon": "assets/icons/competicoes/liga-europa.png",
+    "channels": [
+      "DAZN 3"
+    ]
+  },
+  {
+    "id": 21,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T20:00:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Benfica - OFI",
+    "competition": "Liga Europa",
+    "competition_key": "liga-europa",
+    "competition_icon": "assets/icons/competicoes/liga-europa.png",
+    "channels": [
+      "SPORT TV 5"
+    ]
+  },
+  {
+    "id": 22,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T20:00:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Brighton - Monaco",
+    "competition": "Liga Conferência",
+    "competition_key": "liga-conferencia",
+    "competition_icon": "assets/icons/competicoes/liga-conferencia.png",
+    "channels": [
+      "DAZN 4"
+    ]
+  },
+  {
+    "id": 23,
+    "sport": "futebol",
+    "kickoff": "2026-12-10T20:00:00+00:00",
+    "date": "Qui 10 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Real Sociedad - Torreense",
+    "competition": "Liga Europa",
+    "competition_key": "liga-europa",
+    "competition_icon": "assets/icons/competicoes/liga-europa.png",
+    "channels": [
+      "DAZN 1"
     ]
   }
 ]
