@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T04:15:55.596114+00:00",
+  "fetched_at": "2026-12-11T21:35:47.430935+00:00",
   "date": "2026-12-11",
   "fixtures": [
     {
@@ -253,16 +253,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560689",
-      "source": "football-data",
-      "kickoff": "2026-12-12T17:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Man City",
-      "away": "Chelsea",
-      "postponed": false
-    },
-    {
       "id": "fd-565892",
       "source": "football-data",
       "kickoff": "2026-12-12T17:30:00+00:00",
@@ -270,6 +260,16 @@
       "league": "Bundesliga",
       "home": "M'gladbach",
       "away": "Frankfurt",
+      "postponed": false
+    },
+    {
+      "id": "fd-560689",
+      "source": "football-data",
+      "kickoff": "2026-12-12T17:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Man City",
+      "away": "Chelsea",
       "postponed": false
     },
     {
@@ -303,16 +303,6 @@
       "postponed": false
     },
     {
-      "id": "fd-559595",
-      "source": "football-data",
-      "kickoff": "2026-12-12T19:45:00+00:00",
-      "league_id": 61,
-      "league": "Ligue 1",
-      "home": "Nice",
-      "away": "RC Lens",
-      "postponed": false
-    },
-    {
       "id": "fd-559597",
       "source": "football-data",
       "kickoff": "2026-12-12T19:45:00+00:00",
@@ -320,6 +310,16 @@
       "league": "Ligue 1",
       "home": "Angers SCO",
       "away": "Strasbourg",
+      "postponed": false
+    },
+    {
+      "id": "fd-559595",
+      "source": "football-data",
+      "kickoff": "2026-12-12T19:45:00+00:00",
+      "league_id": 61,
+      "league": "Ligue 1",
+      "home": "Nice",
+      "away": "RC Lens",
       "postponed": false
     },
     {
@@ -383,16 +383,6 @@
       "postponed": false
     },
     {
-      "id": "fd-558495",
-      "source": "football-data",
-      "kickoff": "2026-12-13T14:00:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Inter",
-      "away": "Torino",
-      "postponed": false
-    },
-    {
       "id": "fd-559601",
       "source": "football-data",
       "kickoff": "2026-12-13T14:00:00+00:00",
@@ -410,6 +400,16 @@
       "league": "Premier League",
       "home": "Arsenal",
       "away": "Bournemouth",
+      "postponed": false
+    },
+    {
+      "id": "fd-558495",
+      "source": "football-data",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Inter",
+      "away": "Torino",
       "postponed": false
     },
     {
