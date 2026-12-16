@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-16T01:44:50.424711+00:00",
+  "fetched_at": "2026-12-16T12:59:30.985062+00:00",
   "date": "2026-12-16",
   "fixtures": [
+    {
+      "id": 1603107,
+      "source": "api-football",
+      "kickoff": "2026-12-15T17:00:00+00:00",
+      "league_id": 307,
+      "league": "Pro League",
+      "home": "Al-Ahli Jeddah",
+      "away": "Al-Ettifaq",
+      "postponed": false
+    },
     {
       "id": 1647903,
       "source": "api-football",
@@ -10,6 +20,16 @@
       "league": "League Cup",
       "home": "Manchester City",
       "away": "Bradford",
+      "postponed": false
+    },
+    {
+      "id": 1603109,
+      "source": "api-football",
+      "kickoff": "2026-12-16T16:00:00+00:00",
+      "league_id": 307,
+      "league": "Pro League",
+      "home": "Al-Fayha",
+      "away": "Al-Nassr",
       "postponed": false
     },
     {
@@ -30,6 +50,16 @@
       "league": "League Cup",
       "home": "Liverpool",
       "away": "Bournemouth",
+      "postponed": false
+    },
+    {
+      "id": 1603111,
+      "source": "api-football",
+      "kickoff": "2026-12-17T16:00:00+00:00",
+      "league_id": 307,
+      "league": "Pro League",
+      "home": "Al-Hilal Saudi FC",
+      "away": "Abha",
       "postponed": false
     },
     {
@@ -460,6 +490,46 @@
       "league": "Primeira Liga",
       "home": "Santa Clara",
       "away": "Vitória SC",
+      "postponed": false
+    },
+    {
+      "id": "fd-567383",
+      "source": "football-data",
+      "kickoff": "2026-12-21T18:45:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Rio Ave",
+      "away": "SL Benfica",
+      "postponed": false
+    },
+    {
+      "id": "fd-564788",
+      "source": "football-data",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Athletic",
+      "away": "Real Betis",
+      "postponed": false
+    },
+    {
+      "id": "fd-560701",
+      "source": "football-data",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "postponed": false
+    },
+    {
+      "id": "fd-567387",
+      "source": "football-data",
+      "kickoff": "2026-12-21T20:45:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Famalicão",
+      "away": "Porto",
       "postponed": false
     }
   ],
