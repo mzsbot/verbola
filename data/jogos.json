@@ -2,86 +2,11 @@
   {
     "id": 0,
     "sport": "futebol",
-    "kickoff": "2026-12-14T17:30:00+00:00",
-    "date": "Seg 14 Dez",
-    "time": "17:30",
-    "is_today": false,
-    "match": "Atalanta - Genoa",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 1,
-    "sport": "futebol",
-    "kickoff": "2026-12-14T19:45:00+00:00",
-    "date": "Seg 14 Dez",
-    "time": "19:45",
-    "is_today": false,
-    "match": "Juventus - Monza",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 2,
-    "sport": "futebol",
-    "kickoff": "2026-12-14T20:00:00+00:00",
-    "date": "Seg 14 Dez",
-    "time": "20:00",
-    "is_today": false,
-    "match": "Espanyol - Celta",
-    "competition": "LA Liga",
-    "competition_key": "liga-espanhola",
-    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
-    "channels": [
-      "DAZN 2"
-    ]
-  },
-  {
-    "id": 3,
-    "sport": "futebol",
-    "kickoff": "2026-12-14T20:00:00+00:00",
-    "date": "Seg 14 Dez",
-    "time": "20:00",
-    "is_today": false,
-    "match": "Hull City - Tottenham",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 4,
-    "sport": "futebol",
-    "kickoff": "2026-12-14T20:00:00+00:00",
-    "date": "Seg 14 Dez",
-    "time": "20:00",
-    "is_today": false,
-    "match": "SLB - SC Braga",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "Benfica TV"
-    ]
-  },
-  {
-    "id": 5,
-    "sport": "futebol",
     "kickoff": "2026-12-15T17:30:00+00:00",
     "date": "Ter 15 Dez",
     "time": "17:30",
-    "is_today": true,
-    "match": "Al-Ahli Jeddah - Al-Ettifaq",
+    "is_today": false,
+    "match": "Al Ahli - Al Ettifaq",
     "competition": "Liga Arábia Saudita",
     "competition_key": "liga-arabia-saudita",
     "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
@@ -90,12 +15,12 @@
     ]
   },
   {
-    "id": 6,
+    "id": 1,
     "sport": "futebol",
     "kickoff": "2026-12-15T20:00:00+00:00",
     "date": "Ter 15 Dez",
     "time": "20:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Manchester City - Bradford",
     "competition": "Taça da Liga Inglesa",
     "competition_key": "taca-liga-inglesa",
@@ -105,13 +30,13 @@
     ]
   },
   {
-    "id": 7,
+    "id": 2,
     "sport": "futebol",
     "kickoff": "2026-12-16T17:30:00+00:00",
     "date": "Qua 16 Dez",
     "time": "17:30",
-    "is_today": false,
-    "match": "Al-Fayha - Al-Nassr",
+    "is_today": true,
+    "match": "Al Fayha - Al Nassr",
     "competition": "Liga Arábia Saudita",
     "competition_key": "liga-arabia-saudita",
     "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
@@ -120,12 +45,12 @@
     ]
   },
   {
-    "id": 8,
+    "id": 3,
     "sport": "futebol",
     "kickoff": "2026-12-16T19:30:00+00:00",
     "date": "Qua 16 Dez",
     "time": "19:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Crystal Palace - Sunderland",
     "competition": "Taça da Liga Inglesa",
     "competition_key": "taca-liga-inglesa",
@@ -135,12 +60,12 @@
     ]
   },
   {
-    "id": 9,
+    "id": 4,
     "sport": "futebol",
     "kickoff": "2026-12-16T20:00:00+00:00",
     "date": "Qua 16 Dez",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Liverpool - Bournemouth",
     "competition": "Taça da Liga Inglesa",
     "competition_key": "taca-liga-inglesa",
@@ -150,18 +75,123 @@
     ]
   },
   {
-    "id": 10,
+    "id": 5,
     "sport": "futebol",
     "kickoff": "2026-12-16T20:00:00+00:00",
     "date": "Qua 16 Dez",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Liverpool - Bournemouth",
     "competition": "Taça da Liga Inglesa",
     "competition_key": "taca-liga-inglesa",
     "competition_icon": "assets/icons/competicoes/taca-liga-inglesa.png",
     "channels": [
       "DAZN 3"
+    ]
+  },
+  {
+    "id": 6,
+    "sport": "futebol",
+    "kickoff": "2026-12-17T17:30:00+00:00",
+    "date": "Qui 17 Dez",
+    "time": "17:30",
+    "is_today": false,
+    "match": "Al Hilal - Abha",
+    "competition": "Liga Arábia Saudita",
+    "competition_key": "liga-arabia-saudita",
+    "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
+    "channels": [
+      "SPORT TV 2"
+    ]
+  },
+  {
+    "id": 7,
+    "sport": "futebol",
+    "kickoff": "2026-12-17T20:00:00+00:00",
+    "date": "Qui 17 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Ajax - Getafe",
+    "competition": "Liga Conferência",
+    "competition_key": "liga-conferencia",
+    "competition_icon": "assets/icons/competicoes/liga-conferencia.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 8,
+    "sport": "futebol",
+    "kickoff": "2026-12-17T20:00:00+00:00",
+    "date": "Qui 17 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Atalanta - Mjallby AIF",
+    "competition": "Liga Conferência",
+    "competition_key": "liga-conferencia",
+    "competition_icon": "assets/icons/competicoes/liga-conferencia.png",
+    "channels": [
+      "DAZN 3"
+    ]
+  },
+  {
+    "id": 9,
+    "sport": "futebol",
+    "kickoff": "2026-12-17T20:00:00+00:00",
+    "date": "Qui 17 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "FK Crvena Zvezda - Trabzonspor",
+    "competition": "Liga Conferência",
+    "competition_key": "liga-conferencia",
+    "competition_icon": "assets/icons/competicoes/liga-conferencia.png",
+    "channels": [
+      "DAZN 4"
+    ]
+  },
+  {
+    "id": 10,
+    "sport": "futebol",
+    "kickoff": "2026-12-17T20:00:00+00:00",
+    "date": "Qui 17 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Fleetwood Town - Everton",
+    "competition": "Taça da Liga Inglesa",
+    "competition_key": "taca-liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/taca-liga-inglesa.png",
+    "channels": [
+      "SPORT TV 3"
+    ]
+  },
+  {
+    "id": 11,
+    "sport": "futebol",
+    "kickoff": "2026-12-17T20:00:00+00:00",
+    "date": "Qui 17 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Panathinaikos - Brighton",
+    "competition": "Liga Conferência",
+    "competition_key": "liga-conferencia",
+    "competition_icon": "assets/icons/competicoes/liga-conferencia.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 12,
+    "sport": "futebol",
+    "kickoff": "2026-12-17T20:00:00+00:00",
+    "date": "Qui 17 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "SC Braga - Egnatia Rrogozhinë",
+    "competition": "Liga Conferência",
+    "competition_key": "liga-conferencia",
+    "competition_icon": "assets/icons/competicoes/liga-conferencia.png",
+    "channels": [
+      "SPORT TV 5"
     ]
   }
 ]
