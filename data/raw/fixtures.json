@@ -1,27 +1,7 @@
 {
-  "fetched_at": "2026-12-16T21:33:39.275909+00:00",
-  "date": "2026-12-16",
+  "fetched_at": "2026-12-17T01:58:56.526855+00:00",
+  "date": "2026-12-17",
   "fixtures": [
-    {
-      "id": 1603107,
-      "source": "api-football",
-      "kickoff": "2026-12-15T17:00:00+00:00",
-      "league_id": 307,
-      "league": "Pro League",
-      "home": "Al-Ahli Jeddah",
-      "away": "Al-Ettifaq",
-      "postponed": false
-    },
-    {
-      "id": 1647903,
-      "source": "api-football",
-      "kickoff": "2026-12-15T20:00:00+00:00",
-      "league_id": 48,
-      "league": "League Cup",
-      "home": "Manchester City",
-      "away": "Bradford",
-      "postponed": false
-    },
     {
       "id": 1603109,
       "source": "api-football",
@@ -233,6 +213,16 @@
       "postponed": false
     },
     {
+      "id": "fd-565898",
+      "source": "football-data",
+      "kickoff": "2026-12-19T17:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
+      "postponed": false
+    },
+    {
       "id": "fd-560700",
       "source": "football-data",
       "kickoff": "2026-12-19T17:30:00+00:00",
@@ -250,16 +240,6 @@
       "league": "Primera Division",
       "home": "Osasuna",
       "away": "Villarreal",
-      "postponed": false
-    },
-    {
-      "id": "fd-565898",
-      "source": "football-data",
-      "kickoff": "2026-12-19T17:30:00+00:00",
-      "league_id": 78,
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
       "postponed": false
     },
     {
