@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T07:14:12.473031+00:00",
+  "fetched_at": "2026-12-19T13:43:03.871379+00:00",
   "date": "2026-12-19",
   "fixtures": [
     {
@@ -73,16 +73,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560696",
-      "source": "football-data",
-      "kickoff": "2026-12-19T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Man City",
-      "away": "Hull City",
-      "postponed": false
-    },
-    {
       "id": "fd-560698",
       "source": "football-data",
       "kickoff": "2026-12-19T15:00:00+00:00",
@@ -90,6 +80,16 @@
       "league": "Premier League",
       "home": "Bournemouth",
       "away": "Coventry City",
+      "postponed": false
+    },
+    {
+      "id": "fd-560696",
+      "source": "football-data",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Man City",
+      "away": "Hull City",
       "postponed": false
     },
     {
@@ -123,16 +123,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560700",
-      "source": "football-data",
-      "kickoff": "2026-12-19T17:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Liverpool",
-      "away": "Tottenham",
-      "postponed": false
-    },
-    {
       "id": "fd-565898",
       "source": "football-data",
       "kickoff": "2026-12-19T17:30:00+00:00",
@@ -140,6 +130,16 @@
       "league": "Bundesliga",
       "home": "RB Leipzig",
       "away": "Dortmund",
+      "postponed": false
+    },
+    {
+      "id": "fd-560700",
+      "source": "football-data",
+      "kickoff": "2026-12-19T17:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Tottenham",
       "postponed": false
     },
     {
@@ -213,16 +213,6 @@
       "postponed": false
     },
     {
-      "id": "fd-558488",
-      "source": "football-data",
-      "kickoff": "2026-12-20T14:00:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "Monza",
-      "postponed": false
-    },
-    {
       "id": "fd-560693",
       "source": "football-data",
       "kickoff": "2026-12-20T14:00:00+00:00",
@@ -230,6 +220,16 @@
       "league": "Premier League",
       "home": "Brighton Hove",
       "away": "Ipswich Town",
+      "postponed": false
+    },
+    {
+      "id": "fd-558488",
+      "source": "football-data",
+      "kickoff": "2026-12-20T14:00:00+00:00",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Venezia FC",
+      "away": "Monza",
       "postponed": false
     },
     {
