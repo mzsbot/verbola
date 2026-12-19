@@ -1,77 +1,7 @@
 {
-  "fetched_at": "2026-12-18T22:32:57.026078+00:00",
-  "date": "2026-12-18",
+  "fetched_at": "2026-12-19T01:47:43.523743+00:00",
+  "date": "2026-12-19",
   "fixtures": [
-    {
-      "id": 1603111,
-      "source": "api-football",
-      "kickoff": "2026-12-17T16:00:00+00:00",
-      "league_id": 307,
-      "league": "Pro League",
-      "home": "Al-Hilal Saudi FC",
-      "away": "Abha",
-      "postponed": false
-    },
-    {
-      "id": 1636380,
-      "source": "api-football",
-      "kickoff": "2026-12-17T20:00:00+00:00",
-      "league_id": 848,
-      "league": "UEFA Europa Conference League",
-      "home": "Ajax",
-      "away": "Getafe",
-      "postponed": false
-    },
-    {
-      "id": 1636384,
-      "source": "api-football",
-      "kickoff": "2026-12-17T20:00:00+00:00",
-      "league_id": 848,
-      "league": "UEFA Europa Conference League",
-      "home": "Atalanta",
-      "away": "Mjallby AIF",
-      "postponed": false
-    },
-    {
-      "id": 1636390,
-      "source": "api-football",
-      "kickoff": "2026-12-17T20:00:00+00:00",
-      "league_id": 848,
-      "league": "UEFA Europa Conference League",
-      "home": "SC Braga",
-      "away": "Egnatia Rrogozhinë",
-      "postponed": false
-    },
-    {
-      "id": 1636398,
-      "source": "api-football",
-      "kickoff": "2026-12-17T20:00:00+00:00",
-      "league_id": 848,
-      "league": "UEFA Europa Conference League",
-      "home": "FK Crvena Zvezda",
-      "away": "Trabzonspor",
-      "postponed": false
-    },
-    {
-      "id": 1636463,
-      "source": "api-football",
-      "kickoff": "2026-12-17T20:00:00+00:00",
-      "league_id": 848,
-      "league": "UEFA Europa Conference League",
-      "home": "Panathinaikos",
-      "away": "Brighton",
-      "postponed": false
-    },
-    {
-      "id": 1648238,
-      "source": "api-football",
-      "kickoff": "2026-12-17T20:00:00+00:00",
-      "league_id": 48,
-      "league": "League Cup",
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "postponed": false
-    },
     {
       "id": "fd-558482",
       "source": "football-data",
@@ -143,16 +73,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560696",
-      "source": "football-data",
-      "kickoff": "2026-12-19T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Man City",
-      "away": "Hull City",
-      "postponed": false
-    },
-    {
       "id": "fd-560698",
       "source": "football-data",
       "kickoff": "2026-12-19T15:00:00+00:00",
@@ -160,6 +80,16 @@
       "league": "Premier League",
       "home": "Bournemouth",
       "away": "Coventry City",
+      "postponed": false
+    },
+    {
+      "id": "fd-560696",
+      "source": "football-data",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Man City",
+      "away": "Hull City",
       "postponed": false
     },
     {
@@ -453,16 +383,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560701",
-      "source": "football-data",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "postponed": false
-    },
-    {
       "id": "fd-564788",
       "source": "football-data",
       "kickoff": "2026-12-21T20:00:00+00:00",
@@ -470,6 +390,16 @@
       "league": "Primera Division",
       "home": "Athletic",
       "away": "Real Betis",
+      "postponed": false
+    },
+    {
+      "id": "fd-560701",
+      "source": "football-data",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Chelsea",
+      "away": "Aston Villa",
       "postponed": false
     },
     {
