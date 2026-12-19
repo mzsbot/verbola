@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T01:47:43.523743+00:00",
+  "fetched_at": "2026-12-19T07:14:12.473031+00:00",
   "date": "2026-12-19",
   "fixtures": [
     {
@@ -73,16 +73,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560698",
-      "source": "football-data",
-      "kickoff": "2026-12-19T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Bournemouth",
-      "away": "Coventry City",
-      "postponed": false
-    },
-    {
       "id": "fd-560696",
       "source": "football-data",
       "kickoff": "2026-12-19T15:00:00+00:00",
@@ -90,6 +80,16 @@
       "league": "Premier League",
       "home": "Man City",
       "away": "Hull City",
+      "postponed": false
+    },
+    {
+      "id": "fd-560698",
+      "source": "football-data",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Bournemouth",
+      "away": "Coventry City",
       "postponed": false
     },
     {
@@ -113,13 +113,13 @@
       "postponed": false
     },
     {
-      "id": "fd-565898",
+      "id": "fd-564792",
       "source": "football-data",
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "league_id": 78,
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Osasuna",
+      "away": "Villarreal",
       "postponed": false
     },
     {
@@ -133,13 +133,13 @@
       "postponed": false
     },
     {
-      "id": "fd-564792",
+      "id": "fd-565898",
       "source": "football-data",
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "league_id": 140,
-      "league": "Primera Division",
-      "home": "Osasuna",
-      "away": "Villarreal",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
       "postponed": false
     },
     {
@@ -213,13 +213,13 @@
       "postponed": false
     },
     {
-      "id": "fd-558487",
+      "id": "fd-558488",
       "source": "football-data",
       "kickoff": "2026-12-20T14:00:00+00:00",
       "league_id": 135,
       "league": "Serie A",
-      "home": "Torino",
-      "away": "Cagliari",
+      "home": "Venezia FC",
+      "away": "Monza",
       "postponed": false
     },
     {
@@ -233,13 +233,13 @@
       "postponed": false
     },
     {
-      "id": "fd-558488",
+      "id": "fd-558487",
       "source": "football-data",
       "kickoff": "2026-12-20T14:00:00+00:00",
       "league_id": 135,
       "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "Monza",
+      "home": "Torino",
+      "away": "Cagliari",
       "postponed": false
     },
     {
@@ -273,16 +273,6 @@
       "postponed": false
     },
     {
-      "id": "fd-565900",
-      "source": "football-data",
-      "kickoff": "2026-12-20T16:30:00+00:00",
-      "league_id": 78,
-      "league": "Bundesliga",
-      "home": "Union Berlin",
-      "away": "Hoffenheim",
-      "postponed": false
-    },
-    {
       "id": "fd-560699",
       "source": "football-data",
       "kickoff": "2026-12-20T16:30:00+00:00",
@@ -290,6 +280,16 @@
       "league": "Premier League",
       "home": "Arsenal",
       "away": "Man United",
+      "postponed": false
+    },
+    {
+      "id": "fd-565900",
+      "source": "football-data",
+      "kickoff": "2026-12-20T16:30:00+00:00",
+      "league_id": 78,
+      "league": "Bundesliga",
+      "home": "Union Berlin",
+      "away": "Hoffenheim",
       "postponed": false
     },
     {
@@ -383,16 +383,6 @@
       "postponed": false
     },
     {
-      "id": "fd-564788",
-      "source": "football-data",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "league_id": 140,
-      "league": "Primera Division",
-      "home": "Athletic",
-      "away": "Real Betis",
-      "postponed": false
-    },
-    {
       "id": "fd-560701",
       "source": "football-data",
       "kickoff": "2026-12-21T20:00:00+00:00",
@@ -400,6 +390,16 @@
       "league": "Premier League",
       "home": "Chelsea",
       "away": "Aston Villa",
+      "postponed": false
+    },
+    {
+      "id": "fd-564788",
+      "source": "football-data",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Athletic",
+      "away": "Real Betis",
       "postponed": false
     },
     {
