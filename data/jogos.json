@@ -2,56 +2,10 @@
   {
     "id": 0,
     "sport": "futebol",
-    "kickoff": "2026-12-18T17:30:00+00:00",
-    "date": "Sex 18 Dez",
-    "time": "17:30",
-    "is_today": false,
-    "match": "Frosinone - Lazio",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 1"
-    ]
-  },
-  {
-    "id": 1,
-    "sport": "futebol",
-    "kickoff": "2026-12-18T19:30:00+00:00",
-    "date": "Sex 18 Dez",
-    "time": "19:30",
-    "is_today": false,
-    "match": "Bayern - Bremen",
-    "competition": "Bundesliga",
-    "competition_key": "liga-alema",
-    "competition_icon": "assets/icons/competicoes/liga-alema.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 2,
-    "sport": "futebol",
-    "kickoff": "2026-12-18T19:45:00+00:00",
-    "date": "Sex 18 Dez",
-    "time": "19:45",
-    "is_today": false,
-    "match": "Lecce - Inter",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 1",
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 3,
-    "sport": "futebol",
     "kickoff": "2026-12-19T12:30:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "12:30",
-    "is_today": true,
+    "is_today": false,
     "match": "Brentford - Newcastle",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -61,12 +15,12 @@
     ]
   },
   {
-    "id": 4,
+    "id": 1,
     "sport": "futebol",
     "kickoff": "2026-12-19T13:00:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "13:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Sevilla FC - Santander",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -76,12 +30,12 @@
     ]
   },
   {
-    "id": 5,
+    "id": 2,
     "sport": "futebol",
     "kickoff": "2026-12-19T14:00:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "14:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Sassuolo - Parma",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
@@ -91,12 +45,12 @@
     ]
   },
   {
-    "id": 6,
+    "id": 3,
     "sport": "futebol",
     "kickoff": "2026-12-19T14:30:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "14:30",
-    "is_today": true,
+    "is_today": false,
     "match": "Leverkusen - Frankfurt",
     "competition": "Bundesliga",
     "competition_key": "liga-alema",
@@ -106,12 +60,12 @@
     ]
   },
   {
-    "id": 7,
+    "id": 4,
     "sport": "futebol",
     "kickoff": "2026-12-19T15:00:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "15:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Bournemouth - Coventry City",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -121,13 +75,58 @@
     ]
   },
   {
-    "id": 8,
+    "id": 5,
     "sport": "futebol",
     "kickoff": "2026-12-19T15:00:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "15:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Man City - Hull City",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 6,
+    "sport": "futebol",
+    "kickoff": "2026-12-19T15:15:00+00:00",
+    "date": "Sáb 19 Dez",
+    "time": "15:15",
+    "is_today": false,
+    "match": "Valencia - Espanyol",
+    "competition": "LA Liga",
+    "competition_key": "liga-espanhola",
+    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 7,
+    "sport": "futebol",
+    "kickoff": "2026-12-19T17:00:00+00:00",
+    "date": "Sáb 19 Dez",
+    "time": "17:00",
+    "is_today": false,
+    "match": "Milan - Como 1907",
+    "competition": "Serie A",
+    "competition_key": "liga-italiana",
+    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
+    "channels": [
+      "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 8,
+    "sport": "futebol",
+    "kickoff": "2026-12-19T17:30:00+00:00",
+    "date": "Sáb 19 Dez",
+    "time": "17:30",
+    "is_today": false,
+    "match": "Liverpool - Tottenham",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
     "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
@@ -138,11 +137,11 @@
   {
     "id": 9,
     "sport": "futebol",
-    "kickoff": "2026-12-19T15:15:00+00:00",
+    "kickoff": "2026-12-19T17:30:00+00:00",
     "date": "Sáb 19 Dez",
-    "time": "15:15",
-    "is_today": true,
-    "match": "Valencia - Espanyol",
+    "time": "17:30",
+    "is_today": false,
+    "match": "Osasuna - Villarreal",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
     "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
@@ -153,55 +152,10 @@
   {
     "id": 10,
     "sport": "futebol",
-    "kickoff": "2026-12-19T17:00:00+00:00",
-    "date": "Sáb 19 Dez",
-    "time": "17:00",
-    "is_today": true,
-    "match": "Milan - Como 1907",
-    "competition": "Serie A",
-    "competition_key": "liga-italiana",
-    "competition_icon": "assets/icons/competicoes/liga-italiana.png",
-    "channels": [
-      "SPORT TV 1"
-    ]
-  },
-  {
-    "id": 11,
-    "sport": "futebol",
     "kickoff": "2026-12-19T17:30:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "17:30",
-    "is_today": true,
-    "match": "Liverpool - Tottenham",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 12,
-    "sport": "futebol",
-    "kickoff": "2026-12-19T17:30:00+00:00",
-    "date": "Sáb 19 Dez",
-    "time": "17:30",
-    "is_today": true,
-    "match": "Osasuna - Villarreal",
-    "competition": "LA Liga",
-    "competition_key": "liga-espanhola",
-    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
-    "channels": [
-      "DAZN 2"
-    ]
-  },
-  {
-    "id": 13,
-    "sport": "futebol",
-    "kickoff": "2026-12-19T17:30:00+00:00",
-    "date": "Sáb 19 Dez",
-    "time": "17:30",
-    "is_today": true,
+    "is_today": false,
     "match": "RB Leipzig - Dortmund",
     "competition": "Bundesliga",
     "competition_key": "liga-alema",
@@ -211,12 +165,12 @@
     ]
   },
   {
-    "id": 14,
+    "id": 11,
     "sport": "futebol",
     "kickoff": "2026-12-19T18:00:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "18:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Alverca - Gil Vicente",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
@@ -226,12 +180,12 @@
     ]
   },
   {
-    "id": 15,
+    "id": 12,
     "sport": "futebol",
     "kickoff": "2026-12-19T19:45:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "19:45",
-    "is_today": true,
+    "is_today": false,
     "match": "Roma - Juventus",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
@@ -241,12 +195,12 @@
     ]
   },
   {
-    "id": 16,
+    "id": 13,
     "sport": "futebol",
     "kickoff": "2026-12-19T20:00:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "20:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Barça - Real Sociedad",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -256,12 +210,12 @@
     ]
   },
   {
-    "id": 17,
+    "id": 14,
     "sport": "futebol",
     "kickoff": "2026-12-19T20:30:00+00:00",
     "date": "Sáb 19 Dez",
     "time": "20:30",
-    "is_today": true,
+    "is_today": false,
     "match": "Arouca - Casa Pia",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
@@ -271,12 +225,12 @@
     ]
   },
   {
-    "id": 18,
+    "id": 15,
     "sport": "futebol",
     "kickoff": "2026-12-20T11:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "11:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Fiorentina - Bologna",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
@@ -286,12 +240,12 @@
     ]
   },
   {
-    "id": 19,
+    "id": 16,
     "sport": "futebol",
     "kickoff": "2026-12-20T13:00:00+00:00",
     "date": "Dom 20 Dez",
     "time": "13:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Rayo Vallecano - Málaga",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -301,12 +255,12 @@
     ]
   },
   {
-    "id": 20,
+    "id": 17,
     "sport": "futebol",
     "kickoff": "2026-12-20T13:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "13:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Feyenoord - Twente",
     "competition": "Eredivisie",
     "competition_key": "liga-holandesa",
@@ -316,12 +270,12 @@
     ]
   },
   {
-    "id": 21,
+    "id": 18,
     "sport": "futebol",
     "kickoff": "2026-12-20T14:00:00+00:00",
     "date": "Dom 20 Dez",
     "time": "14:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Brighton Hove - Ipswich Town",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -331,12 +285,12 @@
     ]
   },
   {
-    "id": 22,
+    "id": 19,
     "sport": "futebol",
     "kickoff": "2026-12-20T14:00:00+00:00",
     "date": "Dom 20 Dez",
     "time": "14:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Torino - Cagliari",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
@@ -346,12 +300,12 @@
     ]
   },
   {
-    "id": 23,
+    "id": 20,
     "sport": "futebol",
     "kickoff": "2026-12-20T14:00:00+00:00",
     "date": "Dom 20 Dez",
     "time": "14:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Venezia FC - Monza",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
@@ -361,12 +315,12 @@
     ]
   },
   {
-    "id": 24,
+    "id": 21,
     "sport": "futebol",
     "kickoff": "2026-12-20T14:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "14:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Freiburg - Stuttgart",
     "competition": "Bundesliga",
     "competition_key": "liga-alema",
@@ -376,12 +330,12 @@
     ]
   },
   {
-    "id": 25,
+    "id": 22,
     "sport": "futebol",
     "kickoff": "2026-12-20T15:15:00+00:00",
     "date": "Dom 20 Dez",
     "time": "15:15",
-    "is_today": false,
+    "is_today": true,
     "match": "Celta - Atleti",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -391,12 +345,12 @@
     ]
   },
   {
-    "id": 26,
+    "id": 23,
     "sport": "futebol",
     "kickoff": "2026-12-20T15:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "15:30",
-    "is_today": false,
+    "is_today": true,
     "match": "CD Nacional - Moreirense",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
@@ -406,12 +360,12 @@
     ]
   },
   {
-    "id": 27,
+    "id": 24,
     "sport": "futebol",
     "kickoff": "2026-12-20T16:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "16:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Arsenal - Man United",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -421,12 +375,12 @@
     ]
   },
   {
-    "id": 28,
+    "id": 25,
     "sport": "futebol",
     "kickoff": "2026-12-20T16:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "16:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Union Berlin - Hoffenheim",
     "competition": "Bundesliga",
     "competition_key": "liga-alema",
@@ -436,12 +390,12 @@
     ]
   },
   {
-    "id": 29,
+    "id": 26,
     "sport": "futebol",
     "kickoff": "2026-12-20T17:00:00+00:00",
     "date": "Dom 20 Dez",
     "time": "17:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Genoa - Udinese",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
@@ -451,12 +405,12 @@
     ]
   },
   {
-    "id": 30,
+    "id": 27,
     "sport": "futebol",
     "kickoff": "2026-12-20T17:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "17:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Alavés - Elche",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -466,12 +420,12 @@
     ]
   },
   {
-    "id": 31,
+    "id": 28,
     "sport": "futebol",
     "kickoff": "2026-12-20T18:00:00+00:00",
     "date": "Dom 20 Dez",
     "time": "18:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Amadora - Marítimo",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
@@ -481,12 +435,12 @@
     ]
   },
   {
-    "id": 32,
+    "id": 29,
     "sport": "futebol",
     "kickoff": "2026-12-20T18:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "18:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Schalke - M'gladbach",
     "competition": "Bundesliga",
     "competition_key": "liga-alema",
@@ -496,12 +450,12 @@
     ]
   },
   {
-    "id": 33,
+    "id": 30,
     "sport": "futebol",
     "kickoff": "2026-12-20T19:00:00+00:00",
     "date": "Dom 20 Dez",
     "time": "19:00",
-    "is_today": false,
+    "is_today": true,
     "match": "PSV - Zwolle",
     "competition": "Eredivisie",
     "competition_key": "liga-holandesa",
@@ -511,12 +465,12 @@
     ]
   },
   {
-    "id": 34,
+    "id": 31,
     "sport": "futebol",
     "kickoff": "2026-12-20T19:45:00+00:00",
     "date": "Dom 20 Dez",
     "time": "19:45",
-    "is_today": false,
+    "is_today": true,
     "match": "Atalanta - Napoli",
     "competition": "Serie A",
     "competition_key": "liga-italiana",
@@ -526,12 +480,12 @@
     ]
   },
   {
-    "id": 35,
+    "id": 32,
     "sport": "futebol",
     "kickoff": "2026-12-20T20:00:00+00:00",
     "date": "Dom 20 Dez",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Deportivo - Real Madrid",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -541,13 +495,103 @@
     ]
   },
   {
-    "id": 36,
+    "id": 33,
     "sport": "futebol",
     "kickoff": "2026-12-20T20:30:00+00:00",
     "date": "Dom 20 Dez",
     "time": "20:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Santa Clara - Vitória SC",
+    "competition": "Liga Portugal",
+    "competition_key": "liga-portugal",
+    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
+    "channels": [
+      "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 34,
+    "sport": "futebol",
+    "kickoff": "2026-12-21T14:45:00+00:00",
+    "date": "Seg 21 Dez",
+    "time": "14:45",
+    "is_today": false,
+    "match": "Al Riyadh - Al-Hilal Saudi FC",
+    "competition": "Liga Arábia Saudita",
+    "competition_key": "liga-arabia-saudita",
+    "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
+    "channels": [
+      "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 35,
+    "sport": "futebol",
+    "kickoff": "2026-12-21T17:00:00+00:00",
+    "date": "Seg 21 Dez",
+    "time": "17:00",
+    "is_today": false,
+    "match": "Al-Ittihad FC - Al Shabab",
+    "competition": "Liga Arábia Saudita",
+    "competition_key": "liga-arabia-saudita",
+    "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
+    "channels": [
+      "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 36,
+    "sport": "futebol",
+    "kickoff": "2026-12-21T18:45:00+00:00",
+    "date": "Seg 21 Dez",
+    "time": "18:45",
+    "is_today": false,
+    "match": "Rio Ave - SL Benfica",
+    "competition": "Liga Portugal",
+    "competition_key": "liga-portugal",
+    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
+    "channels": [
+      "SPORT TV 2"
+    ]
+  },
+  {
+    "id": 37,
+    "sport": "futebol",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "date": "Seg 21 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Athletic - Real Betis",
+    "competition": "LA Liga",
+    "competition_key": "liga-espanhola",
+    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 38,
+    "sport": "futebol",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "date": "Seg 21 Dez",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Chelsea - Aston Villa",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 39,
+    "sport": "futebol",
+    "kickoff": "2026-12-21T20:45:00+00:00",
+    "date": "Seg 21 Dez",
+    "time": "20:45",
+    "is_today": false,
+    "match": "Famalicão - Porto",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
     "competition_icon": "assets/icons/competicoes/liga-portugal.png",

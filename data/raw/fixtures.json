@@ -1,37 +1,7 @@
 {
-  "fetched_at": "2026-12-19T23:40:34.698209+00:00",
-  "date": "2026-12-19",
+  "fetched_at": "2026-12-20T02:53:08.033441+00:00",
+  "date": "2026-12-20",
   "fixtures": [
-    {
-      "id": "fd-558482",
-      "source": "football-data",
-      "kickoff": "2026-12-18T17:30:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "postponed": false
-    },
-    {
-      "id": "fd-565894",
-      "source": "football-data",
-      "kickoff": "2026-12-18T19:30:00+00:00",
-      "league_id": 78,
-      "league": "Bundesliga",
-      "home": "Bayern",
-      "away": "Bremen",
-      "postponed": false
-    },
-    {
-      "id": "fd-558486",
-      "source": "football-data",
-      "kickoff": "2026-12-18T19:45:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Lecce",
-      "away": "Inter",
-      "postponed": false
-    },
     {
       "id": "fd-560695",
       "source": "football-data",
@@ -73,16 +43,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560698",
-      "source": "football-data",
-      "kickoff": "2026-12-19T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Bournemouth",
-      "away": "Coventry City",
-      "postponed": false
-    },
-    {
       "id": "fd-560696",
       "source": "football-data",
       "kickoff": "2026-12-19T15:00:00+00:00",
@@ -90,6 +50,16 @@
       "league": "Premier League",
       "home": "Man City",
       "away": "Hull City",
+      "postponed": false
+    },
+    {
+      "id": "fd-560698",
+      "source": "football-data",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Bournemouth",
+      "away": "Coventry City",
       "postponed": false
     },
     {
@@ -113,13 +83,13 @@
       "postponed": false
     },
     {
-      "id": "fd-564792",
+      "id": "fd-560700",
       "source": "football-data",
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "league_id": 140,
-      "league": "Primera Division",
-      "home": "Osasuna",
-      "away": "Villarreal",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Tottenham",
       "postponed": false
     },
     {
@@ -133,13 +103,13 @@
       "postponed": false
     },
     {
-      "id": "fd-560700",
+      "id": "fd-564792",
       "source": "football-data",
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Liverpool",
-      "away": "Tottenham",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Osasuna",
+      "away": "Villarreal",
       "postponed": false
     },
     {
@@ -213,13 +183,13 @@
       "postponed": false
     },
     {
-      "id": "fd-560693",
+      "id": "fd-558487",
       "source": "football-data",
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Brighton Hove",
-      "away": "Ipswich Town",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Torino",
+      "away": "Cagliari",
       "postponed": false
     },
     {
@@ -233,13 +203,13 @@
       "postponed": false
     },
     {
-      "id": "fd-558487",
+      "id": "fd-560693",
       "source": "football-data",
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Torino",
-      "away": "Cagliari",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Brighton Hove",
+      "away": "Ipswich Town",
       "postponed": false
     },
     {
@@ -370,6 +340,26 @@
       "league": "Primeira Liga",
       "home": "Santa Clara",
       "away": "Vitória SC",
+      "postponed": false
+    },
+    {
+      "id": 1603051,
+      "source": "api-football",
+      "kickoff": "2026-12-21T14:45:00+00:00",
+      "league_id": 307,
+      "league": "Pro League",
+      "home": "Al Riyadh",
+      "away": "Al-Hilal Saudi FC",
+      "postponed": false
+    },
+    {
+      "id": 1603048,
+      "source": "api-football",
+      "kickoff": "2026-12-21T17:00:00+00:00",
+      "league_id": 307,
+      "league": "Pro League",
+      "home": "Al-Ittihad FC",
+      "away": "Al Shabab",
       "postponed": false
     },
     {
