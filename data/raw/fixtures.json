@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T14:58:20.372897+00:00",
+  "fetched_at": "2026-12-20T19:03:39.016463+00:00",
   "date": "2026-12-20",
   "fixtures": [
     {
@@ -373,16 +373,6 @@
       "postponed": false
     },
     {
-      "id": "fd-564788",
-      "source": "football-data",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "league_id": 140,
-      "league": "Primera Division",
-      "home": "Athletic",
-      "away": "Real Betis",
-      "postponed": false
-    },
-    {
       "id": "fd-560701",
       "source": "football-data",
       "kickoff": "2026-12-21T20:00:00+00:00",
@@ -390,6 +380,16 @@
       "league": "Premier League",
       "home": "Chelsea",
       "away": "Aston Villa",
+      "postponed": false
+    },
+    {
+      "id": "fd-564788",
+      "source": "football-data",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Athletic",
+      "away": "Real Betis",
       "postponed": false
     },
     {
