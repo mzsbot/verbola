@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T01:48:32.954210+00:00",
+  "fetched_at": "2026-12-21T08:06:29.207032+00:00",
   "date": "2026-12-21",
   "fixtures": [
     {
@@ -33,13 +33,13 @@
       "postponed": false
     },
     {
-      "id": "fd-558488",
+      "id": "fd-560693",
       "source": "football-data",
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "league_id": 135,
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "Monza",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Brighton Hove",
+      "away": "Ipswich Town",
       "postponed": false
     },
     {
@@ -53,13 +53,13 @@
       "postponed": false
     },
     {
-      "id": "fd-560693",
+      "id": "fd-558488",
       "source": "football-data",
       "kickoff": "2026-12-20T14:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Brighton Hove",
-      "away": "Ipswich Town",
+      "league_id": 135,
+      "league": "Serie A",
+      "home": "Venezia FC",
+      "away": "Monza",
       "postponed": false
     },
     {
@@ -93,16 +93,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560699",
-      "source": "football-data",
-      "kickoff": "2026-12-20T16:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Man United",
-      "postponed": false
-    },
-    {
       "id": "fd-565900",
       "source": "football-data",
       "kickoff": "2026-12-20T16:30:00+00:00",
@@ -110,6 +100,16 @@
       "league": "Bundesliga",
       "home": "Union Berlin",
       "away": "Hoffenheim",
+      "postponed": false
+    },
+    {
+      "id": "fd-560699",
+      "source": "football-data",
+      "kickoff": "2026-12-20T16:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Man United",
       "postponed": false
     },
     {
@@ -270,6 +270,76 @@
       "league": "Primeira Liga",
       "home": "Sporting CP",
       "away": "Estoril Praia",
+      "postponed": false
+    },
+    {
+      "id": "fd-560702",
+      "source": "football-data",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "postponed": false
+    },
+    {
+      "id": "fd-560705",
+      "source": "football-data",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Everton",
+      "away": "Sunderland",
+      "postponed": false
+    },
+    {
+      "id": "fd-560711",
+      "source": "football-data",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "postponed": false
+    },
+    {
+      "id": "fd-560709",
+      "source": "football-data",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "postponed": false
+    },
+    {
+      "id": "fd-560708",
+      "source": "football-data",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Fulham",
+      "away": "Brighton Hove",
+      "postponed": false
+    },
+    {
+      "id": "fd-560710",
+      "source": "football-data",
+      "kickoff": "2026-12-26T17:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "postponed": false
+    },
+    {
+      "id": "fd-560707",
+      "source": "football-data",
+      "kickoff": "2026-12-26T20:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Newcastle",
+      "away": "Man City",
       "postponed": false
     }
   ],
