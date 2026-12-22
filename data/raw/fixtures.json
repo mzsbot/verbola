@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T08:13:08.230165+00:00",
+  "fetched_at": "2026-12-22T16:20:03.905393+00:00",
   "date": "2026-12-22",
   "fixtures": [
     {
@@ -103,6 +103,16 @@
       "postponed": false
     },
     {
+      "id": "fd-560709",
+      "source": "football-data",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "postponed": false
+    },
+    {
       "id": "fd-560705",
       "source": "football-data",
       "kickoff": "2026-12-26T15:00:00+00:00",
@@ -120,16 +130,6 @@
       "league": "Premier League",
       "home": "Ipswich Town",
       "away": "Brentford",
-      "postponed": false
-    },
-    {
-      "id": "fd-560709",
-      "source": "football-data",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Tottenham",
-      "away": "Bournemouth",
       "postponed": false
     },
     {
