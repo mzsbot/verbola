@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T01:06:16.035370+00:00",
+  "scraped_at": "2026-12-22T08:13:07.166215+00:00",
   "programmes": [
     {
       "channel": "DAZN 2",
@@ -722,6 +722,15 @@
       "away": "SLB"
     },
     {
+      "channel": "Benfica TV",
+      "start": "2026-12-23T08:16:00+00:00",
+      "stop": "2026-12-23T09:59:00+00:00",
+      "title": "Gil Vicente x SLB - Liga Next Gen - Sub 23",
+      "info": "Transmissão dos jogos do SLB na Liga Next Gen.",
+      "home": "Gil Vicente",
+      "away": "SLB"
+    },
+    {
       "channel": "DAZN 1",
       "start": "2026-12-23T10:00:00+00:00",
       "stop": "2026-12-23T12:00:00+00:00",
@@ -776,6 +785,15 @@
       "away": "Fulham"
     },
     {
+      "channel": "SPORT TV 1",
+      "start": "2026-12-23T15:50:00+00:00",
+      "stop": "2026-12-23T18:16:00+00:00",
+      "title": "Al Ahli x Al Nassr - Final - Futebol - Saudi Super Cup (Live)",
+      "info": "Transmissão, em direto, do jogo da Supertaça da Arábia Saudita de futebol, entre Al Ahli e Al Nassr.",
+      "home": "Al Ahli",
+      "away": "Al Nassr"
+    },
+    {
       "channel": "DAZN 1",
       "start": "2026-12-23T16:00:00+00:00",
       "stop": "2026-12-23T18:00:00+00:00",
@@ -805,6 +823,15 @@
     {
       "channel": "SPORT TV+",
       "start": "2026-12-23T17:47:00+00:00",
+      "stop": "2026-12-23T20:11:00+00:00",
+      "title": "Portimonense x Lourosa FC - Liga Portugal 2 (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre Portimonense e Lourosa FC.",
+      "home": "Portimonense",
+      "away": "Lourosa FC"
+    },
+    {
+      "channel": "SPORT TV+",
+      "start": "2026-12-23T17:48:00+00:00",
       "stop": "2026-12-23T20:11:00+00:00",
       "title": "Portimonense x Lourosa FC - Liga Portugal 2 (Live)",
       "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre Portimonense e Lourosa FC.",
@@ -1211,6 +1238,15 @@
       "channel": "Benfica TV",
       "start": "2026-12-25T11:02:00+00:00",
       "stop": "2026-12-25T12:46:00+00:00",
+      "title": "Gil Vicente x SLB - Liga Next Gen - Sub 23",
+      "info": "Transmissão dos jogos do SLB na Liga Next Gen.",
+      "home": "Gil Vicente",
+      "away": "SLB"
+    },
+    {
+      "channel": "Benfica TV",
+      "start": "2026-12-25T11:31:00+00:00",
+      "stop": "2026-12-25T13:15:00+00:00",
       "title": "Gil Vicente x SLB - Liga Next Gen - Sub 23",
       "info": "Transmissão dos jogos do SLB na Liga Next Gen.",
       "home": "Gil Vicente",
@@ -1667,6 +1703,15 @@
       "away": "AFC Bournemouth"
     },
     {
+      "channel": "Benfica TV",
+      "start": "2026-12-26T23:09:00+00:00",
+      "stop": "2026-12-27T00:53:00+00:00",
+      "title": "Gil Vicente x SLB - Liga Next Gen - Sub 23",
+      "info": "Transmissão dos jogos do SLB na Liga Next Gen.",
+      "home": "Gil Vicente",
+      "away": "SLB"
+    },
+    {
       "channel": "DAZN 2",
       "start": "2026-12-26T23:30:00+00:00",
       "stop": "2026-12-27T01:30:00+00:00",
@@ -1674,6 +1719,258 @@
       "info": "Assiste ao jogo da Premier League entre Hull City x Liverpool.",
       "home": "Hull City",
       "away": "Liverpool"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T00:20:00+00:00",
+      "stop": "2026-12-27T02:10:00+00:00",
+      "title": "Liga Europa",
+      "info": "Assiste ao jogo da UEFA Europa League entre Real Sociedad x Torreense.",
+      "home": "Real Sociedad",
+      "away": "Torreense"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2026-12-27T01:30:00+00:00",
+      "stop": "2026-12-27T03:25:00+00:00",
+      "title": "Newcastle United x Manchester City - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Newcastle United x Manchester City.",
+      "home": "Newcastle United",
+      "away": "Manchester City"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T02:10:00+00:00",
+      "stop": "2026-12-27T04:00:00+00:00",
+      "title": "UEFA Youth League",
+      "info": "Assiste ao jogo da UEFA Youth League entre Arsenal x Real Madrid.",
+      "home": "Arsenal",
+      "away": "Real Madrid"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T04:00:00+00:00",
+      "stop": "2026-12-27T06:00:00+00:00",
+      "title": "GVVV Veenendaal x Feyenoord - KNVB Cup",
+      "info": "Assiste ao jogo da KNVB Cup entre GVVV Veenendaal x Feyenoord.",
+      "home": "GVVV Veenendaal",
+      "away": "Feyenoord"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2026-12-27T04:00:00+00:00",
+      "stop": "2026-12-27T06:00:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Rayo Vallecano x Málaga.",
+      "home": "Rayo Vallecano",
+      "away": "Málaga"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T06:00:00+00:00",
+      "stop": "2026-12-27T08:00:00+00:00",
+      "title": "Bundesliga",
+      "info": "Assiste ao jogo da Bundesliga entre Freiburg x Stuttgart.",
+      "home": "Freiburg",
+      "away": "Stuttgart"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2026-12-27T07:00:00+00:00",
+      "stop": "2026-12-27T08:50:00+00:00",
+      "title": "Tottenham Hotspur x AFC Bournemouth - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Tottenham Hotspur x AFC Bournemouth.",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T08:00:00+00:00",
+      "stop": "2026-12-27T09:46:00+00:00",
+      "title": "Liga Europa",
+      "info": "Assiste ao jogo da UEFA Europa League entre Celje x Olympiakos Piraeus.",
+      "home": "Celje",
+      "away": "Olympiakos Piraeus"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T09:46:00+00:00",
+      "stop": "2026-12-27T11:35:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League enter Real Betis x Como.",
+      "home": "Real Betis",
+      "away": "Como"
+    },
+    {
+      "channel": "SPORT TV 1",
+      "start": "2026-12-27T10:50:00+00:00",
+      "stop": "2026-12-27T13:15:00+00:00",
+      "title": "GD Chaves x SCU Torreense - Liga Portugal 2 (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre GD Chaves e SCU Torreense.",
+      "home": "GD Chaves",
+      "away": "SCU Torreense"
+    },
+    {
+      "channel": "SPORT TV 3",
+      "start": "2026-12-27T11:55:00+00:00",
+      "stop": "2026-12-27T14:00:00+00:00",
+      "title": "Heart of Midlothian x Hibernian - Liga Escocesa (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Escocesa de futebol, entre Heart of Midlothian e Hibernian.",
+      "home": "Heart of Midlothian",
+      "away": "Hibernian"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T12:00:00+00:00",
+      "stop": "2026-12-27T13:50:00+00:00",
+      "title": "Hull City x Liverpool - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Hull City x Liverpool.",
+      "home": "Hull City",
+      "away": "Liverpool"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2026-12-27T13:00:00+00:00",
+      "stop": "2026-12-27T15:00:00+00:00",
+      "title": "Panathinaikos x Brighton & Hove Albion - UEFA Conference League",
+      "info": "Assiste ao jogo da UEFA Conference League entre Assiste ao jogo da UEFA Conference League entre.",
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2026-12-27T13:35:00+00:00",
+      "stop": "2026-12-27T15:30:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre Aston Villa x PSG.",
+      "home": "Aston Villa",
+      "away": "PSG"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T13:50:00+00:00",
+      "stop": "2026-12-27T16:05:00+00:00",
+      "title": "Coventry City x Chelsea - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Coventry City x Chelsea.",
+      "home": "Coventry City",
+      "away": "Chelsea"
+    },
+    {
+      "channel": "SPORT TV 2",
+      "start": "2026-12-27T13:50:00+00:00",
+      "stop": "2026-12-27T16:15:00+00:00",
+      "title": "AFS x FC Porto B - Liga Portugal 2 (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre AFS e FC Porto B.",
+      "home": "AFS",
+      "away": "FC Porto B"
+    },
+    {
+      "channel": "SPORT TV+",
+      "start": "2026-12-27T13:50:00+00:00",
+      "stop": "2026-12-27T16:15:00+00:00",
+      "title": "AFS x FC Porto B - Liga Portugal 2 (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre AFS e FC Porto B.",
+      "home": "AFS",
+      "away": "FC Porto B"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2026-12-27T15:00:00+00:00",
+      "stop": "2026-12-27T17:00:00+00:00",
+      "title": "Bundesliga",
+      "info": "Assiste ao jogo da Bundesliga entre RB Leipzig x Borussia Dortmund.",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund"
+    },
+    {
+      "channel": "SPORT TV 1",
+      "start": "2026-12-27T15:20:00+00:00",
+      "stop": "2026-12-27T17:55:00+00:00",
+      "title": "Liga Portugal Betclic (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal Betclic de futebol, entre Santa Clara e Estrela Amadora.",
+      "home": "Santa Clara",
+      "away": "Estrela da Amadora"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T16:20:00+00:00",
+      "stop": "2026-12-27T18:40:00+00:00",
+      "title": "Manchester United x Nottingham Forest - Premier League",
+      "info": "Manchester United x Nottingham Forest.",
+      "home": "Manchester United",
+      "away": "Nottingham Forest"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2026-12-27T17:00:00+00:00",
+      "stop": "2026-12-27T19:00:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao Jogo da UEFA Champions League entre PSV x Atlético De Madrid.",
+      "home": "PSV",
+      "away": "Atlético de Madrid"
+    },
+    {
+      "channel": "SPORT TV 2",
+      "start": "2026-12-27T17:50:00+00:00",
+      "stop": "2026-12-27T20:15:00+00:00",
+      "title": "FC Felgueiras x Académica - Liga Portugal 2 (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre FC Felgueiras e Académica.",
+      "home": "FC Felgueiras",
+      "away": "Académica"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2026-12-27T18:50:00+00:00",
+      "stop": "2026-12-27T20:50:00+00:00",
+      "title": "Crystal Palace x Arsenal - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Crystal Palace x Arsenal.",
+      "home": "Crystal Palace",
+      "away": "Arsenal"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2026-12-27T19:00:00+00:00",
+      "stop": "2026-12-27T21:00:00+00:00",
+      "title": "Coventry City x Chelsea - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Coventry City x Chelsea.",
+      "home": "Coventry City",
+      "away": "Chelsea"
+    },
+    {
+      "channel": "SPORT TV 1",
+      "start": "2026-12-27T20:20:00+00:00",
+      "stop": "2026-12-27T22:45:00+00:00",
+      "title": "SC Farense x Portimonense - Liga Portugal 2 (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre SC Farense e Portimonense.",
+      "home": "SC Farense",
+      "away": "Portimonense"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2026-12-27T21:00:00+00:00",
+      "stop": "2026-12-27T23:00:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre Liverpool x FC Porto.",
+      "home": "Liverpool",
+      "away": "FC Porto"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2026-12-27T23:00:00+00:00",
+      "stop": "2026-12-28T00:55:00+00:00",
+      "title": "Manchester United x Nottingham Forest - Premier League",
+      "info": "Manchester United x Nottingham Forest.",
+      "home": "Manchester United",
+      "away": "Nottingham Forest"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2026-12-27T23:00:00+00:00",
+      "stop": "2026-12-28T01:35:00+00:00",
+      "title": "Liga Europa",
+      "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x OFI Crete.",
+      "home": "SL Benfica",
+      "away": "OFI Crete"
     }
   ]
 }

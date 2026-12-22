@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T01:06:17.390952+00:00",
+  "fetched_at": "2026-12-22T08:13:08.230165+00:00",
   "date": "2026-12-22",
   "fixtures": [
     {
@@ -103,16 +103,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560709",
-      "source": "football-data",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "postponed": false
-    },
-    {
       "id": "fd-560705",
       "source": "football-data",
       "kickoff": "2026-12-26T15:00:00+00:00",
@@ -133,6 +123,16 @@
       "postponed": false
     },
     {
+      "id": "fd-560709",
+      "source": "football-data",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "postponed": false
+    },
+    {
       "id": "fd-560710",
       "source": "football-data",
       "kickoff": "2026-12-26T17:30:00+00:00",
@@ -150,6 +150,46 @@
       "league": "Premier League",
       "home": "Newcastle",
       "away": "Man City",
+      "postponed": false
+    },
+    {
+      "id": "fd-560706",
+      "source": "football-data",
+      "kickoff": "2026-12-27T14:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "postponed": false
+    },
+    {
+      "id": "fd-567395",
+      "source": "football-data",
+      "kickoff": "2026-12-27T15:30:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Santa Clara",
+      "away": "Amadora",
+      "postponed": false
+    },
+    {
+      "id": "fd-560703",
+      "source": "football-data",
+      "kickoff": "2026-12-27T16:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Man United",
+      "away": "Nottingham",
+      "postponed": false
+    },
+    {
+      "id": "fd-560704",
+      "source": "football-data",
+      "kickoff": "2026-12-27T19:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
       "postponed": false
     }
   ],
