@@ -1,67 +1,7 @@
 {
-  "fetched_at": "2026-12-22T21:44:35.406419+00:00",
-  "date": "2026-12-22",
+  "fetched_at": "2026-12-23T01:52:38.061891+00:00",
+  "date": "2026-12-23",
   "fixtures": [
-    {
-      "id": 1603051,
-      "source": "api-football",
-      "kickoff": "2026-12-21T14:45:00+00:00",
-      "league_id": 307,
-      "league": "Pro League",
-      "home": "Al Riyadh",
-      "away": "Al-Hilal Saudi FC",
-      "postponed": false
-    },
-    {
-      "id": 1603048,
-      "source": "api-football",
-      "kickoff": "2026-12-21T17:00:00+00:00",
-      "league_id": 307,
-      "league": "Pro League",
-      "home": "Al-Ittihad FC",
-      "away": "Al Shabab",
-      "postponed": false
-    },
-    {
-      "id": "fd-567383",
-      "source": "football-data",
-      "kickoff": "2026-12-21T18:45:00+00:00",
-      "league_id": 94,
-      "league": "Primeira Liga",
-      "home": "Rio Ave",
-      "away": "SL Benfica",
-      "postponed": false
-    },
-    {
-      "id": "fd-560701",
-      "source": "football-data",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "postponed": false
-    },
-    {
-      "id": "fd-564788",
-      "source": "football-data",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "league_id": 140,
-      "league": "Primera Division",
-      "home": "Athletic",
-      "away": "Real Betis",
-      "postponed": false
-    },
-    {
-      "id": "fd-567387",
-      "source": "football-data",
-      "kickoff": "2026-12-21T20:45:00+00:00",
-      "league_id": 94,
-      "league": "Primeira Liga",
-      "home": "Famalicão",
-      "away": "Porto",
-      "postponed": false
-    },
     {
       "id": "fd-567384",
       "source": "football-data",
@@ -93,6 +33,16 @@
       "postponed": false
     },
     {
+      "id": "fd-560708",
+      "source": "football-data",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Fulham",
+      "away": "Brighton Hove",
+      "postponed": false
+    },
+    {
       "id": "fd-560709",
       "source": "football-data",
       "kickoff": "2026-12-26T15:00:00+00:00",
@@ -120,16 +70,6 @@
       "league": "Premier League",
       "home": "Ipswich Town",
       "away": "Brentford",
-      "postponed": false
-    },
-    {
-      "id": "fd-560708",
-      "source": "football-data",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Fulham",
-      "away": "Brighton Hove",
       "postponed": false
     },
     {
