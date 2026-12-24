@@ -2,36 +2,6 @@
   {
     "id": 0,
     "sport": "futebol",
-    "kickoff": "2026-12-22T18:45:00+00:00",
-    "date": "Ter 22 Dez",
-    "time": "18:45",
-    "is_today": false,
-    "match": "Braga - Acad. Viseu",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "SPORT TV 2"
-    ]
-  },
-  {
-    "id": 1,
-    "sport": "futebol",
-    "kickoff": "2026-12-22T20:45:00+00:00",
-    "date": "Ter 22 Dez",
-    "time": "20:45",
-    "is_today": false,
-    "match": "Sporting CP - Estoril Praia",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "SPORT TV 1"
-    ]
-  },
-  {
-    "id": 2,
-    "sport": "futebol",
     "kickoff": "2026-12-26T12:30:00+00:00",
     "date": "Sáb 26 Dez",
     "time": "12:30",
@@ -45,7 +15,7 @@
     ]
   },
   {
-    "id": 3,
+    "id": 1,
     "sport": "futebol",
     "kickoff": "2026-12-26T15:00:00+00:00",
     "date": "Sáb 26 Dez",
@@ -60,7 +30,7 @@
     ]
   },
   {
-    "id": 4,
+    "id": 2,
     "sport": "futebol",
     "kickoff": "2026-12-26T15:00:00+00:00",
     "date": "Sáb 26 Dez",
@@ -75,7 +45,7 @@
     ]
   },
   {
-    "id": 5,
+    "id": 3,
     "sport": "futebol",
     "kickoff": "2026-12-26T15:00:00+00:00",
     "date": "Sáb 26 Dez",
@@ -90,7 +60,7 @@
     ]
   },
   {
-    "id": 6,
+    "id": 4,
     "sport": "futebol",
     "kickoff": "2026-12-26T15:00:00+00:00",
     "date": "Sáb 26 Dez",
@@ -105,7 +75,7 @@
     ]
   },
   {
-    "id": 7,
+    "id": 5,
     "sport": "futebol",
     "kickoff": "2026-12-26T17:30:00+00:00",
     "date": "Sáb 26 Dez",
@@ -120,7 +90,7 @@
     ]
   },
   {
-    "id": 8,
+    "id": 6,
     "sport": "futebol",
     "kickoff": "2026-12-26T20:00:00+00:00",
     "date": "Sáb 26 Dez",

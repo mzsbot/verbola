@@ -1,27 +1,7 @@
 {
-  "fetched_at": "2026-12-23T21:43:22.268110+00:00",
-  "date": "2026-12-23",
+  "fetched_at": "2026-12-24T02:04:35.401288+00:00",
+  "date": "2026-12-24",
   "fixtures": [
-    {
-      "id": "fd-567384",
-      "source": "football-data",
-      "kickoff": "2026-12-22T18:45:00+00:00",
-      "league_id": 94,
-      "league": "Primeira Liga",
-      "home": "Braga",
-      "away": "Acad. Viseu",
-      "postponed": false
-    },
-    {
-      "id": "fd-567385",
-      "source": "football-data",
-      "kickoff": "2026-12-22T20:45:00+00:00",
-      "league_id": 94,
-      "league": "Primeira Liga",
-      "home": "Sporting CP",
-      "away": "Estoril Praia",
-      "postponed": false
-    },
     {
       "id": "fd-560702",
       "source": "football-data",
