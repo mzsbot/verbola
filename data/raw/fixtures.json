@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T02:04:35.401288+00:00",
+  "fetched_at": "2026-12-24T09:39:09.736795+00:00",
   "date": "2026-12-24",
   "fixtures": [
     {
@@ -13,13 +13,13 @@
       "postponed": false
     },
     {
-      "id": "fd-560708",
+      "id": "fd-560711",
       "source": "football-data",
       "kickoff": "2026-12-26T15:00:00+00:00",
       "league_id": 39,
       "league": "Premier League",
-      "home": "Fulham",
-      "away": "Brighton Hove",
+      "home": "Ipswich Town",
+      "away": "Brentford",
       "postponed": false
     },
     {
@@ -43,13 +43,13 @@
       "postponed": false
     },
     {
-      "id": "fd-560711",
+      "id": "fd-560708",
       "source": "football-data",
       "kickoff": "2026-12-26T15:00:00+00:00",
       "league_id": 39,
       "league": "Premier League",
-      "home": "Ipswich Town",
-      "away": "Brentford",
+      "home": "Fulham",
+      "away": "Brighton Hove",
       "postponed": false
     },
     {
@@ -110,6 +110,66 @@
       "league": "Premier League",
       "home": "Crystal Palace",
       "away": "Arsenal",
+      "postponed": false
+    },
+    {
+      "id": "fd-567399",
+      "source": "football-data",
+      "kickoff": "2026-12-28T18:00:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Marítimo",
+      "away": "Braga",
+      "postponed": false
+    },
+    {
+      "id": "fd-567398",
+      "source": "football-data",
+      "kickoff": "2026-12-28T18:45:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "postponed": false
+    },
+    {
+      "id": "fd-567394",
+      "source": "football-data",
+      "kickoff": "2026-12-28T20:45:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Porto",
+      "away": "CD Nacional",
+      "postponed": false
+    },
+    {
+      "id": "fd-560719",
+      "source": "football-data",
+      "kickoff": "2026-12-29T19:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Tottenham",
+      "away": "Brighton Hove",
+      "postponed": false
+    },
+    {
+      "id": "fd-560716",
+      "source": "football-data",
+      "kickoff": "2026-12-29T19:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "postponed": false
+    },
+    {
+      "id": "fd-560720",
+      "source": "football-data",
+      "kickoff": "2026-12-29T20:15:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Everton",
+      "away": "Man City",
       "postponed": false
     }
   ],
