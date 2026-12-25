@@ -1,409 +1,13 @@
 {
-  "scraped_at": "2026-12-24T21:45:26.526464+00:00",
+  "scraped_at": "2026-12-25T01:59:30.125126+00:00",
   "programmes": [
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T00:00:00+00:00",
-      "stop": "2026-12-23T02:00:00+00:00",
-      "title": "Liga Europa",
-      "info": "Assiste ao jogo da UEFA Europa League entre Real Sociedad x Torreense.",
-      "home": "Real Sociedad",
-      "away": "Torreense"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T00:20:00+00:00",
-      "stop": "2026-12-23T02:10:00+00:00",
-      "title": "Arsenal x Manchester United - Premier League",
-      "info": "Assiste ao jogo da Premier League entre Arsenal x Manchester United.",
-      "home": "Arsenal",
-      "away": "Manchester United"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T00:25:00+00:00",
-      "stop": "2026-12-23T02:15:00+00:00",
-      "title": "Arsenal x Manchester United - Premier League",
-      "info": "Assiste ao jogo da Premier League entre Arsenal x Manchester United.",
-      "home": "Arsenal",
-      "away": "Manchester United"
-    },
-    {
-      "channel": "DAZN 3",
-      "start": "2026-12-23T00:50:00+00:00",
-      "stop": "2026-12-23T01:00:00+00:00",
-      "title": "Champions League",
-      "info": "Assiste ao jogo da UEFA Champions League entre Roma x Sporting CP.",
-      "home": "Roma",
-      "away": "Sporting CP"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T02:00:00+00:00",
-      "stop": "2026-12-23T04:00:00+00:00",
-      "title": "Go Ahead Eagles x Ajax - Eredivisie",
-      "info": "Assiste ao jogo da Eredivisie ente Go Ahead Eagles x Ajax.",
-      "home": "Go Ahead Eagles",
-      "away": "Ajax"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T02:10:00+00:00",
-      "stop": "2026-12-23T04:00:00+00:00",
-      "title": "Liga Europa",
-      "info": "Assiste ao jogo da UEFA Europa League entre Hapoel Be'Er Sheva x Juventus.",
-      "home": "Hapoel Be'er Sheva",
-      "away": "Juventus"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T02:15:00+00:00",
-      "stop": "2026-12-23T04:15:00+00:00",
-      "title": "Liga Europa",
-      "info": "Assiste ao jogo da UEFA Europa League entre Hapoel Be'Er Sheva x Juventus.",
-      "home": "Hapoel Be'er Sheva",
-      "away": "Juventus"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T04:00:00+00:00",
-      "stop": "2026-12-23T06:00:00+00:00",
-      "title": "Twente x Kairat - UEFA Conference League",
-      "info": "Assiste ao jogo da UEFA Conference League entre Twente x Kairat.",
-      "home": "Twente",
-      "away": "Kairat"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T04:00:00+00:00",
-      "stop": "2026-12-23T06:00:00+00:00",
-      "title": "PSV x Vitesse - KNVB Cup",
-      "info": "Assiste ao jogo da KNVB Cup entre PSV x Vitesse.",
-      "home": "PSV",
-      "away": "Vitesse"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T04:15:00+00:00",
-      "stop": "2026-12-23T06:00:00+00:00",
-      "title": "PSV x Vitesse - KNVB Cup",
-      "info": "Assiste ao jogo da KNVB Cup entre PSV x Vitesse.",
-      "home": "PSV",
-      "away": "Vitesse"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T06:00:00+00:00",
-      "stop": "2026-12-23T08:00:00+00:00",
-      "title": "LaLiga Hypermotion",
-      "info": "Assiste ao jogo da LALIGA Hypermotion entre Celta De Vigo Ii x Eldense.",
-      "home": "Celta de Vigo II",
-      "away": "Eldense"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T06:00:00+00:00",
-      "stop": "2026-12-23T08:00:00+00:00",
-      "title": "Liga Europa",
-      "info": "Assiste ao jogo da UEFA Europa League entre Anderlecht x Hoffenheim.",
-      "home": "Anderlecht",
-      "away": "Hoffenheim"
-    },
-    {
-      "channel": "Benfica TV",
-      "start": "2026-12-23T08:00:00+00:00",
-      "stop": "2026-12-23T10:00:00+00:00",
-      "title": "Gil Vicente x SLB - Liga Next Gen - Sub 23",
-      "info": "Transmissão dos jogos do SLB na Liga Next Gen.",
-      "home": "Gil Vicente",
-      "away": "SLB"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T08:00:00+00:00",
-      "stop": "2026-12-23T10:00:00+00:00",
-      "title": "Liga Europa",
-      "info": "Assiste ao jogo da UEFA Europa League entre Olympique Marseille x Celta De Vigo.",
-      "home": "Olympique Marseille",
-      "away": "Celta de Vigo"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T08:00:00+00:00",
-      "stop": "2026-12-23T10:00:00+00:00",
-      "title": "Champions League",
-      "info": "Assiste ao jogo da UEFA Champions League entre Slovan Bratislava x Shakhtar Donetsk.",
-      "home": "Slovan Bratislava",
-      "away": "Shakhtar Donetsk"
-    },
-    {
-      "channel": "Benfica TV",
-      "start": "2026-12-23T08:15:00+00:00",
-      "stop": "2026-12-23T09:59:00+00:00",
-      "title": "Gil Vicente x SLB - Liga Next Gen - Sub 23",
-      "info": "Transmissão dos jogos do SLB na Liga Next Gen.",
-      "home": "Gil Vicente",
-      "away": "SLB"
-    },
-    {
-      "channel": "Benfica TV",
-      "start": "2026-12-23T08:16:00+00:00",
-      "stop": "2026-12-23T09:59:00+00:00",
-      "title": "Gil Vicente x SLB - Liga Next Gen - Sub 23",
-      "info": "Transmissão dos jogos do SLB na Liga Next Gen.",
-      "home": "Gil Vicente",
-      "away": "SLB"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T10:00:00+00:00",
-      "stop": "2026-12-23T12:00:00+00:00",
-      "title": "Bundesliga",
-      "info": "Assiste ao jogo da Bundesliga entre Bayer Leverkusen x Eintracht Frankfurt.",
-      "home": "Bayer Leverkusen",
-      "away": "Eintracht Frankfurt"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T10:00:00+00:00",
-      "stop": "2026-12-23T12:00:00+00:00",
-      "title": "LaLiga EA Sports",
-      "info": "Assiste ao jogo da LALIGA entre Sevilla x Racing De Santander.",
-      "home": "Sevilla",
-      "away": "Racing de Santander"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T12:00:00+00:00",
-      "stop": "2026-12-23T14:00:00+00:00",
-      "title": "Liverpool x Tottenham Hotspur - Premier League",
-      "info": "Assiste ao jogo da Premier League entre Liverpool x Tottenham Hotspur.",
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T12:00:00+00:00",
-      "stop": "2026-12-23T14:00:00+00:00",
-      "title": "Champions League",
-      "info": "Assiste ao jogo da UEFA Champions League entre Roma x Sporting CP.",
-      "home": "Roma",
-      "away": "Sporting CP"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T14:00:00+00:00",
-      "stop": "2026-12-23T16:00:00+00:00",
-      "title": "Liga Europa",
-      "info": "Assiste ao jogo da UEFA Europa League entre Milan x Sunderland.",
-      "home": "Milan",
-      "away": "Sunderland"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T14:00:00+00:00",
-      "stop": "2026-12-23T16:00:00+00:00",
-      "title": "Leeds United x Fulham - Premier League",
-      "info": "Assiste ao jogo da Premier League entre Leeds United x Fulham.",
-      "home": "Leeds United",
-      "away": "Fulham"
-    },
-    {
-      "channel": "SPORT TV 1",
-      "start": "2026-12-23T15:50:00+00:00",
-      "stop": "2026-12-23T18:16:00+00:00",
-      "title": "Al Ahli x Al Nassr - Final - Futebol - Saudi Super Cup (Live)",
-      "info": "Transmissão, em direto, do jogo da Supertaça da Arábia Saudita de futebol, entre Al Ahli e Al Nassr.",
-      "home": "Al Ahli",
-      "away": "Al Nassr"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T16:00:00+00:00",
-      "stop": "2026-12-23T17:55:00+00:00",
-      "title": "Bundesliga",
-      "info": "Assiste ao jogo da Bundesliga entre Schalke 04 x Borussia M'Gladbach.",
-      "home": "Schalke 04",
-      "away": "Borussia M'gladbach"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T16:00:00+00:00",
-      "stop": "2026-12-23T18:00:00+00:00",
-      "title": "Champions League",
-      "info": "Assiste ao jogo da UEFA Champions League entre Arsenal x Real Madrid.",
-      "home": "Arsenal",
-      "away": "Real Madrid"
-    },
-    {
-      "channel": "DAZN 3",
-      "start": "2026-12-23T17:30:00+00:00",
-      "stop": "2026-12-23T19:25:00+00:00",
-      "title": "LaLiga EA Sports",
-      "info": "Assiste ao jogo da LALIGA entre Rayo Vallecano x Málaga.",
-      "home": "Rayo Vallecano",
-      "away": "Málaga"
-    },
-    {
-      "channel": "SPORT TV+",
-      "start": "2026-12-23T17:47:00+00:00",
-      "stop": "2026-12-23T20:11:00+00:00",
-      "title": "Portimonense x Lourosa FC - Liga Portugal 2 (Live)",
-      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre Portimonense e Lourosa FC.",
-      "home": "Portimonense",
-      "away": "Lourosa FC"
-    },
-    {
-      "channel": "SPORT TV+",
-      "start": "2026-12-23T17:48:00+00:00",
-      "stop": "2026-12-23T20:11:00+00:00",
-      "title": "Portimonense x Lourosa FC - Liga Portugal 2 (Live)",
-      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre Portimonense e Lourosa FC.",
-      "home": "Portimonense",
-      "away": "Lourosa FC"
-    },
-    {
-      "channel": "SPORT TV 2",
-      "start": "2026-12-23T17:49:00+00:00",
-      "stop": "2026-12-23T20:10:00+00:00",
-      "title": "Portimonense x Lourosa FC - Liga Portugal 2 (Live)",
-      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre Portimonense e Lourosa FC.",
-      "home": "Portimonense",
-      "away": "Lourosa FC"
-    },
-    {
-      "channel": "DAZN 3",
-      "start": "2026-12-23T17:50:00+00:00",
-      "stop": "2026-12-23T19:45:00+00:00",
-      "title": "LaLiga EA Sports",
-      "info": "Assiste ao jogo da LALIGA entre Rayo Vallecano x Málaga.",
-      "home": "Rayo Vallecano",
-      "away": "Málaga"
-    },
-    {
-      "channel": "SPORT TV 2",
-      "start": "2026-12-23T17:50:00+00:00",
-      "stop": "2026-12-23T20:15:00+00:00",
-      "title": "Portimonense x Lourosa FC - Liga Portugal 2 (Live)",
-      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre Portimonense e Lourosa FC.",
-      "home": "Portimonense",
-      "away": "Lourosa FC"
-    },
-    {
-      "channel": "SPORT TV+",
-      "start": "2026-12-23T17:50:00+00:00",
-      "stop": "2026-12-23T20:15:00+00:00",
-      "title": "Portimonense x Lourosa FC - Liga Portugal 2 (Live)",
-      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre Portimonense e Lourosa FC.",
-      "home": "Portimonense",
-      "away": "Lourosa FC"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T17:55:00+00:00",
-      "stop": "2026-12-23T20:00:00+00:00",
-      "title": "Champions League",
-      "info": "Assiste ao jogo da UEFA Champions League entre Borussia Dortmund x Internazionale.",
-      "home": "Borussia Dortmund",
-      "away": "Internazionale"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T18:00:00+00:00",
-      "stop": "2026-12-23T20:15:00+00:00",
-      "title": "Champions League",
-      "info": "Assiste ao jogo da UEFA Champions League entre Borussia Dortmund x Internazionale.",
-      "home": "Borussia Dortmund",
-      "away": "Internazionale"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T19:00:00+00:00",
-      "stop": "2026-12-23T21:00:00+00:00",
-      "title": "Bundesliga",
-      "info": "Assiste ao jogo da Bundesliga entre Bayern München x Werder Bremen.",
-      "home": "Bayern München",
-      "away": "Werder Bremen"
-    },
-    {
-      "channel": "DAZN 3",
-      "start": "2026-12-23T20:00:00+00:00",
-      "stop": "2026-12-23T22:00:00+00:00",
-      "title": "Pafos x Hearts - UEFA Conference League",
-      "info": "Assiste ao UEfA Conference League entre Pafos x Hearts.",
-      "home": "Pafos",
-      "away": "Hearts"
-    },
-    {
-      "channel": "SPORT TV 1",
-      "start": "2026-12-23T20:04:00+00:00",
-      "stop": "2026-12-23T22:25:00+00:00",
-      "title": "CD Tondela x SL Benfica B - Liga Portugal 2 (Live)",
-      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre CD Tondela e Benfica B.",
-      "home": "CD Tondela",
-      "away": "SL Benfica B"
-    },
-    {
-      "channel": "SPORT TV 1",
-      "start": "2026-12-23T20:05:00+00:00",
-      "stop": "2026-12-23T22:30:00+00:00",
-      "title": "CD Tondela x SL Benfica B - Liga Portugal 2 (Live)",
-      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre CD Tondela e Benfica B.",
-      "home": "CD Tondela",
-      "away": "SL Benfica B"
-    },
-    {
-      "channel": "DAZN 3",
-      "start": "2026-12-23T20:10:00+00:00",
-      "stop": "2026-12-23T22:10:00+00:00",
-      "title": "Pafos x Hearts - UEFA Conference League",
-      "info": "Assiste ao UEfA Conference League entre Pafos x Hearts.",
-      "home": "Pafos",
-      "away": "Hearts"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T21:00:00+00:00",
-      "stop": "2026-12-23T23:00:00+00:00",
-      "title": "LaLiga EA Sports",
-      "info": "Assiste ao jogo da LaLiga entre Barcelona x Real Sociedad.",
-      "home": "Barcelona",
-      "away": "Real Sociedad"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T21:15:00+00:00",
-      "stop": "2026-12-23T23:15:00+00:00",
-      "title": "LaLiga EA Sports",
-      "info": "Assiste ao jogo da LaLiga entre Barcelona x Real Sociedad.",
-      "home": "Barcelona",
-      "away": "Real Sociedad"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-23T22:00:00+00:00",
-      "stop": "2026-12-24T00:00:00+00:00",
-      "title": "Champions League",
-      "info": "Assiste ao jogo da UEFA Champions League entre Aston Villa x PSG.",
-      "home": "Aston Villa",
-      "away": "PSG"
-    },
     {
       "channel": "DAZN 1",
       "start": "2026-12-23T23:00:00+00:00",
       "stop": "2026-12-24T01:00:00+00:00",
       "title": "Manchester City x Hull City - Premier League",
       "info": "Assiste ao jogo da Premier League entre Manchester City x Hull City.",
-      "home": "Manchester City",
-      "away": "Hull City"
-    },
-    {
-      "channel": "DAZN 1",
-      "start": "2026-12-23T23:15:00+00:00",
-      "stop": "2026-12-24T01:10:00+00:00",
-      "title": "Manchester City x Hull City - Premier League",
-      "info": "Assiste ao jogo da Premier League entre Manchester City x Hull City.",
-      "home": "Manchester City",
+      "home": "Assiste ao jogo da Premier League entre Manchester City",
       "away": "Hull City"
     },
     {
@@ -412,7 +16,7 @@
       "stop": "2026-12-24T02:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x OFI Crete.",
-      "home": "SL Benfica",
+      "home": "Assiste ao jogo da UEFA Europa League entre SL Benfica",
       "away": "OFI Crete"
     },
     {
@@ -421,8 +25,8 @@
       "stop": "2026-12-24T04:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Mainz 05 x Koln.",
-      "home": "Mainz 05",
-      "away": "Köln"
+      "home": "Assiste ao jogo da Bundesliga entre Mainz 05",
+      "away": "Koln"
     },
     {
       "channel": "DAZN 2",
@@ -430,7 +34,7 @@
       "stop": "2026-12-24T04:00:00+00:00",
       "title": "Monaco x Lincoln Red Imps - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Monaco x Lincoln Red Imps.",
-      "home": "Monaco",
+      "home": "Assiste ao jogo da UEFA Conference League entre Monaco",
       "away": "Lincoln Red Imps"
     },
     {
@@ -439,7 +43,7 @@
       "stop": "2026-12-24T06:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Villarreal x Sabah.",
-      "home": "Villarreal",
+      "home": "Assiste ao jogo da UEFA Champions League entre Villarreal",
       "away": "Sabah"
     },
     {
@@ -448,7 +52,7 @@
       "stop": "2026-12-24T08:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League enter Real Betis x Como.",
-      "home": "Real Betis",
+      "home": "Assiste ao jogo da UEFA Champions League enter Real Betis",
       "away": "Como"
     },
     {
@@ -457,7 +61,7 @@
       "stop": "2026-12-24T08:00:00+00:00",
       "title": "Ajax x Getafe - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Ajax x Getafe.",
-      "home": "Ajax",
+      "home": "Assiste ao jogo da UEFA Conference League entre Ajax",
       "away": "Getafe"
     },
     {
@@ -466,7 +70,7 @@
       "stop": "2026-12-24T10:00:00+00:00",
       "title": "2. Bundesliga",
       "info": "Assiste ao jogo da 2 Bundesliga entre St Pauli x Hertha BSC.",
-      "home": "St. Pauli",
+      "home": "Assiste ao jogo da 2 Bundesliga entre St Pauli",
       "away": "Hertha BSC"
     },
     {
@@ -475,7 +79,7 @@
       "stop": "2026-12-24T11:00:00+00:00",
       "title": "Brighton & Hove Albion x Ipswich Town - Premier League",
       "info": "Assiste ao jogo da Premier League entre Brighton & Hove Albion x Ipswich Town.",
-      "home": "Brighton & Hove Albion",
+      "home": "Assiste ao jogo da Premier League entre Brighton & Hove Albion",
       "away": "Ipswich Town"
     },
     {
@@ -484,7 +88,7 @@
       "stop": "2026-12-24T11:50:00+00:00",
       "title": "Feyenoord x Twente - Eredivisie",
       "info": "Assiste ao jogo da Eredivisie entre Feyenoord x Twente.",
-      "home": "Feyenoord",
+      "home": "Assiste ao jogo da Eredivisie entre Feyenoord",
       "away": "Twente"
     },
     {
@@ -493,7 +97,7 @@
       "stop": "2026-12-24T13:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Real Madrid x Inter.",
-      "home": "Real Madrid",
+      "home": "Assiste ao jogo da UEFA Champions League entre Real Madrid",
       "away": "Inter"
     },
     {
@@ -502,7 +106,7 @@
       "stop": "2026-12-24T13:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Bayern x Leipzig.",
-      "home": "Bayern",
+      "home": "Assiste ao jogo da Bundesliga entre Bayern",
       "away": "Leipzig"
     },
     {
@@ -511,7 +115,7 @@
       "stop": "2026-12-24T14:35:00+00:00",
       "title": "Midtjylland x Hajduk Split - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Midtjylland x Hajduk Split.",
-      "home": "Midtjylland",
+      "home": "Assiste ao jogo da UEFA Conference League entre Midtjylland",
       "away": "Hajduk Split"
     },
     {
@@ -529,7 +133,7 @@
       "stop": "2026-12-24T14:55:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x Celtic.",
-      "home": "Benfica",
+      "home": "Assiste ao jogo da UEFA Europa League entre SL Benfica",
       "away": "Celtic"
     },
     {
@@ -538,7 +142,7 @@
       "stop": "2026-12-24T15:00:00+00:00",
       "title": "Sporting Braga x Kups - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Sporting Braga x Kups.",
-      "home": "Sporting Braga",
+      "home": "Assiste ao jogo da UEFA Conference League entre Sporting Braga",
       "away": "Kups"
     },
     {
@@ -547,7 +151,7 @@
       "stop": "2026-12-24T17:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Barcelona x Atl. Madrid.",
-      "home": "Barcelona",
+      "home": "Assiste ao jogo da LALIGA entre Barcelona",
       "away": "Atl. Madrid"
     },
     {
@@ -565,7 +169,7 @@
       "stop": "2026-12-24T17:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre PSG x Roma.",
-      "home": "PSG",
+      "home": "Assiste ao jogo da UEFA Champions League entre PSG",
       "away": "Roma"
     },
     {
@@ -583,7 +187,7 @@
       "stop": "2026-12-24T16:55:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Bayer Leverkusen x Beşiktaş.",
-      "home": "Bayer Leverkusen",
+      "home": "Assiste ao jogo da UEFA Europa League entre Bayer Leverkusen",
       "away": "Beşiktaş"
     },
     {
@@ -592,8 +196,8 @@
       "stop": "2026-12-24T18:55:00+00:00",
       "title": "Sporting Braga x Egnatia Rrogozhinë - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Sporting Braga x Egnatia Reogozhine.",
-      "home": "Sporting Braga",
-      "away": "Egnatia Rrogozhinë"
+      "home": "Assiste ao jogo da UEFA Conference League entre Sporting Braga",
+      "away": "Egnatia Reogozhine"
     },
     {
       "channel": "DAZN 1",
@@ -601,7 +205,7 @@
       "stop": "2026-12-24T19:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Hoffenheim x Borussia Dortmund.",
-      "home": "Hoffenheim",
+      "home": "Assiste ao jogo da Bundesliga entre Hoffenheim",
       "away": "Borussia Dortmund"
     },
     {
@@ -610,8 +214,8 @@
       "stop": "2026-12-24T19:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Como x Man. United.",
-      "home": "Como",
-      "away": "Manchester United"
+      "home": "Assiste ao jogo da UEFA Champions League entre Como",
+      "away": "Man. United"
     },
     {
       "channel": "DAZN 3",
@@ -628,7 +232,7 @@
       "stop": "2026-12-24T21:00:00+00:00",
       "title": "AFC Bournemouth x Coventry City - Premier League",
       "info": "Assiste ao jogo da Premier League entre AFC Bournemouth x Coventry City.",
-      "home": "AFC Bournemouth",
+      "home": "Assiste ao jogo da Premier League entre AFC Bournemouth",
       "away": "Coventry City"
     },
     {
@@ -646,7 +250,7 @@
       "stop": "2026-12-24T19:40:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Roma x Sporting CP.",
-      "home": "Roma",
+      "home": "Assiste ao jogo da UEFA Champions League entre Roma",
       "away": "Sporting CP"
     },
     {
@@ -655,7 +259,7 @@
       "stop": "2026-12-24T21:50:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Torreense x Sunderland.",
-      "home": "Torreense",
+      "home": "Assiste ao jogo da UEFA Europa League entre Torreense",
       "away": "Sunderland"
     },
     {
@@ -664,7 +268,7 @@
       "stop": "2026-12-24T22:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Bayern München x Arsenal.",
-      "home": "Bayern München",
+      "home": "Assiste ao jogo da UEFA Champions League entre Bayern München",
       "away": "Arsenal"
     },
     {
@@ -673,7 +277,7 @@
       "stop": "2026-12-25T00:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Porto x Napoli.",
-      "home": "Porto",
+      "home": "Assiste ao jogo da UEFA Champions League entre Porto",
       "away": "Napoli"
     },
     {
@@ -682,7 +286,7 @@
       "stop": "2026-12-25T02:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Milan x Sunderland.",
-      "home": "Milan",
+      "home": "Assiste ao jogo da UEFA Europa League entre Milan",
       "away": "Sunderland"
     },
     {
@@ -691,7 +295,7 @@
       "stop": "2026-12-25T04:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Elversberg x Hamburgo.",
-      "home": "Elversberg",
+      "home": "Assiste ao jogo da Bundesliga entre Elversberg",
       "away": "Hamburgo"
     },
     {
@@ -700,7 +304,7 @@
       "stop": "2026-12-25T06:00:00+00:00",
       "title": "Brentford x Newcastle United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Brentford x Newcastle United.",
-      "home": "Brentford",
+      "home": "Assiste ao jogo da Premier League entre Brentford",
       "away": "Newcastle United"
     },
     {
@@ -709,7 +313,7 @@
       "stop": "2026-12-25T08:00:00+00:00",
       "title": "Nottingham Forest x Everton - Premier League",
       "info": "Assiste ao jogo da Premier League entre Nottingham Forest x Everton.",
-      "home": "Nottingham Forest",
+      "home": "Assiste ao jogo da Premier League entre Nottingham Forest",
       "away": "Everton"
     },
     {
@@ -718,7 +322,7 @@
       "stop": "2026-12-25T08:00:00+00:00",
       "title": "UEFA Youth League",
       "info": "Assiste ao jogo da UEFA Youth League entre Arsenal x Real Madrid.",
-      "home": "Arsenal",
+      "home": "Assiste ao jogo da UEFA Youth League entre Arsenal",
       "away": "Real Madrid"
     },
     {
@@ -727,7 +331,7 @@
       "stop": "2026-12-25T10:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Alavés x Elche.",
-      "home": "Alavés",
+      "home": "Assiste ao jogo da LALIGA entre Alavés",
       "away": "Elche"
     },
     {
@@ -736,7 +340,7 @@
       "stop": "2026-12-25T10:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Bayer Leverkusen x Eintracht Frankfurt.",
-      "home": "Bayer Leverkusen",
+      "home": "Assiste ao jogo da Bundesliga entre Bayer Leverkusen",
       "away": "Eintracht Frankfurt"
     },
     {
@@ -745,7 +349,7 @@
       "stop": "2026-12-25T11:55:00+00:00",
       "title": "Twente x Kairat - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Twente x Kairat.",
-      "home": "Twente",
+      "home": "Assiste ao jogo da UEFA Conference League entre Twente",
       "away": "Kairat"
     },
     {
@@ -754,7 +358,7 @@
       "stop": "2026-12-25T12:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Slovan Bratislava x Shakhtar Donetsk.",
-      "home": "Slovan Bratislava",
+      "home": "Assiste ao jogo da UEFA Champions League entre Slovan Bratislava",
       "away": "Shakhtar Donetsk"
     },
     {
@@ -790,7 +394,7 @@
       "stop": "2026-12-25T14:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Bayern x Leipzig.",
-      "home": "Bayern",
+      "home": "Assiste ao jogo da Bundesliga entre Bayern",
       "away": "Leipzig"
     },
     {
@@ -808,7 +412,7 @@
       "stop": "2026-12-25T14:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Real Madrid x Inter.",
-      "home": "Real Madrid",
+      "home": "Assiste ao jogo da UEFA Champions League entre Real Madrid",
       "away": "Inter"
     },
     {
@@ -817,8 +421,8 @@
       "stop": "2026-12-25T15:10:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Olympique Marseille x Celta De Vigo.",
-      "home": "Olympique Marseille",
-      "away": "Celta de Vigo"
+      "home": "Assiste ao jogo da UEFA Europa League entre Olympique Marseille",
+      "away": "Celta De Vigo"
     },
     {
       "channel": "DAZN 1",
@@ -826,7 +430,7 @@
       "stop": "2026-12-25T16:00:00+00:00",
       "title": "Sporting Braga x Kups - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Sporting Braga x Kups.",
-      "home": "Sporting Braga",
+      "home": "Assiste ao jogo da UEFA Conference League entre Sporting Braga",
       "away": "Kups"
     },
     {
@@ -835,7 +439,7 @@
       "stop": "2026-12-25T16:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x Celtic.",
-      "home": "Benfica",
+      "home": "Assiste ao jogo da UEFA Europa League entre SL Benfica",
       "away": "Celtic"
     },
     {
@@ -844,7 +448,7 @@
       "stop": "2026-12-25T18:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre PSG x Roma.",
-      "home": "PSG",
+      "home": "Assiste ao jogo da UEFA Champions League entre PSG",
       "away": "Roma"
     },
     {
@@ -853,7 +457,7 @@
       "stop": "2026-12-25T18:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Barcelona x Atl. Madrid.",
-      "home": "Barcelona",
+      "home": "Assiste ao jogo da LALIGA entre Barcelona",
       "away": "Atl. Madrid"
     },
     {
@@ -871,7 +475,7 @@
       "stop": "2026-12-25T19:10:00+00:00",
       "title": "Atalanta x Mjällby - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Atalanta x Mjällby.",
-      "home": "Atalanta",
+      "home": "Assiste ao jogo da UEFA Conference League entre Atalanta",
       "away": "Mjällby"
     },
     {
@@ -880,8 +484,8 @@
       "stop": "2026-12-25T20:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Como x Man. United.",
-      "home": "Como",
-      "away": "Manchester United"
+      "home": "Assiste ao jogo da UEFA Champions League entre Como",
+      "away": "Man. United"
     },
     {
       "channel": "DAZN 2",
@@ -889,7 +493,7 @@
       "stop": "2026-12-25T20:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Hoffenheim x Borussia Dortmund.",
-      "home": "Hoffenheim",
+      "home": "Assiste ao jogo da Bundesliga entre Hoffenheim",
       "away": "Borussia Dortmund"
     },
     {
@@ -907,7 +511,7 @@
       "stop": "2026-12-25T21:05:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Viking x Feyenoord.",
-      "home": "Viking",
+      "home": "Assiste ao jogo da UEFA Champions League entre Viking",
       "away": "Feyenoord"
     },
     {
@@ -916,7 +520,7 @@
       "stop": "2026-12-25T22:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Bayern München x Arsenal.",
-      "home": "Bayern München",
+      "home": "Assiste ao jogo da UEFA Champions League entre Bayern München",
       "away": "Arsenal"
     },
     {
@@ -925,7 +529,7 @@
       "stop": "2026-12-25T22:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Torreense x Sunderland.",
-      "home": "Torreense",
+      "home": "Assiste ao jogo da UEFA Europa League entre Torreense",
       "away": "Sunderland"
     },
     {
@@ -943,7 +547,7 @@
       "stop": "2026-12-25T23:05:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Elversberg x Hamburgo.",
-      "home": "Elversberg",
+      "home": "Assiste ao jogo da Bundesliga entre Elversberg",
       "away": "Hamburgo"
     },
     {
@@ -952,7 +556,7 @@
       "stop": "2026-12-26T01:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Porto x Napoli.",
-      "home": "Porto",
+      "home": "Assiste ao jogo da UEFA Champions League entre Porto",
       "away": "Napoli"
     },
     {
@@ -970,7 +574,7 @@
       "stop": "2026-12-26T01:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Liverpool x FC Porto.",
-      "home": "Liverpool",
+      "home": "Assiste ao jogo da UEFA Champions League entre Liverpool",
       "away": "FC Porto"
     },
     {
@@ -979,7 +583,7 @@
       "stop": "2026-12-26T02:00:00+00:00",
       "title": "Brentford x Newcastle United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Brentford x Newcastle United.",
-      "home": "Brentford",
+      "home": "Assiste ao jogo da Premier League entre Brentford",
       "away": "Newcastle United"
     },
     {
@@ -988,7 +592,7 @@
       "stop": "2026-12-26T04:00:00+00:00",
       "title": "AFC Bournemouth x Coventry City - Premier League",
       "info": "Assiste ao jogo da Premier League entre AFC Bournemouth x Coventry City.",
-      "home": "AFC Bournemouth",
+      "home": "Assiste ao jogo da Premier League entre AFC Bournemouth",
       "away": "Coventry City"
     },
     {
@@ -997,7 +601,7 @@
       "stop": "2026-12-26T04:00:00+00:00",
       "title": "Pafos x Hearts - UEFA Conference League",
       "info": "Assiste ao UEfA Conference League entre Pafos x Hearts.",
-      "home": "Pafos",
+      "home": "Assiste ao UEfA Conference League entre Pafos",
       "away": "Hearts"
     },
     {
@@ -1006,7 +610,7 @@
       "stop": "2026-12-26T06:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Hapoel Be'Er Sheva x Juventus.",
-      "home": "Hapoel Be'er Sheva",
+      "home": "Assiste ao jogo da UEFA Europa League entre Hapoel Be'Er Sheva",
       "away": "Juventus"
     },
     {
@@ -1015,8 +619,8 @@
       "stop": "2026-12-26T06:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Mainz 05 x Koln.",
-      "home": "Mainz 05",
-      "away": "Köln"
+      "home": "Assiste ao jogo da Bundesliga entre Mainz 05",
+      "away": "Koln"
     },
     {
       "channel": "DAZN 1",
@@ -1024,7 +628,7 @@
       "stop": "2026-12-26T08:00:00+00:00",
       "title": "Kauno Žalgiris x Freiburg - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Kauno Žalgiris x Freiburg.",
-      "home": "Kauno Žalgiris",
+      "home": "Assiste ao jogo da UEFA Conference League entre Kauno Žalgiris",
       "away": "Freiburg"
     },
     {
@@ -1033,7 +637,7 @@
       "stop": "2026-12-26T08:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Athletic Club x Real Betis.",
-      "home": "Athletic Club",
+      "home": "Assiste ao jogo da LALIGA entre Athletic Club",
       "away": "Real Betis"
     },
     {
@@ -1042,7 +646,7 @@
       "stop": "2026-12-26T10:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Osasuna x Villarreal.",
-      "home": "Osasuna",
+      "home": "Assiste ao jogo da LALIGA entre Osasuna",
       "away": "Villarreal"
     },
     {
@@ -1051,7 +655,7 @@
       "stop": "2026-12-26T09:55:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Bayern München x Slavia Praha.",
-      "home": "Bayern München",
+      "home": "Assiste ao jogo da UEFA Champions League entre Bayern München",
       "away": "Slavia Praha"
     },
     {
@@ -1060,7 +664,7 @@
       "stop": "2026-12-26T12:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Liverpool x FC Porto.",
-      "home": "Liverpool",
+      "home": "Assiste ao jogo da UEFA Champions League entre Liverpool",
       "away": "FC Porto"
     },
     {
@@ -1069,7 +673,7 @@
       "stop": "2026-12-26T12:00:00+00:00",
       "title": "Pafos x Hearts - UEFA Conference League",
       "info": "Assiste ao UEfA Conference League entre Pafos x Hearts.",
-      "home": "Pafos",
+      "home": "Assiste ao UEfA Conference League entre Pafos",
       "away": "Hearts"
     },
     {
@@ -1078,7 +682,7 @@
       "stop": "2026-12-26T12:45:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Valencia x Espanyol.",
-      "home": "Valencia",
+      "home": "Assiste ao jogo da LALIGA entre Valencia",
       "away": "Espanyol"
     },
     {
@@ -1087,7 +691,7 @@
       "stop": "2026-12-26T14:50:00+00:00",
       "title": "Aston Villa x Leeds United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Aston Villa x Leeds United.",
-      "home": "Aston Villa",
+      "home": "Assiste ao jogo da Premier League entre Aston Villa",
       "away": "Leeds United"
     },
     {
@@ -1114,8 +718,8 @@
       "stop": "2026-12-26T14:35:00+00:00",
       "title": "Sporting Braga x Egnatia Rrogozhinë - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Sporting Braga x Egnatia Reogozhine.",
-      "home": "Sporting Braga",
-      "away": "Egnatia Rrogozhinë"
+      "home": "Assiste ao jogo da UEFA Conference League entre Sporting Braga",
+      "away": "Egnatia Reogozhine"
     },
     {
       "channel": "DAZN 3",
@@ -1123,7 +727,7 @@
       "stop": "2026-12-26T14:40:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Barcelona x Manchester City.",
-      "home": "Barcelona",
+      "home": "Assiste ao jogo da UEFA Champions League entre Barcelona",
       "away": "Manchester City"
     },
     {
@@ -1132,7 +736,7 @@
       "stop": "2026-12-26T14:50:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Arsenal x Real Madrid.",
-      "home": "Arsenal",
+      "home": "Assiste ao jogo da UEFA Champions League entre Arsenal",
       "away": "Real Madrid"
     },
     {
@@ -1141,7 +745,7 @@
       "stop": "2026-12-26T17:01:00+00:00",
       "title": "Tottenham Hotspur x AFC Bournemouth - Premier League",
       "info": "Assiste ao jogo da Premier League entre Tottenham Hotspur x AFC Bournemouth.",
-      "home": "Tottenham Hotspur",
+      "home": "Assiste ao jogo da Premier League entre Tottenham Hotspur",
       "away": "AFC Bournemouth"
     },
     {
@@ -1150,7 +754,7 @@
       "stop": "2026-12-26T16:55:00+00:00",
       "title": "Fulham x Brighton & Hove Albion - Premier League",
       "info": "Assiste ao jogo da Premier League entre Fulham x Brighton & Hove Albion.",
-      "home": "Fulham",
+      "home": "Assiste ao jogo da Premier League entre Fulham",
       "away": "Brighton & Hove Albion"
     },
     {
@@ -1159,7 +763,7 @@
       "stop": "2026-12-26T17:05:00+00:00",
       "title": "Everton x Sunderland - Premier League",
       "info": "Assiste ao jogo da Premier League entre Everton x Sunderland.",
-      "home": "Everton",
+      "home": "Assiste ao jogo da Premier League entre Everton",
       "away": "Sunderland"
     },
     {
@@ -1168,7 +772,7 @@
       "stop": "2026-12-26T17:00:00+00:00",
       "title": "Ipswich Town x Brentford - Premier League",
       "info": "Assiste ao jogo da Premier League entre Ipswich Town x Brentford.",
-      "home": "Ipswich Town",
+      "home": "Assiste ao jogo da Premier League entre Ipswich Town",
       "away": "Brentford"
     },
     {
@@ -1204,7 +808,7 @@
       "stop": "2026-12-26T18:50:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League enter Real Betis x Como.",
-      "home": "Real Betis",
+      "home": "Assiste ao jogo da UEFA Champions League enter Real Betis",
       "away": "Como"
     },
     {
@@ -1213,7 +817,7 @@
       "stop": "2026-12-26T19:50:00+00:00",
       "title": "Hull City x Liverpool - Premier League",
       "info": "Assiste ao jogo da Premier League entre Hull City x Liverpool.",
-      "home": "Hull City",
+      "home": "Assiste ao jogo da Premier League entre Hull City",
       "away": "Liverpool"
     },
     {
@@ -1222,7 +826,7 @@
       "stop": "2026-12-26T19:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Bayern München x Werder Bremen.",
-      "home": "Bayern München",
+      "home": "Assiste ao jogo da Bundesliga entre Bayern München",
       "away": "Werder Bremen"
     },
     {
@@ -1240,7 +844,7 @@
       "stop": "2026-12-26T19:30:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Roma x Sporting CP.",
-      "home": "Roma",
+      "home": "Assiste ao jogo da UEFA Champions League entre Roma",
       "away": "Sporting CP"
     },
     {
@@ -1258,7 +862,7 @@
       "stop": "2026-12-26T21:00:00+00:00",
       "title": "Fulham x Brighton & Hove Albion - Premier League",
       "info": "Assiste ao jogo da Premier League entre Fulham x Brighton & Hove Albion.",
-      "home": "Fulham",
+      "home": "Assiste ao jogo da Premier League entre Fulham",
       "away": "Brighton & Hove Albion"
     },
     {
@@ -1267,7 +871,7 @@
       "stop": "2026-12-26T21:30:00+00:00",
       "title": "Aston Villa x Leeds United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Aston Villa x Leeds United.",
-      "home": "Aston Villa",
+      "home": "Assiste ao jogo da Premier League entre Aston Villa",
       "away": "Leeds United"
     },
     {
@@ -1276,7 +880,7 @@
       "stop": "2026-12-26T22:00:00+00:00",
       "title": "Newcastle United x Manchester City - Premier League",
       "info": "Assiste ao jogo da Premier League entre Newcastle United x Manchester City.",
-      "home": "Newcastle United",
+      "home": "Assiste ao jogo da Premier League entre Newcastle United",
       "away": "Manchester City"
     },
     {
@@ -1285,7 +889,7 @@
       "stop": "2026-12-26T23:00:00+00:00",
       "title": "Ipswich Town x Brentford - Premier League",
       "info": "Assiste ao jogo da Premier League entre Ipswich Town x Brentford.",
-      "home": "Ipswich Town",
+      "home": "Assiste ao jogo da Premier League entre Ipswich Town",
       "away": "Brentford"
     },
     {
@@ -1294,7 +898,7 @@
       "stop": "2026-12-26T23:30:00+00:00",
       "title": "Everton x Sunderland - Premier League",
       "info": "Assiste ao jogo da Premier League entre Everton x Sunderland.",
-      "home": "Everton",
+      "home": "Assiste ao jogo da Premier League entre Everton",
       "away": "Sunderland"
     },
     {
@@ -1303,7 +907,7 @@
       "stop": "2026-12-27T00:20:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Arsenal x Real Madrid.",
-      "home": "Arsenal",
+      "home": "Assiste ao jogo da UEFA Champions League entre Arsenal",
       "away": "Real Madrid"
     },
     {
@@ -1312,7 +916,7 @@
       "stop": "2026-12-27T00:50:00+00:00",
       "title": "Tottenham Hotspur x AFC Bournemouth - Premier League",
       "info": "Assiste ao jogo da Premier League entre Tottenham Hotspur x AFC Bournemouth.",
-      "home": "Tottenham Hotspur",
+      "home": "Assiste ao jogo da Premier League entre Tottenham Hotspur",
       "away": "AFC Bournemouth"
     },
     {
@@ -1330,7 +934,7 @@
       "stop": "2026-12-27T01:30:00+00:00",
       "title": "Hull City x Liverpool - Premier League",
       "info": "Assiste ao jogo da Premier League entre Hull City x Liverpool.",
-      "home": "Hull City",
+      "home": "Assiste ao jogo da Premier League entre Hull City",
       "away": "Liverpool"
     },
     {
@@ -1348,7 +952,7 @@
       "stop": "2026-12-27T02:10:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Real Sociedad x Torreense.",
-      "home": "Real Sociedad",
+      "home": "Assiste ao jogo da UEFA Europa League entre Real Sociedad",
       "away": "Torreense"
     },
     {
@@ -1357,7 +961,7 @@
       "stop": "2026-12-27T03:25:00+00:00",
       "title": "Newcastle United x Manchester City - Premier League",
       "info": "Assiste ao jogo da Premier League entre Newcastle United x Manchester City.",
-      "home": "Newcastle United",
+      "home": "Assiste ao jogo da Premier League entre Newcastle United",
       "away": "Manchester City"
     },
     {
@@ -1366,7 +970,7 @@
       "stop": "2026-12-27T04:00:00+00:00",
       "title": "UEFA Youth League",
       "info": "Assiste ao jogo da UEFA Youth League entre Arsenal x Real Madrid.",
-      "home": "Arsenal",
+      "home": "Assiste ao jogo da UEFA Youth League entre Arsenal",
       "away": "Real Madrid"
     },
     {
@@ -1375,7 +979,7 @@
       "stop": "2026-12-27T06:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Slovan Bratislava x Shakhtar Donetsk.",
-      "home": "Slovan Bratislava",
+      "home": "Assiste ao jogo da UEFA Champions League entre Slovan Bratislava",
       "away": "Shakhtar Donetsk"
     },
     {
@@ -1384,7 +988,7 @@
       "stop": "2026-12-27T06:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Rayo Vallecano x Málaga.",
-      "home": "Rayo Vallecano",
+      "home": "Assiste ao jogo da LALIGA entre Rayo Vallecano",
       "away": "Málaga"
     },
     {
@@ -1393,7 +997,7 @@
       "stop": "2026-12-27T08:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Freiburg x Stuttgart.",
-      "home": "Freiburg",
+      "home": "Assiste ao jogo da Bundesliga entre Freiburg",
       "away": "Stuttgart"
     },
     {
@@ -1402,7 +1006,7 @@
       "stop": "2026-12-27T08:50:00+00:00",
       "title": "Tottenham Hotspur x AFC Bournemouth - Premier League",
       "info": "Assiste ao jogo da Premier League entre Tottenham Hotspur x AFC Bournemouth.",
-      "home": "Tottenham Hotspur",
+      "home": "Assiste ao jogo da Premier League entre Tottenham Hotspur",
       "away": "AFC Bournemouth"
     },
     {
@@ -1411,7 +1015,7 @@
       "stop": "2026-12-27T09:46:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Celje x Olympiakos Piraeus.",
-      "home": "Celje",
+      "home": "Assiste ao jogo da UEFA Europa League entre Celje",
       "away": "Olympiakos Piraeus"
     },
     {
@@ -1420,7 +1024,7 @@
       "stop": "2026-12-27T11:35:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League enter Real Betis x Como.",
-      "home": "Real Betis",
+      "home": "Assiste ao jogo da UEFA Champions League enter Real Betis",
       "away": "Como"
     },
     {
@@ -1456,7 +1060,7 @@
       "stop": "2026-12-27T13:50:00+00:00",
       "title": "Hull City x Liverpool - Premier League",
       "info": "Assiste ao jogo da Premier League entre Hull City x Liverpool.",
-      "home": "Hull City",
+      "home": "Assiste ao jogo da Premier League entre Hull City",
       "away": "Liverpool"
     },
     {
@@ -1465,7 +1069,7 @@
       "stop": "2026-12-27T15:00:00+00:00",
       "title": "Atalanta x Mjällby - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Atalanta x Mjällby.",
-      "home": "Atalanta",
+      "home": "Assiste ao jogo da UEFA Conference League entre Atalanta",
       "away": "Mjällby"
     },
     {
@@ -1474,7 +1078,7 @@
       "stop": "2026-12-27T15:30:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Aston Villa x PSG.",
-      "home": "Aston Villa",
+      "home": "Assiste ao jogo da UEFA Champions League entre Aston Villa",
       "away": "PSG"
     },
     {
@@ -1501,7 +1105,7 @@
       "stop": "2026-12-27T16:05:00+00:00",
       "title": "Coventry City x Chelsea - Premier League",
       "info": "Assiste ao jogo da Premier League entre Coventry City x Chelsea.",
-      "home": "Coventry City",
+      "home": "Assiste ao jogo da Premier League entre Coventry City",
       "away": "Chelsea"
     },
     {
@@ -1528,7 +1132,7 @@
       "stop": "2026-12-27T17:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre RB Leipzig x Borussia Dortmund.",
-      "home": "RB Leipzig",
+      "home": "Assiste ao jogo da Bundesliga entre RB Leipzig",
       "away": "Borussia Dortmund"
     },
     {
@@ -1564,8 +1168,8 @@
       "stop": "2026-12-27T19:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao Jogo da UEFA Champions League entre PSV x Atlético De Madrid.",
-      "home": "PSV",
-      "away": "Atlético de Madrid"
+      "home": "Assiste ao Jogo da UEFA Champions League entre PSV",
+      "away": "Atlético De Madrid"
     },
     {
       "channel": "SPORT TV 2",
@@ -1591,7 +1195,7 @@
       "stop": "2026-12-27T20:50:00+00:00",
       "title": "Crystal Palace x Arsenal - Premier League",
       "info": "Assiste ao jogo da Premier League entre Crystal Palace x Arsenal.",
-      "home": "Crystal Palace",
+      "home": "Assiste ao jogo da Premier League entre Crystal Palace",
       "away": "Arsenal"
     },
     {
@@ -1600,7 +1204,7 @@
       "stop": "2026-12-27T21:00:00+00:00",
       "title": "Coventry City x Chelsea - Premier League",
       "info": "Assiste ao jogo da Premier League entre Coventry City x Chelsea.",
-      "home": "Coventry City",
+      "home": "Assiste ao jogo da Premier League entre Coventry City",
       "away": "Chelsea"
     },
     {
@@ -1627,7 +1231,7 @@
       "stop": "2026-12-27T23:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Liverpool x FC Porto.",
-      "home": "Liverpool",
+      "home": "Assiste ao jogo da UEFA Champions League entre Liverpool",
       "away": "FC Porto"
     },
     {
@@ -1645,7 +1249,7 @@
       "stop": "2026-12-28T00:45:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x OFI Crete.",
-      "home": "SL Benfica",
+      "home": "Assiste ao jogo da UEFA Europa League entre SL Benfica",
       "away": "OFI Crete"
     },
     {
@@ -1654,7 +1258,7 @@
       "stop": "2026-12-28T03:00:00+00:00",
       "title": "Crystal Palace x Arsenal - Premier League",
       "info": "Assiste ao jogo da Premier League entre Crystal Palace x Arsenal.",
-      "home": "Crystal Palace",
+      "home": "Assiste ao jogo da Premier League entre Crystal Palace",
       "away": "Arsenal"
     },
     {
@@ -1663,7 +1267,7 @@
       "stop": "2026-12-28T04:10:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x OFI Crete.",
-      "home": "SL Benfica",
+      "home": "Assiste ao jogo da UEFA Europa League entre SL Benfica",
       "away": "OFI Crete"
     },
     {
@@ -1672,7 +1276,7 @@
       "stop": "2026-12-28T06:00:00+00:00",
       "title": "UEFA Youth League",
       "info": "Assiste ao jogo da UEFA Youth League entre SL Benfica x Dinamo Zagreb.",
-      "home": "SL Benfica",
+      "home": "Assiste ao jogo da UEFA Youth League entre SL Benfica",
       "away": "Dinamo Zagreb"
     },
     {
@@ -1681,7 +1285,7 @@
       "stop": "2026-12-28T07:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Anderlecht x Hoffenheim.",
-      "home": "Anderlecht",
+      "home": "Assiste ao jogo da UEFA Europa League entre Anderlecht",
       "away": "Hoffenheim"
     },
     {
@@ -1690,8 +1294,8 @@
       "stop": "2026-12-28T08:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Sevilla x Racing De Santander.",
-      "home": "Sevilla",
-      "away": "Racing de Santander"
+      "home": "Assiste ao jogo da LALIGA entre Sevilla",
+      "away": "Racing De Santander"
     },
     {
       "channel": "DAZN 1",
@@ -1699,7 +1303,7 @@
       "stop": "2026-12-28T09:00:00+00:00",
       "title": "Fulham x Brighton & Hove Albion - Premier League",
       "info": "Assiste ao jogo da Premier League entre Fulham x Brighton & Hove Albion.",
-      "home": "Fulham",
+      "home": "Assiste ao jogo da Premier League entre Fulham",
       "away": "Brighton & Hove Albion"
     },
     {
@@ -1708,7 +1312,7 @@
       "stop": "2026-12-28T10:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre AFC Bournemouth x Viktoria Plzeň.",
-      "home": "AFC Bournemouth",
+      "home": "Assiste ao jogo da UEFA Europa League entre AFC Bournemouth",
       "away": "Viktoria Plzeň"
     },
     {
@@ -1717,7 +1321,7 @@
       "stop": "2026-12-28T12:30:00+00:00",
       "title": "Newcastle United x Manchester City - Premier League",
       "info": "Assiste ao jogo da Premier League entre Newcastle United x Manchester City.",
-      "home": "Newcastle United",
+      "home": "Assiste ao jogo da Premier League entre Newcastle United",
       "away": "Manchester City"
     },
     {
@@ -1726,7 +1330,7 @@
       "stop": "2026-12-28T15:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Liverpool x FC Porto.",
-      "home": "Liverpool",
+      "home": "Assiste ao jogo da UEFA Champions League entre Liverpool",
       "away": "FC Porto"
     },
     {
@@ -1735,7 +1339,7 @@
       "stop": "2026-12-28T15:30:00+00:00",
       "title": "Ipswich Town x Brentford - Premier League",
       "info": "Assiste ao jogo da Premier League entre Ipswich Town x Brentford.",
-      "home": "Ipswich Town",
+      "home": "Assiste ao jogo da Premier League entre Ipswich Town",
       "away": "Brentford"
     },
     {
@@ -1744,7 +1348,7 @@
       "stop": "2026-12-28T17:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Hapoel Be'Er Sheva x Juventus.",
-      "home": "Hapoel Be'er Sheva",
+      "home": "Assiste ao jogo da UEFA Europa League entre Hapoel Be'Er Sheva",
       "away": "Juventus"
     },
     {
@@ -1753,7 +1357,7 @@
       "stop": "2026-12-28T17:25:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Deportivo De La Coruña x Real Madrid.",
-      "home": "Deportivo de La Coruña",
+      "home": "Assiste ao jogo da LALIGA entre Deportivo De La Coruña",
       "away": "Real Madrid"
     },
     {
@@ -1762,7 +1366,7 @@
       "stop": "2026-12-28T18:00:00+00:00",
       "title": "Crystal Palace x Arsenal - Premier League",
       "info": "Assiste ao jogo da Premier League entre Crystal Palace x Arsenal.",
-      "home": "Crystal Palace",
+      "home": "Assiste ao jogo da Premier League entre Crystal Palace",
       "away": "Arsenal"
     },
     {
@@ -1771,7 +1375,7 @@
       "stop": "2026-12-28T19:00:00+00:00",
       "title": "Ajax x Getafe - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Ajax x Getafe.",
-      "home": "Ajax",
+      "home": "Assiste ao jogo da UEFA Conference League entre Ajax",
       "away": "Getafe"
     },
     {
@@ -1789,7 +1393,7 @@
       "stop": "2026-12-28T19:45:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Bayern München x Slavia Praha.",
-      "home": "Bayern München",
+      "home": "Assiste ao jogo da UEFA Champions League entre Bayern München",
       "away": "Slavia Praha"
     },
     {
@@ -1807,7 +1411,7 @@
       "stop": "2026-12-28T21:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Athletic Club x Real Betis.",
-      "home": "Athletic Club",
+      "home": "Assiste ao jogo da LALIGA entre Athletic Club",
       "away": "Real Betis"
     },
     {
@@ -1816,7 +1420,7 @@
       "stop": "2026-12-28T22:00:00+00:00",
       "title": "Aston Villa x Leeds United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Aston Villa x Leeds United.",
-      "home": "Aston Villa",
+      "home": "Assiste ao jogo da Premier League entre Aston Villa",
       "away": "Leeds United"
     },
     {
@@ -1825,7 +1429,7 @@
       "stop": "2026-12-28T22:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Real Sociedad x Torreense.",
-      "home": "Real Sociedad",
+      "home": "Assiste ao jogo da UEFA Europa League entre Real Sociedad",
       "away": "Torreense"
     },
     {
@@ -1843,7 +1447,7 @@
       "stop": "2026-12-28T23:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Viking x Feyenoord.",
-      "home": "Viking",
+      "home": "Assiste ao jogo da UEFA Champions League entre Viking",
       "away": "Feyenoord"
     },
     {
@@ -1852,7 +1456,7 @@
       "stop": "2026-12-29T00:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Roma x Sporting CP.",
-      "home": "Roma",
+      "home": "Assiste ao jogo da UEFA Champions League entre Roma",
       "away": "Sporting CP"
     },
     {
@@ -1861,7 +1465,7 @@
       "stop": "2026-12-29T00:00:00+00:00",
       "title": "Tottenham Hotspur x AFC Bournemouth - Premier League",
       "info": "Assiste ao jogo da Premier League entre Tottenham Hotspur x AFC Bournemouth.",
-      "home": "Tottenham Hotspur",
+      "home": "Assiste ao jogo da Premier League entre Tottenham Hotspur",
       "away": "AFC Bournemouth"
     },
     {
@@ -1870,7 +1474,7 @@
       "stop": "2026-12-29T01:35:00+00:00",
       "title": "Monaco x Lincoln Red Imps - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Monaco x Lincoln Red Imps.",
-      "home": "Monaco",
+      "home": "Assiste ao jogo da UEFA Conference League entre Monaco",
       "away": "Lincoln Red Imps"
     },
     {
@@ -1888,7 +1492,7 @@
       "stop": "2026-12-29T02:00:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre RB Leipzig x Borussia Dortmund.",
-      "home": "RB Leipzig",
+      "home": "Assiste ao jogo da Bundesliga entre RB Leipzig",
       "away": "Borussia Dortmund"
     },
     {
@@ -1897,7 +1501,7 @@
       "stop": "2026-12-29T04:00:00+00:00",
       "title": "Twente x Kairat - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Twente x Kairat.",
-      "home": "Twente",
+      "home": "Assiste ao jogo da UEFA Conference League entre Twente",
       "away": "Kairat"
     },
     {
@@ -1906,7 +1510,7 @@
       "stop": "2026-12-29T04:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Lask x Fenerbahçe.",
-      "home": "Lask",
+      "home": "Assiste ao jogo da UEFA Champions League entre Lask",
       "away": "Fenerbahçe"
     },
     {
@@ -1915,7 +1519,7 @@
       "stop": "2026-12-29T06:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Celje x Olympiakos Piraeus.",
-      "home": "Celje",
+      "home": "Assiste ao jogo da UEFA Europa League entre Celje",
       "away": "Olympiakos Piraeus"
     },
     {
@@ -1924,7 +1528,7 @@
       "stop": "2026-12-29T06:00:00+00:00",
       "title": "Monaco x Lincoln Red Imps - UEFA Conference League",
       "info": "Assiste ao jogo da UEFA Conference League entre Monaco x Lincoln Red Imps.",
-      "home": "Monaco",
+      "home": "Assiste ao jogo da UEFA Conference League entre Monaco",
       "away": "Lincoln Red Imps"
     },
     {
@@ -1933,7 +1537,7 @@
       "stop": "2026-12-29T08:00:00+00:00",
       "title": "Feyenoord x Twente - Eredivisie",
       "info": "Assiste ao jogo da Eredivisie entre Feyenoord x Twente.",
-      "home": "Feyenoord",
+      "home": "Assiste ao jogo da Eredivisie entre Feyenoord",
       "away": "Twente"
     },
     {
@@ -1942,7 +1546,7 @@
       "stop": "2026-12-29T08:00:00+00:00",
       "title": "Ipswich Town x Brentford - Premier League",
       "info": "Assiste ao jogo da Premier League entre Ipswich Town x Brentford.",
-      "home": "Ipswich Town",
+      "home": "Assiste ao jogo da Premier League entre Ipswich Town",
       "away": "Brentford"
     },
     {
@@ -1951,7 +1555,7 @@
       "stop": "2026-12-29T10:00:00+00:00",
       "title": "Everton x Sunderland - Premier League",
       "info": "Assiste ao jogo da Premier League entre Everton x Sunderland.",
-      "home": "Everton",
+      "home": "Assiste ao jogo da Premier League entre Everton",
       "away": "Sunderland"
     },
     {
@@ -1960,8 +1564,8 @@
       "stop": "2026-12-29T10:00:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Olympique Marseille x Celta De Vigo.",
-      "home": "Olympique Marseille",
-      "away": "Celta de Vigo"
+      "home": "Assiste ao jogo da UEFA Europa League entre Olympique Marseille",
+      "away": "Celta De Vigo"
     },
     {
       "channel": "DAZN 4",
@@ -1969,8 +1573,8 @@
       "stop": "2026-12-29T11:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao Jogo da UEFA Champions League entre PSV x Atlético De Madrid.",
-      "home": "PSV",
-      "away": "Atlético de Madrid"
+      "home": "Assiste ao Jogo da UEFA Champions League entre PSV",
+      "away": "Atlético De Madrid"
     },
     {
       "channel": "DAZN 1",
@@ -1978,7 +1582,7 @@
       "stop": "2026-12-29T12:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Slovan Bratislava x Shakhtar Donetsk.",
-      "home": "Slovan Bratislava",
+      "home": "Assiste ao jogo da UEFA Champions League entre Slovan Bratislava",
       "away": "Shakhtar Donetsk"
     },
     {
@@ -1987,7 +1591,7 @@
       "stop": "2026-12-29T12:00:00+00:00",
       "title": "Crystal Palace x Arsenal - Premier League",
       "info": "Assiste ao jogo da Premier League entre Crystal Palace x Arsenal.",
-      "home": "Crystal Palace",
+      "home": "Assiste ao jogo da Premier League entre Crystal Palace",
       "away": "Arsenal"
     },
     {
@@ -1996,7 +1600,7 @@
       "stop": "2026-12-29T13:45:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre Bayer Leverkusen x Beşiktaş.",
-      "home": "Bayer Leverkusen",
+      "home": "Assiste ao jogo da UEFA Europa League entre Bayer Leverkusen",
       "away": "Beşiktaş"
     },
     {
@@ -2005,7 +1609,7 @@
       "stop": "2026-12-29T14:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre AEK Athens x Galatasaray.",
-      "home": "AEK Athens",
+      "home": "Assiste ao jogo da UEFA Champions League entre AEK Athens",
       "away": "Galatasaray"
     },
     {
@@ -2014,7 +1618,7 @@
       "stop": "2026-12-29T14:30:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Deportivo De La Coruña x Real Madrid.",
-      "home": "Deportivo de La Coruña",
+      "home": "Assiste ao jogo da LALIGA entre Deportivo De La Coruña",
       "away": "Real Madrid"
     },
     {
@@ -2023,7 +1627,7 @@
       "stop": "2026-12-29T15:00:00+00:00",
       "title": "2. Bundesliga",
       "info": "Assiste ao jogo da 2 Bundesliga entre St Pauli x Hertha BSC.",
-      "home": "St. Pauli",
+      "home": "Assiste ao jogo da 2 Bundesliga entre St Pauli",
       "away": "Hertha BSC"
     },
     {
@@ -2032,7 +1636,7 @@
       "stop": "2026-12-29T16:00:00+00:00",
       "title": "Newcastle United x Manchester City - Premier League",
       "info": "Assiste ao jogo da Premier League entre Newcastle United x Manchester City.",
-      "home": "Newcastle United",
+      "home": "Assiste ao jogo da Premier League entre Newcastle United",
       "away": "Manchester City"
     },
     {
@@ -2041,7 +1645,7 @@
       "stop": "2026-12-29T15:50:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Union Berlin x Hoffenheim.",
-      "home": "Union Berlin",
+      "home": "Assiste ao jogo da Bundesliga entre Union Berlin",
       "away": "Hoffenheim"
     },
     {
@@ -2050,7 +1654,7 @@
       "stop": "2026-12-29T16:35:00+00:00",
       "title": "Tottenham Hotspur x AFC Bournemouth - Premier League",
       "info": "Assiste ao jogo da Premier League entre Tottenham Hotspur x AFC Bournemouth.",
-      "home": "Tottenham Hotspur",
+      "home": "Assiste ao jogo da Premier League entre Tottenham Hotspur",
       "away": "AFC Bournemouth"
     },
     {
@@ -2059,7 +1663,7 @@
       "stop": "2026-12-29T17:00:00+00:00",
       "title": "UEFA Youth League",
       "info": "Assiste ao jogo da UEFA Youth League entre Arsenal x Real Madrid.",
-      "home": "Arsenal",
+      "home": "Assiste ao jogo da UEFA Youth League entre Arsenal",
       "away": "Real Madrid"
     },
     {
@@ -2068,7 +1672,7 @@
       "stop": "2026-12-29T17:40:00+00:00",
       "title": "Hull City x Liverpool - Premier League",
       "info": "Assiste ao jogo da Premier League entre Hull City x Liverpool.",
-      "home": "Hull City",
+      "home": "Assiste ao jogo da Premier League entre Hull City",
       "away": "Liverpool"
     },
     {
@@ -2077,7 +1681,7 @@
       "stop": "2026-12-29T18:00:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Borussia Dortmund x Internazionale.",
-      "home": "Borussia Dortmund",
+      "home": "Assiste ao jogo da UEFA Champions League entre Borussia Dortmund",
       "away": "Internazionale"
     },
     {
@@ -2086,7 +1690,7 @@
       "stop": "2026-12-29T18:30:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Barcelona x Manchester City.",
-      "home": "Barcelona",
+      "home": "Assiste ao jogo da UEFA Champions League entre Barcelona",
       "away": "Manchester City"
     },
     {
@@ -2095,7 +1699,7 @@
       "stop": "2026-12-29T19:20:00+00:00",
       "title": "PSV x Vitesse - KNVB Cup",
       "info": "Assiste ao jogo da KNVB Cup entre PSV x Vitesse.",
-      "home": "PSV",
+      "home": "Assiste ao jogo da KNVB Cup entre PSV",
       "away": "Vitesse"
     },
     {
@@ -2104,7 +1708,7 @@
       "stop": "2026-12-29T19:20:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Arsenal x Real Madrid.",
-      "home": "Arsenal",
+      "home": "Assiste ao jogo da UEFA Champions League entre Arsenal",
       "away": "Real Madrid"
     },
     {
@@ -2122,7 +1726,7 @@
       "stop": "2026-12-29T21:30:00+00:00",
       "title": "Tottenham Hotspur x Brighton & Hove Albion - Premier League",
       "info": "Assiste ao jogo da Premier League entre Tottenham Hotspur x Brighton & Hove Albion.",
-      "home": "Tottenham Hotspur",
+      "home": "Assiste ao jogo da Premier League entre Tottenham Hotspur",
       "away": "Brighton & Hove Albion"
     },
     {
@@ -2131,7 +1735,7 @@
       "stop": "2026-12-29T21:30:00+00:00",
       "title": "Hull City x Leeds United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Hull City x Leeds United.",
-      "home": "Hull City",
+      "home": "Assiste ao jogo da Premier League entre Hull City",
       "away": "Leeds United"
     },
     {
@@ -2140,7 +1744,7 @@
       "stop": "2026-12-29T22:20:00+00:00",
       "title": "Everton x Manchester City - Premier League",
       "info": "Assiste ao jogo da Premier League entre Everton x Manchester City.",
-      "home": "Everton",
+      "home": "Assiste ao jogo da Premier League entre Everton",
       "away": "Manchester City"
     },
     {
@@ -2158,7 +1762,7 @@
       "stop": "2026-12-29T22:15:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Arsenal x Real Madrid.",
-      "home": "Arsenal",
+      "home": "Assiste ao jogo da UEFA Champions League entre Arsenal",
       "away": "Real Madrid"
     },
     {
@@ -2167,7 +1771,7 @@
       "stop": "2026-12-29T23:20:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Aston Villa x PSG.",
-      "home": "Aston Villa",
+      "home": "Assiste ao jogo da UEFA Champions League entre Aston Villa",
       "away": "PSG"
     },
     {
@@ -2176,7 +1780,7 @@
       "stop": "2026-12-30T00:20:00+00:00",
       "title": "Liga Europa",
       "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x OFI Crete.",
-      "home": "SL Benfica",
+      "home": "Assiste ao jogo da UEFA Europa League entre SL Benfica",
       "away": "OFI Crete"
     },
     {
@@ -2185,8 +1789,8 @@
       "stop": "2026-12-30T01:35:00+00:00",
       "title": "Bundesliga",
       "info": "Assiste ao jogo da Bundesliga entre Schalke 04 x Borussia M'Gladbach.",
-      "home": "Schalke 04",
-      "away": "Borussia M'gladbach"
+      "home": "Assiste ao jogo da Bundesliga entre Schalke 04",
+      "away": "Borussia M'Gladbach"
     }
   ]
 }
