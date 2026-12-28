@@ -1,77 +1,7 @@
 {
-  "fetched_at": "2026-12-27T21:41:57.273455+00:00",
-  "date": "2026-12-27",
+  "fetched_at": "2026-12-28T01:53:23.670015+00:00",
+  "date": "2026-12-28",
   "fixtures": [
-    {
-      "id": "fd-560702",
-      "source": "football-data",
-      "kickoff": "2026-12-26T12:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "postponed": false
-    },
-    {
-      "id": "fd-560709",
-      "source": "football-data",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "postponed": false
-    },
-    {
-      "id": "fd-560705",
-      "source": "football-data",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Everton",
-      "away": "Sunderland",
-      "postponed": false
-    },
-    {
-      "id": "fd-560711",
-      "source": "football-data",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "postponed": false
-    },
-    {
-      "id": "fd-560708",
-      "source": "football-data",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Fulham",
-      "away": "Brighton Hove",
-      "postponed": false
-    },
-    {
-      "id": "fd-560710",
-      "source": "football-data",
-      "kickoff": "2026-12-26T17:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "postponed": false
-    },
-    {
-      "id": "fd-560707",
-      "source": "football-data",
-      "kickoff": "2026-12-26T20:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Newcastle",
-      "away": "Man City",
-      "postponed": false
-    },
     {
       "id": "fd-560706",
       "source": "football-data",
