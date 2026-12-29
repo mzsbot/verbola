@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T03:19:11.531083+00:00",
+  "fetched_at": "2026-12-29T11:50:59.424051+00:00",
   "date": "2026-12-29",
   "fixtures": [
     {
@@ -123,6 +123,16 @@
       "postponed": false
     },
     {
+      "id": "fd-560729",
+      "source": "football-data",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Nottingham",
+      "away": "Fulham",
+      "postponed": false
+    },
+    {
       "id": "fd-560725",
       "source": "football-data",
       "kickoff": "2027-01-02T15:00:00+00:00",
@@ -140,16 +150,6 @@
       "league": "Premier League",
       "home": "Liverpool",
       "away": "Coventry City",
-      "postponed": false
-    },
-    {
-      "id": "fd-560729",
-      "source": "football-data",
-      "kickoff": "2027-01-02T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Nottingham",
-      "away": "Fulham",
       "postponed": false
     },
     {
@@ -190,6 +190,86 @@
       "league": "Primera Division",
       "home": "Espanyol",
       "away": "Barça",
+      "postponed": false
+    },
+    {
+      "id": "fd-564806",
+      "source": "football-data",
+      "kickoff": "2027-01-03T13:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Villarreal",
+      "away": "Sevilla FC",
+      "postponed": false
+    },
+    {
+      "id": "fd-560728",
+      "source": "football-data",
+      "kickoff": "2027-01-03T14:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Chelsea",
+      "away": "Newcastle",
+      "postponed": false
+    },
+    {
+      "id": "fd-564798",
+      "source": "football-data",
+      "kickoff": "2027-01-03T15:15:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "postponed": false
+    },
+    {
+      "id": "fd-567396",
+      "source": "football-data",
+      "kickoff": "2027-01-03T15:30:00+00:00",
+      "league_id": 94,
+      "league": "Primeira Liga",
+      "home": "Moreirense",
+      "away": "Acad. Viseu",
+      "postponed": false
+    },
+    {
+      "id": "fd-560731",
+      "source": "football-data",
+      "kickoff": "2027-01-03T16:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Man City",
+      "away": "Tottenham",
+      "postponed": false
+    },
+    {
+      "id": "fd-564802",
+      "source": "football-data",
+      "kickoff": "2027-01-03T17:30:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Málaga",
+      "away": "Elche",
+      "postponed": false
+    },
+    {
+      "id": "fd-564801",
+      "source": "football-data",
+      "kickoff": "2027-01-03T17:30:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Santander",
+      "away": "Athletic",
+      "postponed": false
+    },
+    {
+      "id": "fd-564804",
+      "source": "football-data",
+      "kickoff": "2027-01-03T20:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Celta",
+      "away": "Deportivo",
       "postponed": false
     }
   ],
