@@ -2,70 +2,10 @@
   {
     "id": 0,
     "sport": "futebol",
-    "kickoff": "2026-12-27T14:00:00+00:00",
-    "date": "Dom 27 Dez",
-    "time": "14:00",
-    "is_today": false,
-    "match": "Coventry City - Chelsea",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 1,
-    "sport": "futebol",
-    "kickoff": "2026-12-27T15:30:00+00:00",
-    "date": "Dom 27 Dez",
-    "time": "15:30",
-    "is_today": false,
-    "match": "Santa Clara - Amadora",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "SPORT TV 1"
-    ]
-  },
-  {
-    "id": 2,
-    "sport": "futebol",
-    "kickoff": "2026-12-27T16:30:00+00:00",
-    "date": "Dom 27 Dez",
-    "time": "16:30",
-    "is_today": false,
-    "match": "Man United - Nottingham",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 3,
-    "sport": "futebol",
-    "kickoff": "2026-12-27T19:00:00+00:00",
-    "date": "Dom 27 Dez",
-    "time": "19:00",
-    "is_today": false,
-    "match": "Crystal Palace - Arsenal",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 4,
-    "sport": "futebol",
     "kickoff": "2026-12-28T18:00:00+00:00",
     "date": "Seg 28 Dez",
     "time": "18:00",
-    "is_today": true,
+    "is_today": false,
     "match": "Marítimo - Braga",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
@@ -75,12 +15,12 @@
     ]
   },
   {
-    "id": 5,
+    "id": 1,
     "sport": "futebol",
     "kickoff": "2026-12-28T18:45:00+00:00",
     "date": "Seg 28 Dez",
     "time": "18:45",
-    "is_today": true,
+    "is_today": false,
     "match": "Gil Vicente - Arouca",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
@@ -90,12 +30,12 @@
     ]
   },
   {
-    "id": 6,
+    "id": 2,
     "sport": "futebol",
     "kickoff": "2026-12-28T20:45:00+00:00",
     "date": "Seg 28 Dez",
     "time": "20:45",
-    "is_today": true,
+    "is_today": false,
     "match": "Porto - CD Nacional",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
@@ -105,12 +45,12 @@
     ]
   },
   {
-    "id": 7,
+    "id": 3,
     "sport": "futebol",
     "kickoff": "2026-12-29T19:30:00+00:00",
     "date": "Ter 29 Dez",
     "time": "19:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Hull City - Leeds United",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -120,12 +60,12 @@
     ]
   },
   {
-    "id": 8,
+    "id": 4,
     "sport": "futebol",
     "kickoff": "2026-12-29T19:30:00+00:00",
     "date": "Ter 29 Dez",
     "time": "19:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Tottenham - Brighton Hove",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -135,12 +75,12 @@
     ]
   },
   {
-    "id": 9,
+    "id": 5,
     "sport": "futebol",
     "kickoff": "2026-12-29T20:15:00+00:00",
     "date": "Ter 29 Dez",
     "time": "20:15",
-    "is_today": false,
+    "is_today": true,
     "match": "Everton - Man City",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -150,18 +90,63 @@
     ]
   },
   {
-    "id": 10,
+    "id": 6,
     "sport": "futebol",
     "kickoff": "2026-12-29T20:30:00+00:00",
     "date": "Ter 29 Dez",
     "time": "20:30",
-    "is_today": false,
+    "is_today": true,
     "match": "SLB - Sporting CP",
     "competition": "Liga Portugal",
     "competition_key": "liga-portugal",
     "competition_icon": "assets/icons/competicoes/liga-portugal.png",
     "channels": [
       "Benfica TV"
+    ]
+  },
+  {
+    "id": 7,
+    "sport": "futebol",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "date": "Qua 30 Dez",
+    "time": "19:30",
+    "is_today": false,
+    "match": "Fulham - Arsenal",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 8,
+    "sport": "futebol",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "date": "Qua 30 Dez",
+    "time": "19:30",
+    "is_today": false,
+    "match": "Man United - Sunderland",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 9,
+    "sport": "futebol",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "date": "Qua 30 Dez",
+    "time": "20:15",
+    "is_today": false,
+    "match": "Aston Villa - Liverpool",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
+    "channels": [
+      "DAZN 3"
     ]
   }
 ]
