@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T01:00:28.340150+00:00",
+  "fetched_at": "2026-12-30T08:49:16.991088+00:00",
   "date": "2026-12-30",
   "fixtures": [
     {
@@ -93,6 +93,16 @@
       "postponed": false
     },
     {
+      "id": "fd-560725",
+      "source": "football-data",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "postponed": false
+    },
+    {
       "id": "fd-560727",
       "source": "football-data",
       "kickoff": "2027-01-02T15:00:00+00:00",
@@ -110,16 +120,6 @@
       "league": "Premier League",
       "home": "Nottingham",
       "away": "Fulham",
-      "postponed": false
-    },
-    {
-      "id": "fd-560725",
-      "source": "football-data",
-      "kickoff": "2027-01-02T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Ipswich Town",
       "postponed": false
     },
     {
@@ -240,6 +240,16 @@
       "league": "Primera Division",
       "home": "Celta",
       "away": "Deportivo",
+      "postponed": false
+    },
+    {
+      "id": "fd-564803",
+      "source": "football-data",
+      "kickoff": "2027-01-04T20:00:00+00:00",
+      "league_id": 140,
+      "league": "Primera Division",
+      "home": "Real Betis",
+      "away": "Alavés",
       "postponed": false
     }
   ],
