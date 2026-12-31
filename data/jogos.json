@@ -2,70 +2,10 @@
   {
     "id": 0,
     "sport": "futebol",
-    "kickoff": "2026-12-29T19:30:00+00:00",
-    "date": "Ter 29 Dez",
-    "time": "19:30",
-    "is_today": false,
-    "match": "Hull City - Leeds United",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 3"
-    ]
-  },
-  {
-    "id": 1,
-    "sport": "futebol",
-    "kickoff": "2026-12-29T19:30:00+00:00",
-    "date": "Ter 29 Dez",
-    "time": "19:30",
-    "is_today": false,
-    "match": "Tottenham - Brighton Hove",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 2"
-    ]
-  },
-  {
-    "id": 2,
-    "sport": "futebol",
-    "kickoff": "2026-12-29T20:15:00+00:00",
-    "date": "Ter 29 Dez",
-    "time": "20:15",
-    "is_today": false,
-    "match": "Everton - Man City",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 3,
-    "sport": "futebol",
-    "kickoff": "2026-12-29T20:30:00+00:00",
-    "date": "Ter 29 Dez",
-    "time": "20:30",
-    "is_today": false,
-    "match": "SLB - Sporting CP",
-    "competition": "Liga Portugal",
-    "competition_key": "liga-portugal",
-    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
-    "channels": [
-      "Benfica TV"
-    ]
-  },
-  {
-    "id": 4,
-    "sport": "futebol",
     "kickoff": "2026-12-30T19:30:00+00:00",
     "date": "Qua 30 Dez",
     "time": "19:30",
-    "is_today": true,
+    "is_today": false,
     "match": "Fulham - Arsenal",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -75,12 +15,12 @@
     ]
   },
   {
-    "id": 5,
+    "id": 1,
     "sport": "futebol",
     "kickoff": "2026-12-30T19:30:00+00:00",
     "date": "Qua 30 Dez",
     "time": "19:30",
-    "is_today": true,
+    "is_today": false,
     "match": "Man United - Sunderland",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -90,12 +30,12 @@
     ]
   },
   {
-    "id": 6,
+    "id": 2,
     "sport": "futebol",
     "kickoff": "2026-12-30T20:15:00+00:00",
     "date": "Qua 30 Dez",
     "time": "20:15",
-    "is_today": true,
+    "is_today": false,
     "match": "Aston Villa - Liverpool",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -105,18 +45,63 @@
     ]
   },
   {
-    "id": 7,
+    "id": 3,
     "sport": "futebol",
     "kickoff": "2026-12-31T17:00:00+00:00",
     "date": "Qui 31 Dez",
     "time": "17:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Al Ittihad - Al Taawoun",
     "competition": "Liga Arábia Saudita",
     "competition_key": "liga-arabia-saudita",
     "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
     "channels": [
       "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 4,
+    "sport": "futebol",
+    "kickoff": "2027-01-01T14:00:00+00:00",
+    "date": "Sex 1 Jan",
+    "time": "14:00",
+    "is_today": false,
+    "match": "Neom - Al Ahli",
+    "competition": "Liga Arábia Saudita",
+    "competition_key": "liga-arabia-saudita",
+    "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
+    "channels": [
+      "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 5,
+    "sport": "futebol",
+    "kickoff": "2027-01-01T16:30:00+00:00",
+    "date": "Sex 1 Jan",
+    "time": "16:30",
+    "is_today": false,
+    "match": "Al Nassr - Al Hilal",
+    "competition": "Liga Arábia Saudita",
+    "competition_key": "liga-arabia-saudita",
+    "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
+    "channels": [
+      "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 6,
+    "sport": "futebol",
+    "kickoff": "2027-01-01T20:00:00+00:00",
+    "date": "Sex 1 Jan",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Leeds United - Everton",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
+    "channels": [
+      "DAZN 1"
     ]
   }
 ]
