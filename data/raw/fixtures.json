@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T01:01:30.430856+00:00",
+  "fetched_at": "2027-01-01T09:01:33.547332+00:00",
   "date": "2027-01-01",
   "fixtures": [
     {
@@ -33,16 +33,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560727",
-      "source": "football-data",
-      "kickoff": "2027-01-02T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Liverpool",
-      "away": "Coventry City",
-      "postponed": false
-    },
-    {
       "id": "fd-560729",
       "source": "football-data",
       "kickoff": "2027-01-02T15:00:00+00:00",
@@ -60,6 +50,16 @@
       "league": "Premier League",
       "home": "Arsenal",
       "away": "Ipswich Town",
+      "postponed": false
+    },
+    {
+      "id": "fd-560727",
+      "source": "football-data",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Coventry City",
       "postponed": false
     },
     {
@@ -230,6 +230,46 @@
       "league": "Premier League",
       "home": "Sunderland",
       "away": "Liverpool",
+      "postponed": false
+    },
+    {
+      "id": "fd-560740",
+      "source": "football-data",
+      "kickoff": "2027-01-06T19:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Chelsea",
+      "postponed": false
+    },
+    {
+      "id": "fd-560741",
+      "source": "football-data",
+      "kickoff": "2027-01-06T19:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Ipswich Town",
+      "away": "Coventry City",
+      "postponed": false
+    },
+    {
+      "id": "fd-560737",
+      "source": "football-data",
+      "kickoff": "2027-01-06T19:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Fulham",
+      "away": "Tottenham",
+      "postponed": false
+    },
+    {
+      "id": "fd-560733",
+      "source": "football-data",
+      "kickoff": "2027-01-06T20:15:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Leeds United",
+      "away": "Man City",
       "postponed": false
     }
   ],

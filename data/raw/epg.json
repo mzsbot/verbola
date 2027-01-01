@@ -1,24 +1,6 @@
 {
-  "scraped_at": "2027-01-01T01:01:29.355236+00:00",
+  "scraped_at": "2027-01-01T09:01:32.690052+00:00",
   "programmes": [
-    {
-      "channel": "DAZN 3",
-      "start": "2026-12-30T23:10:00+00:00",
-      "stop": "2026-12-31T01:00:00+00:00",
-      "title": "Sporting Braga x Egnatia Rrogozhinë - UEFA Conference League",
-      "info": "Assiste ao jogo da UEFA Conference League entre Sporting Braga x Egnatia Reogozhine.",
-      "home": "Assiste ao jogo da UEFA Conference League entre Sporting Braga",
-      "away": "Egnatia Reogozhine"
-    },
-    {
-      "channel": "DAZN 2",
-      "start": "2026-12-30T23:30:00+00:00",
-      "stop": "2026-12-31T01:30:00+00:00",
-      "title": "Manchester United x Sunderland - Premier League",
-      "info": "Assiste ao jogo da Premier League entre Manchester United x Sunderland.",
-      "home": "Assiste ao jogo da Premier League entre Manchester United",
-      "away": "Sunderland"
-    },
     {
       "channel": "DAZN 2",
       "start": "2026-12-31T01:30:00+00:00",
@@ -184,7 +166,7 @@
     {
       "channel": "DAZN 1",
       "start": "2026-12-31T17:00:00+00:00",
-      "stop": "2026-12-31T19:00:00+00:00",
+      "stop": "2026-12-31T18:50:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Real Madrid x PSV.",
       "home": "Assiste ao jogo da UEFA Champions League entre Real Madrid",
@@ -247,7 +229,7 @@
     {
       "channel": "DAZN 1",
       "start": "2026-12-31T22:25:00+00:00",
-      "stop": "2027-01-01T00:20:00+00:00",
+      "stop": "2027-01-01T00:15:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Sporting CP x Manchester United.",
       "home": "Assiste ao jogo da UEFA Champions League entre Sporting CP",
@@ -571,7 +553,7 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-02T08:00:00+00:00",
-      "stop": "2027-01-02T10:00:00+00:00",
+      "stop": "2027-01-02T09:55:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Rayo Vallecano x Málaga.",
       "home": "Assiste ao jogo da LALIGA entre Rayo Vallecano",
@@ -585,6 +567,15 @@
       "info": "Assiste ao jogo da UEFA Europa League entre Milan x Sunderland.",
       "home": "Assiste ao jogo da UEFA Europa League entre Milan",
       "away": "Sunderland"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-02T09:55:00+00:00",
+      "stop": "2027-01-02T11:55:00+00:00",
+      "title": "Leeds United x Everton - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Leeds United x Everton.",
+      "home": "Assiste ao jogo da Premier League entre Leeds United",
+      "away": "Everton"
     },
     {
       "channel": "DAZN 1",
@@ -607,7 +598,7 @@
     {
       "channel": "DAZN 2",
       "start": "2027-01-02T12:00:00+00:00",
-      "stop": "2027-01-02T13:50:00+00:00",
+      "stop": "2027-01-02T13:55:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Arsenal x Real Madrid.",
       "home": "Assiste ao jogo da UEFA Champions League entre Arsenal",
@@ -616,7 +607,7 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-02T12:20:00+00:00",
-      "stop": "2027-01-02T14:50:00+00:00",
+      "stop": "2027-01-02T14:30:00+00:00",
       "title": "Brighton & Hove Albion x Manchester United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Brighton & Hove Albion x Manchester United.",
       "home": "Assiste ao jogo da Premier League entre Brighton & Hove Albion",
@@ -641,6 +632,15 @@
       "away": "Atl. Madrid"
     },
     {
+      "channel": "DAZN 4",
+      "start": "2027-01-02T13:00:00+00:00",
+      "stop": "2027-01-02T14:50:00+00:00",
+      "title": "Liga Europa",
+      "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x OFI Crete.",
+      "home": "Assiste ao jogo da UEFA Europa League entre SL Benfica",
+      "away": "OFI Crete"
+    },
+    {
       "channel": "DAZN 3",
       "start": "2027-01-02T13:01:00+00:00",
       "stop": "2027-01-02T15:15:00+00:00",
@@ -661,7 +661,7 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-02T14:50:00+00:00",
-      "stop": "2027-01-02T17:05:00+00:00",
+      "stop": "2027-01-02T17:00:00+00:00",
       "title": "Arsenal x Ipswich Town - Premier League",
       "info": "Assiste ao jogo da Premier League entre Arsenal x Ipswich Town.",
       "home": "Assiste ao jogo da Premier League entre Arsenal",
@@ -706,7 +706,7 @@
     {
       "channel": "DAZN 4",
       "start": "2027-01-02T17:00:00+00:00",
-      "stop": "2027-01-02T19:00:00+00:00",
+      "stop": "2027-01-02T18:55:00+00:00",
       "title": "Brighton & Hove Albion x Manchester United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Brighton & Hove Albion x Manchester United.",
       "home": "Assiste ao jogo da Premier League entre Brighton & Hove Albion",
@@ -715,7 +715,7 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-02T17:20:00+00:00",
-      "stop": "2027-01-02T19:40:00+00:00",
+      "stop": "2027-01-02T19:30:00+00:00",
       "title": "AFC Bournemouth x Aston Villa - Premier League",
       "info": "Assiste ao jogo da Premier League entre AFC Bournemouth x Aston Villa.",
       "home": "Assiste ao jogo da Premier League entre AFC Bournemouth",
@@ -729,6 +729,15 @@
       "info": "Assiste ao jogo da LALIGA entre Real Sociedad x Osasuna.",
       "home": "Assiste ao jogo da LALIGA entre Real Sociedad",
       "away": "Osasuna"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2027-01-02T18:00:00+00:00",
+      "stop": "2027-01-02T19:55:00+00:00",
+      "title": "Leeds United x Everton - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Leeds United x Everton.",
+      "home": "Assiste ao jogo da Premier League entre Leeds United",
+      "away": "Everton"
     },
     {
       "channel": "DAZN 3",
@@ -805,7 +814,7 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-03T01:00:00+00:00",
-      "stop": "2027-01-03T03:00:00+00:00",
+      "stop": "2027-01-03T03:05:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Rayo Vallecano x Atl. Madrid.",
       "home": "Assiste ao jogo da LALIGA entre Rayo Vallecano",
@@ -823,7 +832,7 @@
     {
       "channel": "DAZN 2",
       "start": "2027-01-03T03:45:00+00:00",
-      "stop": "2027-01-03T04:00:00+00:00",
+      "stop": "2027-01-03T04:10:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Roma x Sporting CP.",
       "home": "Assiste ao jogo da UEFA Champions League entre Roma",
@@ -841,6 +850,24 @@
     {
       "channel": "DAZN 2",
       "start": "2027-01-03T04:00:00+00:00",
+      "stop": "2027-01-03T06:00:00+00:00",
+      "title": "UEFA Youth League",
+      "info": "Assiste ao jogo da UEFA Youth League entre Arsenal x Real Madrid.",
+      "home": "Assiste ao jogo da UEFA Youth League entre Arsenal",
+      "away": "Real Madrid"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-03T04:05:00+00:00",
+      "stop": "2027-01-03T06:00:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre Aston Villa x PSG.",
+      "home": "Assiste ao jogo da UEFA Champions League entre Aston Villa",
+      "away": "PSG"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-03T04:10:00+00:00",
       "stop": "2027-01-03T06:00:00+00:00",
       "title": "UEFA Youth League",
       "info": "Assiste ao jogo da UEFA Youth League entre Arsenal x Real Madrid.",
@@ -886,11 +913,11 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-03T10:00:00+00:00",
-      "stop": "2027-01-03T12:00:00+00:00",
-      "title": "Liga Europa",
-      "info": "Assiste ao jogo da UEFA Europa League entre Lillestroem SK x Torreense.",
-      "home": "Assiste ao jogo da UEFA Europa League entre Lillestroem SK",
-      "away": "Torreense"
+      "stop": "2027-01-03T11:55:00+00:00",
+      "title": "Arsenal x Ipswich Town - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Arsenal x Ipswich Town.",
+      "home": "Assiste ao jogo da Premier League entre Arsenal",
+      "away": "Ipswich Town"
     },
     {
       "channel": "DAZN 2",
@@ -904,7 +931,7 @@
     {
       "channel": "SPORT TV 4",
       "start": "2027-01-03T11:55:00+00:00",
-      "stop": "2027-01-03T14:00:00+00:00",
+      "stop": "2027-01-03T13:54:00+00:00",
       "title": "Rangers x Celtic - Liga Escocesa (Live)",
       "info": "Transmissão, em direto, do jogo da Liga Escocesa de futebol, entre Rangers e Celtic.",
       "home": "Rangers",
@@ -936,6 +963,15 @@
       "info": "Assiste ao jogo da Premier League entre Chelsea x Newcastle United.",
       "home": "Assiste ao jogo da Premier League entre Chelsea",
       "away": "Newcastle United"
+    },
+    {
+      "channel": "DAZN 4",
+      "start": "2027-01-03T13:55:00+00:00",
+      "stop": "2027-01-03T15:50:00+00:00",
+      "title": "Nottingham Forest x Fulham - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Nottingham Forest x Fulham.",
+      "home": "Assiste ao jogo da Premier League entre Nottingham Forest",
+      "away": "Fulham"
     },
     {
       "channel": "DAZN 4",
@@ -985,7 +1021,7 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-03T16:00:00+00:00",
-      "stop": "2027-01-03T19:00:00+00:00",
+      "stop": "2027-01-03T18:50:00+00:00",
       "title": "Manchester City x Tottenham Hotspur - Premier League",
       "info": "Assiste ao jogo da Premier League entre Manchester City x Tottenham Hotspur.",
       "home": "Assiste ao jogo da Premier League entre Manchester City",
@@ -994,7 +1030,7 @@
     {
       "channel": "DAZN 2",
       "start": "2027-01-03T17:20:00+00:00",
-      "stop": "2027-01-03T19:30:00+00:00",
+      "stop": "2027-01-03T19:35:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Racing De Santander x Athletic Club.",
       "home": "Assiste ao jogo da LALIGA entre Racing De Santander",
@@ -1066,7 +1102,7 @@
     {
       "channel": "DAZN 3",
       "start": "2027-01-03T19:35:00+00:00",
-      "stop": "2027-01-03T21:20:00+00:00",
+      "stop": "2027-01-03T21:25:00+00:00",
       "title": "Chelsea x Newcastle United - Premier League",
       "info": "Assiste ao jogo da Premier League entre Chelsea x Newcastle United.",
       "home": "Assiste ao jogo da Premier League entre Chelsea",
@@ -1075,7 +1111,7 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-03T19:50:00+00:00",
-      "stop": "2027-01-03T22:05:00+00:00",
+      "stop": "2027-01-03T22:00:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Celta De Vigo x Deportivo De La Coruña.",
       "home": "Assiste ao jogo da LALIGA entre Celta De Vigo",
@@ -1094,6 +1130,15 @@
       "channel": "DAZN 3",
       "start": "2027-01-03T21:20:00+00:00",
       "stop": "2027-01-03T23:10:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Villarreal x Sevilla.",
+      "home": "Assiste ao jogo da LALIGA entre Villarreal",
+      "away": "Sevilla"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2027-01-03T21:25:00+00:00",
+      "stop": "2027-01-03T23:20:00+00:00",
       "title": "LaLiga EA Sports",
       "info": "Assiste ao jogo da LALIGA entre Villarreal x Sevilla.",
       "home": "Assiste ao jogo da LALIGA entre Villarreal",
@@ -1120,11 +1165,20 @@
     {
       "channel": "DAZN 1",
       "start": "2027-01-04T00:45:00+00:00",
-      "stop": "2027-01-04T01:00:00+00:00",
+      "stop": "2027-01-04T00:55:00+00:00",
       "title": "Champions League",
       "info": "Assiste ao jogo da UEFA Champions League entre Liverpool x FC Porto.",
       "home": "Assiste ao jogo da UEFA Champions League entre Liverpool",
       "away": "FC Porto"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-04T01:55:00+00:00",
+      "stop": "2027-01-04T03:50:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Celta De Vigo x Deportivo De La Coruña.",
+      "home": "Assiste ao jogo da LALIGA entre Celta De Vigo",
+      "away": "Deportivo De La Coruña"
     },
     {
       "channel": "DAZN 2",
@@ -1253,6 +1307,24 @@
       "away": "FC Porto"
     },
     {
+      "channel": "SPORT TV+",
+      "start": "2027-01-04T17:47:00+00:00",
+      "stop": "2027-01-04T20:13:00+00:00",
+      "title": "FC Vizela x Leixões SC - Liga Portugal 2 (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre FC Vizela e Leixões SC.",
+      "home": "FC Vizela",
+      "away": "Leixões SC"
+    },
+    {
+      "channel": "SPORT TV 3",
+      "start": "2027-01-04T17:49:00+00:00",
+      "stop": "2027-01-04T20:15:00+00:00",
+      "title": "FC Vizela x Leixões SC - Liga Portugal 2 (Live)",
+      "info": "Transmissão, em direto, do jogo da Liga Portugal 2 de futebol, entre FC Vizela e Leixões SC.",
+      "home": "FC Vizela",
+      "away": "Leixões SC"
+    },
+    {
       "channel": "SPORT TV 3",
       "start": "2027-01-04T17:50:00+00:00",
       "stop": "2027-01-04T20:15:00+00:00",
@@ -1278,6 +1350,15 @@
       "info": "Assiste ao jogo da LALIGA entre Espanyol x Barcelona.",
       "home": "Assiste ao jogo da LALIGA entre Espanyol",
       "away": "Barcelona"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-04T19:50:00+00:00",
+      "stop": "2027-01-04T22:00:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Real Betis x Alavés.",
+      "home": "Assiste ao jogo da LALIGA entre Real Betis",
+      "away": "Alavés"
     },
     {
       "channel": "DAZN 2",
@@ -1584,6 +1665,285 @@
       "info": "Assiste ao jogo da UEFA Champions League entre Roma x Sporting CP.",
       "home": "Assiste ao jogo da UEFA Champions League entre Roma",
       "away": "Sporting CP"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T00:00:00+00:00",
+      "stop": "2027-01-06T02:00:00+00:00",
+      "title": "Arsenal x Brentford - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Arsenal x Brentford.",
+      "home": "Assiste ao jogo da Premier League entre Arsenal",
+      "away": "Brentford"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T00:15:00+00:00",
+      "stop": "2027-01-06T02:05:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre Borussia Dortmund x Internazionale.",
+      "home": "Assiste ao jogo da UEFA Champions League entre Borussia Dortmund",
+      "away": "Internazionale"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T02:00:00+00:00",
+      "stop": "2027-01-06T03:45:00+00:00",
+      "title": "Liga Europa",
+      "info": "Assiste ao jogo da UEFA Europa League entre Hapoel Be'Er Sheva x Juventus.",
+      "home": "Assiste ao jogo da UEFA Europa League entre Hapoel Be'Er Sheva",
+      "away": "Juventus"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T02:05:00+00:00",
+      "stop": "2027-01-06T04:00:00+00:00",
+      "title": "Nottingham Forest x Hull City - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Nottingham Forest x Hull City.",
+      "home": "Assiste ao jogo da Premier League entre Nottingham Forest",
+      "away": "Hull City"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T04:00:00+00:00",
+      "stop": "2027-01-06T06:00:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Málaga x Elche.",
+      "home": "Assiste ao jogo da LALIGA entre Málaga",
+      "away": "Elche"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T04:00:00+00:00",
+      "stop": "2027-01-06T06:00:00+00:00",
+      "title": "Atalanta x Mjällby - UEFA Conference League",
+      "info": "Assiste ao jogo da UEFA Conference League entre Atalanta x Mjällby.",
+      "home": "Assiste ao jogo da UEFA Conference League entre Atalanta",
+      "away": "Mjällby"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T06:00:00+00:00",
+      "stop": "2027-01-06T08:00:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre AEK Athens x Galatasaray.",
+      "home": "Assiste ao jogo da UEFA Champions League entre AEK Athens",
+      "away": "Galatasaray"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T06:00:00+00:00",
+      "stop": "2027-01-06T08:00:00+00:00",
+      "title": "Midtjylland x Hajduk Split - UEFA Conference League",
+      "info": "Assiste ao jogo da UEFA Conference League entre Midtjylland x Hajduk Split.",
+      "home": "Assiste ao jogo da UEFA Conference League entre Midtjylland",
+      "away": "Hajduk Split"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T08:00:00+00:00",
+      "stop": "2027-01-06T10:00:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Villarreal x Sevilla.",
+      "home": "Assiste ao jogo da LALIGA entre Villarreal",
+      "away": "Sevilla"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T08:00:00+00:00",
+      "stop": "2027-01-06T10:00:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League enter Real Betis x Como.",
+      "home": "Assiste ao jogo da UEFA Champions League enter Real Betis",
+      "away": "Como"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T10:00:00+00:00",
+      "stop": "2027-01-06T12:00:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions league entre Napoli x Club Brugge.",
+      "home": "Assiste ao jogo da UEFA Champions league entre Napoli",
+      "away": "Club Brugge"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T10:00:00+00:00",
+      "stop": "2027-01-06T12:00:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Real Sociedad x Osasuna.",
+      "home": "Assiste ao jogo da LALIGA entre Real Sociedad",
+      "away": "Osasuna"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T12:00:00+00:00",
+      "stop": "2027-01-06T14:00:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Espanyol x Barcelona.",
+      "home": "Assiste ao jogo da LALIGA entre Espanyol",
+      "away": "Barcelona"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T12:00:00+00:00",
+      "stop": "2027-01-06T14:00:00+00:00",
+      "title": "Sporting Braga x Egnatia Rrogozhinë - UEFA Conference League",
+      "info": "Assiste ao jogo da UEFA Conference League entre Sporting Braga x Egnatia Reogozhine.",
+      "home": "Assiste ao jogo da UEFA Conference League entre Sporting Braga",
+      "away": "Egnatia Reogozhine"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T14:00:00+00:00",
+      "stop": "2027-01-06T15:50:00+00:00",
+      "title": "Liga Europa",
+      "info": "Assiste ao jogo da UEFA Europa League entre Milan x Sunderland.",
+      "home": "Assiste ao jogo da UEFA Europa League entre Milan",
+      "away": "Sunderland"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T14:00:00+00:00",
+      "stop": "2027-01-06T15:50:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Real Madrid x Getafe.",
+      "home": "Assiste ao jogo da LALIGA entre Real Madrid",
+      "away": "Getafe"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T15:50:00+00:00",
+      "stop": "2027-01-06T17:40:00+00:00",
+      "title": "LaLiga EA Sports",
+      "info": "Assiste ao jogo da LALIGA entre Málaga x Elche.",
+      "home": "Assiste ao jogo da LALIGA entre Málaga",
+      "away": "Elche"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T15:50:00+00:00",
+      "stop": "2027-01-06T17:40:00+00:00",
+      "title": "Brighton & Hove Albion x AFC Bournemouth - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Brighton & Hove Albion x AFC Bournemouth.",
+      "home": "Assiste ao jogo da Premier League entre Brighton & Hove Albion",
+      "away": "AFC Bournemouth"
+    },
+    {
+      "channel": "DAZN 4",
+      "start": "2027-01-06T17:30:00+00:00",
+      "stop": "2027-01-06T19:20:00+00:00",
+      "title": "Everton x Aston Villa - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Everton x Aston Villa.",
+      "home": "Assiste ao jogo da Premier League entre Everton",
+      "away": "Aston Villa"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T17:40:00+00:00",
+      "stop": "2027-01-06T19:20:00+00:00",
+      "title": "Arsenal x Brentford - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Arsenal x Brentford.",
+      "home": "Assiste ao jogo da Premier League entre Arsenal",
+      "away": "Brentford"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T17:40:00+00:00",
+      "stop": "2027-01-06T19:20:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre Barcelona x Manchester City.",
+      "home": "Assiste ao jogo da UEFA Champions League entre Barcelona",
+      "away": "Manchester City"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2027-01-06T18:30:00+00:00",
+      "stop": "2027-01-06T20:15:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre Bayern München x Slavia Praha.",
+      "home": "Assiste ao jogo da UEFA Champions League entre Bayern München",
+      "away": "Slavia Praha"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T19:20:00+00:00",
+      "stop": "2027-01-06T21:30:00+00:00",
+      "title": "Crystal Palace x Chelsea - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Crystal Palace x Chelsea.",
+      "home": "Assiste ao jogo da Premier League entre Crystal Palace",
+      "away": "Chelsea"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T19:20:00+00:00",
+      "stop": "2027-01-06T21:30:00+00:00",
+      "title": "Fulham x Tottenham Hotspur - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Fulham x Tottenham Hotspur.",
+      "home": "Assiste ao jogo da Premier League entre Fulham",
+      "away": "Tottenham Hotspur"
+    },
+    {
+      "channel": "DAZN 4",
+      "start": "2027-01-06T19:20:00+00:00",
+      "stop": "2027-01-06T21:30:00+00:00",
+      "title": "Ipswich Town x Coventry City - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Ipswich Town x Coventry City.",
+      "home": "Assiste ao jogo da Premier League entre Ipswich Town",
+      "away": "Coventry City"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2027-01-06T20:15:00+00:00",
+      "stop": "2027-01-06T22:15:00+00:00",
+      "title": "Leeds United x Manchester City - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Leeds United x Manchester City.",
+      "home": "Assiste ao jogo da Premier League entre Leeds United",
+      "away": "Manchester City"
+    },
+    {
+      "channel": "DAZN 1",
+      "start": "2027-01-06T21:30:00+00:00",
+      "stop": "2027-01-06T23:15:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre Aston Villa x PSG.",
+      "home": "Assiste ao jogo da UEFA Champions League entre Aston Villa",
+      "away": "PSG"
+    },
+    {
+      "channel": "DAZN 2",
+      "start": "2027-01-06T21:30:00+00:00",
+      "stop": "2027-01-06T23:25:00+00:00",
+      "title": "Sunderland x Liverpool - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Sunderland x Liverpool.",
+      "home": "Assiste ao jogo da Premier League entre Sunderland",
+      "away": "Liverpool"
+    },
+    {
+      "channel": "DAZN 4",
+      "start": "2027-01-06T21:30:00+00:00",
+      "stop": "2027-01-06T23:25:00+00:00",
+      "title": "Nottingham Forest x Hull City - Premier League",
+      "info": "Assiste ao jogo da Premier League entre Nottingham Forest x Hull City.",
+      "home": "Assiste ao jogo da Premier League entre Nottingham Forest",
+      "away": "Hull City"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2027-01-06T22:45:00+00:00",
+      "stop": "2027-01-06T23:00:00+00:00",
+      "title": "Liga Europa",
+      "info": "Assiste ao jogo da UEFA Europa League entre SL Benfica x OFI Crete.",
+      "home": "Assiste ao jogo da UEFA Europa League entre SL Benfica",
+      "away": "OFI Crete"
+    },
+    {
+      "channel": "DAZN 3",
+      "start": "2027-01-06T23:00:00+00:00",
+      "stop": "2027-01-07T01:35:00+00:00",
+      "title": "Champions League",
+      "info": "Assiste ao jogo da UEFA Champions League entre Arsenal x Real Madrid.",
+      "home": "Assiste ao jogo da UEFA Champions League entre Arsenal",
+      "away": "Real Madrid"
     }
   ]
 }
