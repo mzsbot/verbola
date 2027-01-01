@@ -1,37 +1,7 @@
 {
-  "fetched_at": "2026-12-31T19:14:59.240140+00:00",
-  "date": "2026-12-31",
+  "fetched_at": "2027-01-01T01:01:30.430856+00:00",
+  "date": "2027-01-01",
   "fixtures": [
-    {
-      "id": "fd-560712",
-      "source": "football-data",
-      "kickoff": "2026-12-30T19:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "postponed": false
-    },
-    {
-      "id": "fd-560717",
-      "source": "football-data",
-      "kickoff": "2026-12-30T19:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Man United",
-      "away": "Sunderland",
-      "postponed": false
-    },
-    {
-      "id": "fd-560714",
-      "source": "football-data",
-      "kickoff": "2026-12-30T20:15:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "postponed": false
-    },
     {
       "id": "fd-560724",
       "source": "football-data",
@@ -63,16 +33,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560725",
-      "source": "football-data",
-      "kickoff": "2027-01-02T15:00:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Ipswich Town",
-      "postponed": false
-    },
-    {
       "id": "fd-560727",
       "source": "football-data",
       "kickoff": "2027-01-02T15:00:00+00:00",
@@ -90,6 +50,16 @@
       "league": "Premier League",
       "home": "Nottingham",
       "away": "Fulham",
+      "postponed": false
+    },
+    {
+      "id": "fd-560725",
+      "source": "football-data",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
       "postponed": false
     },
     {
@@ -223,16 +193,6 @@
       "postponed": false
     },
     {
-      "id": "fd-560735",
-      "source": "football-data",
-      "kickoff": "2027-01-05T19:30:00+00:00",
-      "league_id": 39,
-      "league": "Premier League",
-      "home": "Brighton Hove",
-      "away": "Bournemouth",
-      "postponed": false
-    },
-    {
       "id": "fd-560732",
       "source": "football-data",
       "kickoff": "2027-01-05T19:30:00+00:00",
@@ -250,6 +210,16 @@
       "league": "Premier League",
       "home": "Everton",
       "away": "Aston Villa",
+      "postponed": false
+    },
+    {
+      "id": "fd-560735",
+      "source": "football-data",
+      "kickoff": "2027-01-05T19:30:00+00:00",
+      "league_id": 39,
+      "league": "Premier League",
+      "home": "Brighton Hove",
+      "away": "Bournemouth",
       "postponed": false
     },
     {
