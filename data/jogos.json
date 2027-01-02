@@ -2,11 +2,11 @@
   {
     "id": 0,
     "sport": "futebol",
-    "kickoff": "2026-12-31T17:00:00+00:00",
-    "date": "Qui 31 Dez",
-    "time": "17:00",
+    "kickoff": "2027-01-01T14:00:00+00:00",
+    "date": "Sex 1 Jan",
+    "time": "14:00",
     "is_today": false,
-    "match": "Al Ittihad - Al Taawoun",
+    "match": "Neom - Al Ahli",
     "competition": "Liga Arábia Saudita",
     "competition_key": "liga-arabia-saudita",
     "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
@@ -17,11 +17,11 @@
   {
     "id": 1,
     "sport": "futebol",
-    "kickoff": "2027-01-01T14:00:00+00:00",
+    "kickoff": "2027-01-01T16:30:00+00:00",
     "date": "Sex 1 Jan",
-    "time": "14:00",
-    "is_today": true,
-    "match": "Neom - Al Ahli",
+    "time": "16:30",
+    "is_today": false,
+    "match": "Al Nassr - Al Hilal",
     "competition": "Liga Arábia Saudita",
     "competition_key": "liga-arabia-saudita",
     "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
@@ -32,26 +32,26 @@
   {
     "id": 2,
     "sport": "futebol",
-    "kickoff": "2027-01-01T16:30:00+00:00",
+    "kickoff": "2027-01-01T20:00:00+00:00",
     "date": "Sex 1 Jan",
-    "time": "16:30",
-    "is_today": true,
-    "match": "Al Nassr - Al Hilal",
-    "competition": "Liga Arábia Saudita",
-    "competition_key": "liga-arabia-saudita",
-    "competition_icon": "assets/icons/competicoes/liga-arabia-saudita.png",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Leeds United - Everton",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
     "channels": [
-      "SPORT TV 1"
+      "DAZN 1"
     ]
   },
   {
     "id": 3,
     "sport": "futebol",
-    "kickoff": "2027-01-01T20:00:00+00:00",
-    "date": "Sex 1 Jan",
-    "time": "20:00",
+    "kickoff": "2027-01-02T12:30:00+00:00",
+    "date": "Sáb 2 Jan",
+    "time": "12:30",
     "is_today": true,
-    "match": "Leeds United - Everton",
+    "match": "Brighton Hove - Man United",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
     "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
@@ -62,25 +62,10 @@
   {
     "id": 4,
     "sport": "futebol",
-    "kickoff": "2027-01-02T12:30:00+00:00",
-    "date": "Sáb 2 Jan",
-    "time": "12:30",
-    "is_today": false,
-    "match": "Brighton Hove - Man United",
-    "competition": "Premier League",
-    "competition_key": "liga-inglesa",
-    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
-    "channels": [
-      "DAZN 1"
-    ]
-  },
-  {
-    "id": 5,
-    "sport": "futebol",
     "kickoff": "2027-01-02T13:00:00+00:00",
     "date": "Sáb 2 Jan",
     "time": "13:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Rayo Vallecano - Atleti",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -90,12 +75,12 @@
     ]
   },
   {
-    "id": 6,
+    "id": 5,
     "sport": "futebol",
     "kickoff": "2027-01-02T15:00:00+00:00",
     "date": "Sáb 2 Jan",
     "time": "15:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Arsenal - Ipswich Town",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -105,12 +90,12 @@
     ]
   },
   {
-    "id": 7,
+    "id": 6,
     "sport": "futebol",
     "kickoff": "2027-01-02T15:00:00+00:00",
     "date": "Sáb 2 Jan",
     "time": "15:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Liverpool - Coventry City",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -120,12 +105,12 @@
     ]
   },
   {
-    "id": 8,
+    "id": 7,
     "sport": "futebol",
     "kickoff": "2027-01-02T15:00:00+00:00",
     "date": "Sáb 2 Jan",
     "time": "15:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Nottingham - Fulham",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -135,12 +120,12 @@
     ]
   },
   {
-    "id": 9,
+    "id": 8,
     "sport": "futebol",
     "kickoff": "2027-01-02T15:15:00+00:00",
     "date": "Sáb 2 Jan",
     "time": "15:15",
-    "is_today": false,
+    "is_today": true,
     "match": "Levante - Valencia",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -150,12 +135,12 @@
     ]
   },
   {
-    "id": 10,
+    "id": 9,
     "sport": "futebol",
     "kickoff": "2027-01-02T17:30:00+00:00",
     "date": "Sáb 2 Jan",
     "time": "17:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Bournemouth - Aston Villa",
     "competition": "Premier League",
     "competition_key": "liga-inglesa",
@@ -165,12 +150,12 @@
     ]
   },
   {
-    "id": 11,
+    "id": 10,
     "sport": "futebol",
     "kickoff": "2027-01-02T17:30:00+00:00",
     "date": "Sáb 2 Jan",
     "time": "17:30",
-    "is_today": false,
+    "is_today": true,
     "match": "Real Sociedad - Osasuna",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
@@ -180,13 +165,133 @@
     ]
   },
   {
-    "id": 12,
+    "id": 11,
     "sport": "futebol",
     "kickoff": "2027-01-02T20:00:00+00:00",
     "date": "Sáb 2 Jan",
     "time": "20:00",
-    "is_today": false,
+    "is_today": true,
     "match": "Espanyol - Barça",
+    "competition": "LA Liga",
+    "competition_key": "liga-espanhola",
+    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 12,
+    "sport": "futebol",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "date": "Dom 3 Jan",
+    "time": "13:00",
+    "is_today": false,
+    "match": "Villarreal - Sevilla FC",
+    "competition": "LA Liga",
+    "competition_key": "liga-espanhola",
+    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 13,
+    "sport": "futebol",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "date": "Dom 3 Jan",
+    "time": "14:00",
+    "is_today": false,
+    "match": "Chelsea - Newcastle",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 14,
+    "sport": "futebol",
+    "kickoff": "2027-01-03T15:15:00+00:00",
+    "date": "Dom 3 Jan",
+    "time": "15:15",
+    "is_today": false,
+    "match": "Real Madrid - Getafe",
+    "competition": "LA Liga",
+    "competition_key": "liga-espanhola",
+    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 15,
+    "sport": "futebol",
+    "kickoff": "2027-01-03T15:30:00+00:00",
+    "date": "Dom 3 Jan",
+    "time": "15:30",
+    "is_today": false,
+    "match": "Moreirense - Acad. Viseu",
+    "competition": "Liga Portugal",
+    "competition_key": "liga-portugal",
+    "competition_icon": "assets/icons/competicoes/liga-portugal.png",
+    "channels": [
+      "SPORT TV 1"
+    ]
+  },
+  {
+    "id": 16,
+    "sport": "futebol",
+    "kickoff": "2027-01-03T16:30:00+00:00",
+    "date": "Dom 3 Jan",
+    "time": "16:30",
+    "is_today": false,
+    "match": "Man City - Tottenham",
+    "competition": "Premier League",
+    "competition_key": "liga-inglesa",
+    "competition_icon": "assets/icons/competicoes/liga-inglesa.png",
+    "channels": [
+      "DAZN 1"
+    ]
+  },
+  {
+    "id": 17,
+    "sport": "futebol",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "date": "Dom 3 Jan",
+    "time": "17:30",
+    "is_today": false,
+    "match": "Málaga - Elche",
+    "competition": "LA Liga",
+    "competition_key": "liga-espanhola",
+    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
+    "channels": [
+      "DAZN 3"
+    ]
+  },
+  {
+    "id": 18,
+    "sport": "futebol",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "date": "Dom 3 Jan",
+    "time": "17:30",
+    "is_today": false,
+    "match": "Santander - Athletic",
+    "competition": "LA Liga",
+    "competition_key": "liga-espanhola",
+    "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
+    "channels": [
+      "DAZN 2"
+    ]
+  },
+  {
+    "id": 19,
+    "sport": "futebol",
+    "kickoff": "2027-01-03T20:00:00+00:00",
+    "date": "Dom 3 Jan",
+    "time": "20:00",
+    "is_today": false,
+    "match": "Celta - Deportivo",
     "competition": "LA Liga",
     "competition_key": "liga-espanhola",
     "competition_icon": "assets/icons/competicoes/liga-espanhola.png",
